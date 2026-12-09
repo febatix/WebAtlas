@@ -68,7 +68,7 @@ Use these instructions whenever an automated or scheduled AI agent searches for 
 6. **Copywriting rules:**
    - Write in clear, direct English (the built-in live translator handles Hindi and other languages on the frontend).
    - Lead with user benefits rather than marketing fluff (avoid words like "seamless", "revolutionary", or "game-changing").
-   - Avoid em-dashes in copy; use colons, commas, or periods instead.
+   - Avoid em-dashes in copy: use colons, commas, or periods instead.
 7. **Update `agent/queue.json`:**
    - Remove published items from `candidateQueue`.
    - Log rejected domains under `rejectedDomains` with a short reason.
@@ -81,6 +81,24 @@ Use these instructions whenever an automated or scheduled AI agent searches for 
    node scripts/build.js
    ```
    The build must exit with code `0`, and no entry may remain on a blocklist. Review `data/verification.json` and `data/logos.json` in the same commit.
+
+## Daily Quota
+
+- Target: **3 new entries every day** (`targetAdditionsPerRun` in `agent/queue.json`).
+- Quality beats quota. Add only sites or repositories you have verified and would recommend to a friend.
+- If a day does not give 3 good candidates, add the good ones you found and skip the rest of the quota. Never fill the quota with weak, broken, duplicate, or low-value entries.
+- If no candidate passes the checks at all, make no commit that day. Only update `lastRun` in `agent/queue.json` so the next run knows the day was reviewed.
+
+## GitHub Repositories
+
+GitHub repositories count as normal entries in `data/websites.json`. They are welcome and encouraged.
+
+- Use the repository page as `url` (for example `https://github.com/owner/repo`) and `github.com` as `domain`.
+- Put the repository in the category that matches what it does, not in a separate category unless the category list clearly needs one.
+- Set `pricing` to `Open Source` and list the licence in `keyFeatures` or `proTip`.
+- Confirm the repository through the public GitHub API: it must exist, be public, not archived, and carry a visible licence file.
+- Prefer well-known and actively maintained repositories: high star counts, recent commits, real docs. Famous projects that many people already search for are good picks.
+- In the copy, explain what the project does and who it helps. Do not assume the reader already knows GitHub.
 
 ## Recommended Commit Format
 

@@ -2,11 +2,17 @@
   "_comment": "AGENT-ONLY FILE. Excluded from dist/ public builds and robots.txt. Use this file to track research queues, candidate URLs, and rejected domains for your scheduled automation.",
   "lastRun": "2026-12-09T06:33:48.548Z",
   "targetAdditionsPerRun": 3,
+  "runFrequency": "daily",
+  "skipQuotaWhenNoGoodCandidate": true,
   "searchTopics": [
     "free browser-based developer tools",
     "open source productivity web apps",
     "best free learning websites without signup",
-    "useful single-purpose web utilities"
+    "useful single-purpose web utilities",
+    "popular open source GitHub repositories with live demos",
+    "well-known GitHub repositories every developer should know",
+    "trending open source self-hostable web apps",
+    "famous GitHub repos with free public documentation sites"
   ],
   "candidateQueue": [
     {
