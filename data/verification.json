@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:05:14.882Z",
+  "generatedAt": "2026-12-09T06:34:11.976Z",
   "method": "Reachability over HTTPS, public phishing/malware blocklists, and the GitHub repository API.",
   "feeds": [
     {
@@ -12,7 +12,7 @@
       "name": "Phishing Army",
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "ok": true,
-      "hosts": 149158
+      "hosts": 149243
     },
     {
       "name": "URLhaus filter",
@@ -22,8 +22,8 @@
     }
   ],
   "summary": {
-    "sites": 14,
-    "clean": 14,
+    "sites": 17,
+    "clean": 17,
     "blocked": 0,
     "unreachable": 1,
     "archivedRepositories": 0
@@ -33,7 +33,7 @@
       "slug": "google-search",
       "url": "https://www.google.com",
       "host": "www.google.com",
-      "checkedAt": "2026-12-09T02:04:54.233Z",
+      "checkedAt": "2026-12-09T06:33:55.138Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -47,21 +47,22 @@
       "slug": "perplexity",
       "url": "https://www.perplexity.ai",
       "host": "www.perplexity.ai",
-      "checkedAt": "2026-12-09T02:04:55.418Z",
+      "checkedAt": "2026-12-09T06:33:55.954Z",
       "https": true,
-      "reachable": true,
-      "status": 200,
+      "reachable": false,
+      "status": 403,
       "finalUrl": "https://www.perplexity.ai/",
       "blocklists": {
         "clean": true,
         "matches": []
-      }
+      },
+      "error": "HTTP 403"
     },
     {
       "slug": "photopea",
       "url": "https://www.photopea.com",
       "host": "www.photopea.com",
-      "checkedAt": "2026-12-09T02:04:56.571Z",
+      "checkedAt": "2026-12-09T06:33:56.716Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -75,7 +76,7 @@
       "slug": "excalidraw",
       "url": "https://excalidraw.com",
       "host": "excalidraw.com",
-      "checkedAt": "2026-12-09T02:04:58.158Z",
+      "checkedAt": "2026-12-09T06:33:58.049Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -89,7 +90,7 @@
       "slug": "wayback-machine",
       "url": "https://web.archive.org",
       "host": "web.archive.org",
-      "checkedAt": "2026-12-09T02:04:59.275Z",
+      "checkedAt": "2026-12-09T06:33:58.836Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -103,7 +104,7 @@
       "slug": "mdn-web-docs",
       "url": "https://developer.mozilla.org",
       "host": "developer.mozilla.org",
-      "checkedAt": "2026-12-09T02:05:01.063Z",
+      "checkedAt": "2026-12-09T06:33:59.664Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -117,7 +118,7 @@
       "slug": "squoosh",
       "url": "https://squoosh.app",
       "host": "squoosh.app",
-      "checkedAt": "2026-12-09T02:05:02.213Z",
+      "checkedAt": "2026-12-09T06:34:00.531Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -131,7 +132,7 @@
       "slug": "wolfram-alpha",
       "url": "https://www.wolframalpha.com",
       "host": "www.wolframalpha.com",
-      "checkedAt": "2026-12-09T02:05:03.568Z",
+      "checkedAt": "2026-12-09T06:34:01.330Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -145,22 +146,21 @@
       "slug": "coolors",
       "url": "https://coolors.co",
       "host": "coolors.co",
-      "checkedAt": "2026-12-09T02:05:05.457Z",
+      "checkedAt": "2026-12-09T06:34:02.293Z",
       "https": true,
-      "reachable": false,
-      "status": 403,
+      "reachable": true,
+      "status": 200,
       "finalUrl": "https://coolors.co/",
       "blocklists": {
         "clean": true,
         "matches": []
-      },
-      "error": "HTTP 403"
+      }
     },
     {
       "slug": "roadmap-sh",
       "url": "https://roadmap.sh",
       "host": "roadmap.sh",
-      "checkedAt": "2026-12-09T02:05:06.539Z",
+      "checkedAt": "2026-12-09T06:34:03.275Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -174,7 +174,7 @@
       "slug": "notion",
       "url": "https://www.notion.so",
       "host": "www.notion.so",
-      "checkedAt": "2026-12-09T02:05:07.692Z",
+      "checkedAt": "2026-12-09T06:34:04.091Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -188,7 +188,7 @@
       "slug": "localsend",
       "url": "https://localsend.org",
       "host": "localsend.org",
-      "checkedAt": "2026-12-09T02:05:09.261Z",
+      "checkedAt": "2026-12-09T06:34:04.955Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -202,7 +202,7 @@
       "slug": "free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "host": "github.com",
-      "checkedAt": "2026-12-09T02:05:10.811Z",
+      "checkedAt": "2026-12-09T06:34:05.756Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -216,15 +216,15 @@
         "archived": false,
         "disabled": false,
         "license": "CC-BY-4.0",
-        "stars": 403505,
-        "updatedAt": "2026-12-09T01:39:40Z"
+        "stars": 403519,
+        "updatedAt": "2026-12-09T06:27:57Z"
       }
     },
     {
       "slug": "public-apis",
       "url": "https://github.com/public-apis/public-apis",
       "host": "github.com",
-      "checkedAt": "2026-12-09T02:05:13.239Z",
+      "checkedAt": "2026-12-09T06:34:07.249Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -238,8 +238,50 @@
         "archived": false,
         "disabled": false,
         "license": "MIT",
-        "stars": 503776,
-        "updatedAt": "2026-12-09T02:05:04Z"
+        "stars": 503803,
+        "updatedAt": "2026-12-09T06:32:14Z"
+      }
+    },
+    {
+      "slug": "devdocs",
+      "url": "https://devdocs.io",
+      "host": "devdocs.io",
+      "checkedAt": "2026-12-09T06:34:08.627Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://devdocs.io/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "regex101",
+      "url": "https://regex101.com",
+      "host": "regex101.com",
+      "checkedAt": "2026-12-09T06:34:09.688Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://regex101.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "tldraw",
+      "url": "https://tldraw.com",
+      "host": "tldraw.com",
+      "checkedAt": "2026-12-09T06:34:11.108Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.tldraw.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
       }
     }
   ]

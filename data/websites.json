@@ -20,7 +20,10 @@
     ],
     "proTip": "Add after:2025 or before:2024 to any query to filter results by publication year without opening the Tools menu.",
     "pricing": "Free",
-    "alternatives": ["perplexity", "wolfram-alpha"],
+    "alternatives": [
+      "perplexity",
+      "wolfram-alpha"
+    ],
     "featured": true,
     "addedAt": "2026-12-01",
     "updatedAt": "2026-12-08"
@@ -46,7 +49,10 @@
     ],
     "proTip": "Always click through two or three cited primary sources when making financial, medical, or technical decisions.",
     "pricing": "Freemium",
-    "alternatives": ["google-search", "wolfram-alpha"],
+    "alternatives": [
+      "google-search",
+      "wolfram-alpha"
+    ],
     "featured": true,
     "addedAt": "2026-12-01",
     "updatedAt": "2026-12-08"
@@ -72,7 +78,10 @@
     ],
     "proTip": "Press Ctrl+Alt+Shift+S (or Cmd+Option+Shift+S) to open the quick export dialog with live file-size preview.",
     "pricing": "Freemium",
-    "alternatives": ["squoosh", "coolors"],
+    "alternatives": [
+      "squoosh",
+      "coolors"
+    ],
     "featured": true,
     "addedAt": "2026-12-02",
     "updatedAt": "2026-12-08"
@@ -98,7 +107,9 @@
     ],
     "proTip": "Press Ctrl+Shift+E to export a transparent PNG with embedded scene data so you can re-open and edit the image later.",
     "pricing": "Open Source",
-    "alternatives": ["notion"],
+    "alternatives": [
+      "notion"
+    ],
     "featured": false,
     "addedAt": "2026-12-02",
     "updatedAt": "2026-12-08"
@@ -124,7 +135,9 @@
     ],
     "proTip": "Paste a broken URL into web.archive.org/web/*/YOUR-URL to jump straight to the snapshot calendar.",
     "pricing": "Free",
-    "alternatives": ["google-search"],
+    "alternatives": [
+      "google-search"
+    ],
     "featured": false,
     "addedAt": "2026-12-03",
     "updatedAt": "2026-12-08"
@@ -150,7 +163,9 @@
     ],
     "proTip": "Append mdn to any CSS or JS search query in your browser bar to land directly on the official reference page.",
     "pricing": "Free",
-    "alternatives": ["roadmap-sh"],
+    "alternatives": [
+      "roadmap-sh"
+    ],
     "featured": true,
     "addedAt": "2026-12-03",
     "updatedAt": "2026-12-08"
@@ -176,7 +191,9 @@
     ],
     "proTip": "Install Squoosh as a Progressive Web App from your browser address bar to compress images completely offline.",
     "pricing": "Open Source",
-    "alternatives": ["photopea"],
+    "alternatives": [
+      "photopea"
+    ],
     "featured": false,
     "addedAt": "2026-12-04",
     "updatedAt": "2026-12-08"
@@ -202,7 +219,10 @@
     ],
     "proTip": "Use plain comparisons like 'compare GDP of India and Japan since 2000' to generate instant side-by-side charts.",
     "pricing": "Freemium",
-    "alternatives": ["google-search", "perplexity"],
+    "alternatives": [
+      "google-search",
+      "perplexity"
+    ],
     "featured": false,
     "addedAt": "2026-12-04",
     "updatedAt": "2026-12-08"
@@ -228,7 +248,9 @@
     ],
     "proTip": "Click the glasses icon in the generator toolbar to preview how your palette looks across different types of color vision deficiency.",
     "pricing": "Freemium",
-    "alternatives": ["photopea"],
+    "alternatives": [
+      "photopea"
+    ],
     "featured": false,
     "addedAt": "2026-12-05",
     "updatedAt": "2026-12-08"
@@ -254,7 +276,9 @@
     ],
     "proTip": "Focus only on the purple recommended path nodes first before exploring optional side branches.",
     "pricing": "Open Source",
-    "alternatives": ["mdn-web-docs"],
+    "alternatives": [
+      "mdn-web-docs"
+    ],
     "featured": false,
     "addedAt": "2026-12-05",
     "updatedAt": "2026-12-08"
@@ -280,7 +304,9 @@
     ],
     "proTip": "Start with one simple inbox page and two databases rather than building complex nested dashboards on day one.",
     "pricing": "Freemium",
-    "alternatives": ["excalidraw"],
+    "alternatives": [
+      "excalidraw"
+    ],
     "featured": false,
     "addedAt": "2026-12-06",
     "updatedAt": "2026-12-08"
@@ -306,7 +332,9 @@
     ],
     "proTip": "Turn on Quick Save in Settings when transferring batches of files between your own phone and laptop.",
     "pricing": "Open Source",
-    "alternatives": ["squoosh"],
+    "alternatives": [
+      "squoosh"
+    ],
     "featured": false,
     "addedAt": "2026-12-06",
     "updatedAt": "2026-12-08"
@@ -332,7 +360,10 @@
     ],
     "proTip": "Open the repository's raw Markdown index on a phone or e-reader for a distraction-free reading list that still links to every book.",
     "pricing": "Open Source",
-    "alternatives": ["mdn-web-docs", "roadmap-sh"],
+    "alternatives": [
+      "mdn-web-docs",
+      "roadmap-sh"
+    ],
     "featured": false,
     "addedAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -358,7 +389,97 @@
     ],
     "proTip": "Filter for APIs marked No authentication and Yes CORS when you want a front-end-only prototype that works without a backend proxy.",
     "pricing": "Open Source",
-    "alternatives": ["free-programming-books", "mdn-web-docs"],
+    "alternatives": [
+      "free-programming-books",
+      "mdn-web-docs"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "devdocs",
+    "name": "DevDocs",
+    "url": "https://devdocs.io",
+    "domain": "devdocs.io",
+    "category": "learning-docs",
+    "tagline": "Search 100+ API docs in one fast, offline-ready interface.",
+    "summary": "DevDocs puts the official documentation for JavaScript, Python, React, CSS and many other tools into one searchable web app. It works offline after the first load and needs no account.",
+    "detailedGuide": [
+      "Open devdocs.io and enable the languages or frameworks you use from the preferences panel on the left.",
+      "Press forward slash to search every enabled documentation set at once, then use the arrow keys to move between results.",
+      "Turn on offline mode in the same panel so the docs you picked keep working without a network connection."
+    ],
+    "bestFor": "Developers who look up API references many times a day.",
+    "keyFeatures": [
+      "Instant search across more than 100 documentation sets",
+      "Full offline mode after the first visit",
+      "Keyboard shortcuts for search and navigation"
+    ],
+    "proTip": "Enable only the five or six docs you really use, so search results stay short.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "mdn-web-docs",
+      "free-programming-books"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "regex101",
+    "name": "Regex101",
+    "url": "https://regex101.com",
+    "domain": "regex101.com",
+    "category": "free-utilities",
+    "tagline": "Build and debug regular expressions with live explanations.",
+    "summary": "Regex101 tests a pattern against your own text and explains every part of it in plain words. It supports several regex flavours and shows each match step, so a broken pattern is easy to fix.",
+    "detailedGuide": [
+      "Paste your sample text into the test string box and type your pattern above it. Matches highlight as you type.",
+      "Read the explanation panel on the right to see what each token in the pattern does.",
+      "Pick the correct flavour from the left menu before you test, because PHP, Python and JavaScript handle some syntax differently."
+    ],
+    "bestFor": "Anyone who writes or debugs regular expressions.",
+    "keyFeatures": [
+      "Live match highlighting as you type",
+      "Plain-language explanation of every token",
+      "Shareable saved patterns with unit tests"
+    ],
+    "proTip": "Use the code generator on the left to copy the working pattern straight into your language.",
+    "pricing": "Free",
+    "alternatives": [
+      "devdocs",
+      "squoosh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "tldraw",
+    "name": "tldraw",
+    "url": "https://tldraw.com",
+    "domain": "tldraw.com",
+    "category": "productivity",
+    "tagline": "A fast shared whiteboard that opens in the browser.",
+    "summary": "tldraw is a free online whiteboard for sketches, diagrams and quick plans. It opens in one click, saves work in the browser, and lets you share a live board with a link.",
+    "detailedGuide": [
+      "Open tldraw.com and start drawing at once. No account is needed for a local board.",
+      "Use the share button to send a live link, so other people can draw on the same board with you.",
+      "Export the board as an image or SVG from the main menu when you need to put it in a document."
+    ],
+    "bestFor": "Quick diagrams and whiteboard sessions without an account.",
+    "keyFeatures": [
+      "Instant canvas with no sign-up",
+      "Live sharing with a link",
+      "Export to image or SVG"
+    ],
+    "proTip": "Press the number keys to switch tools, so your hands stay on the canvas.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "excalidraw",
+      "notion"
+    ],
     "featured": false,
     "addedAt": "2026-12-09",
     "updatedAt": "2026-12-09"
