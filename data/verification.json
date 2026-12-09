@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-12-09T02:05:14.882Z",
+  "method": "Reachability over HTTPS, public phishing/malware blocklists, and the GitHub repository API.",
+  "feeds": [
+    {
+      "name": "OpenPhish",
+      "url": "https://openphish.com/feed.txt",
+      "ok": true,
+      "hosts": 300
+    },
+    {
+      "name": "Phishing Army",
+      "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
+      "ok": true,
+      "hosts": 149158
+    },
+    {
+      "name": "URLhaus filter",
+      "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter.txt",
+      "ok": true,
+      "hosts": 203757
+    }
+  ],
+  "summary": {
+    "sites": 14,
+    "clean": 14,
+    "blocked": 0,
+    "unreachable": 1,
+    "archivedRepositories": 0
+  },
+  "sites": [
+    {
+      "slug": "google-search",
+      "url": "https://www.google.com",
+      "host": "www.google.com",
+      "checkedAt": "2026-12-09T02:04:54.233Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.google.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "perplexity",
+      "url": "https://www.perplexity.ai",
+      "host": "www.perplexity.ai",
+      "checkedAt": "2026-12-09T02:04:55.418Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.perplexity.ai/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "photopea",
+      "url": "https://www.photopea.com",
+      "host": "www.photopea.com",
+      "checkedAt": "2026-12-09T02:04:56.571Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.photopea.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "excalidraw",
+      "url": "https://excalidraw.com",
+      "host": "excalidraw.com",
+      "checkedAt": "2026-12-09T02:04:58.158Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://excalidraw.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "wayback-machine",
+      "url": "https://web.archive.org",
+      "host": "web.archive.org",
+      "checkedAt": "2026-12-09T02:04:59.275Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://web.archive.org/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "mdn-web-docs",
+      "url": "https://developer.mozilla.org",
+      "host": "developer.mozilla.org",
+      "checkedAt": "2026-12-09T02:05:01.063Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://developer.mozilla.org/en-US/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "squoosh",
+      "url": "https://squoosh.app",
+      "host": "squoosh.app",
+      "checkedAt": "2026-12-09T02:05:02.213Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://squoosh.app/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "wolfram-alpha",
+      "url": "https://www.wolframalpha.com",
+      "host": "www.wolframalpha.com",
+      "checkedAt": "2026-12-09T02:05:03.568Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.wolframalpha.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "coolors",
+      "url": "https://coolors.co",
+      "host": "coolors.co",
+      "checkedAt": "2026-12-09T02:05:05.457Z",
+      "https": true,
+      "reachable": false,
+      "status": 403,
+      "finalUrl": "https://coolors.co/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "slug": "roadmap-sh",
+      "url": "https://roadmap.sh",
+      "host": "roadmap.sh",
+      "checkedAt": "2026-12-09T02:05:06.539Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://roadmap.sh/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "notion",
+      "url": "https://www.notion.so",
+      "host": "www.notion.so",
+      "checkedAt": "2026-12-09T02:05:07.692Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.notion.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "localsend",
+      "url": "https://localsend.org",
+      "host": "localsend.org",
+      "checkedAt": "2026-12-09T02:05:09.261Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://localsend.org/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "host": "github.com",
+      "checkedAt": "2026-12-09T02:05:10.811Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://github.com/EbookFoundation/free-programming-books",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      },
+      "github": {
+        "fullName": "EbookFoundation/free-programming-books",
+        "archived": false,
+        "disabled": false,
+        "license": "CC-BY-4.0",
+        "stars": 403505,
+        "updatedAt": "2026-12-09T01:39:40Z"
+      }
+    },
+    {
+      "slug": "public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "host": "github.com",
+      "checkedAt": "2026-12-09T02:05:13.239Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://github.com/public-apis/public-apis",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      },
+      "github": {
+        "fullName": "public-apis/public-apis",
+        "archived": false,
+        "disabled": false,
+        "license": "MIT",
+        "stars": 503776,
+        "updatedAt": "2026-12-09T02:05:04Z"
+      }
+    }
+  ]
+}

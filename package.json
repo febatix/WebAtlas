@@ -1,0 +1,18 @@
+{
+  "name": "webatlas",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Curated useful websites, mapped by hand. Zero-dependency static directory with a local collection, PWA, and AI-readable outputs.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "validate": "node agent/validate.js",
+    "check": "node agent/validate.js && node scripts/build.js",
+    "preview": "node scripts/preview.js",
+    "logos": "node scripts/fetch-logos.js",
+    "verify": "node scripts/verify-sites.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

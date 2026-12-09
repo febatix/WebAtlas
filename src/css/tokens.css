@@ -1,0 +1,93 @@
+/* Design tokens, typefaces, and color system. */
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces-var.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces-var-italic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-var.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f5f1e7;
+  --paper-2: #efe9dc;
+  --card: #fbf8f1;
+  --ink: #16140f;
+  --ink-2: #3c382e;
+  --muted: #6e6655;
+  --faint: #8e8674;
+  --rule: rgba(22, 20, 15, 0.14);
+  --rule-strong: rgba(22, 20, 15, 0.3);
+  --accent: #c14b1f;
+  --accent-deep: #96350f;
+  --accent-soft: #f3ddd0;
+  --mark: #f2cd96;
+  --panel: #16140f;
+  --panel-text: #f5f1e7;
+  --panel-muted: #b9b09d;
+  --panel-rule: rgba(245, 241, 231, 0.16);
+  --panel-highlight: #f0a06a;
+  --shadow: 0 34px 80px -54px rgba(22, 20, 15, 0.55);
+
+  --font-display: 'Fraunces', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  --shell: 1240px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --header-h: 92px;
+  --header-bar: 78px;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --dur: 180ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --cat: #8a7c5f;
+}
+
+[data-theme='dark'] {
+  --paper: #12110d;
+  --paper-2: #191811;
+  --card: #17160f;
+  --ink: #f2ecdd;
+  --ink-2: #d8d0bd;
+  --muted: #a89e87;
+  --faint: #877e6b;
+  --rule: rgba(242, 236, 221, 0.15);
+  --rule-strong: rgba(242, 236, 221, 0.32);
+  --accent: #ee8a55;
+  --accent-deep: #f4a57b;
+  --accent-soft: #2a1c13;
+  --mark: #5d3d18;
+  --panel: #f2ecdd;
+  --panel-text: #16140f;
+  --panel-muted: #6e6655;
+  --panel-rule: rgba(22, 20, 15, 0.16);
+  --panel-highlight: #9c3a15;
+  --shadow: 0 34px 80px -44px rgba(0, 0, 0, 0.8);
+}
+
+html {
+  color-scheme: light;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+}

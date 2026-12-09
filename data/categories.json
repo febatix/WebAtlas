@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "search-research",
+    "name": "Search & Research",
+    "description": "Fast search engines, digital archives, and computational knowledge tools for finding verified answers.",
+    "order": 1
+  },
+  {
+    "slug": "ai-tools",
+    "name": "AI Tools",
+    "description": "Practical AI assistants and answer engines for research, writing, coding, and everyday workflows.",
+    "order": 2
+  },
+  {
+    "slug": "design-media",
+    "name": "Design & Media",
+    "description": "Browser-based editors, color systems, and visual tools that work without heavy desktop installs.",
+    "order": 3
+  },
+  {
+    "slug": "productivity",
+    "name": "Productivity",
+    "description": "Clean workspaces, whiteboards, and planning tools to organize notes, diagrams, and projects.",
+    "order": 4
+  },
+  {
+    "slug": "learning-docs",
+    "name": "Learning & Docs",
+    "description": "Structured roadmaps, reference manuals, and interactive study guides built by domain experts.",
+    "order": 5
+  },
+  {
+    "slug": "free-utilities",
+    "name": "Free Utilities",
+    "description": "Single-purpose browser utilities for image compression, file transfer, and quick everyday tasks.",
+    "order": 6
+  }
+]

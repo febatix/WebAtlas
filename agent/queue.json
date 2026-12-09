@@ -1,0 +1,32 @@
+{
+  "_comment": "AGENT-ONLY FILE. Excluded from dist/ public builds and robots.txt. Use this file to track research queues, candidate URLs, and rejected domains for your scheduled automation.",
+  "lastRun": "2026-12-08T00:00:00Z",
+  "targetAdditionsPerRun": 3,
+  "searchTopics": [
+    "free browser-based developer tools",
+    "open source productivity web apps",
+    "best free learning websites without signup",
+    "useful single-purpose web utilities"
+  ],
+  "candidateQueue": [
+    {
+      "name": "DevDocs",
+      "url": "https://devdocs.io",
+      "suggestedCategory": "learning-docs",
+      "notes": "Unified offline-capable API documentation browser."
+    },
+    {
+      "name": "TinyWow",
+      "url": "https://tinywow.com",
+      "suggestedCategory": "free-utilities",
+      "notes": "Verify current free limits and ad density before adding."
+    }
+  ],
+  "rejectedDomains": [
+    {
+      "domain": "example-spam-tool.com",
+      "reason": "Requires credit card before showing any utility.",
+      "rejectedAt": "2026-12-08"
+    }
+  ]
+}

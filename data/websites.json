@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "google-search",
+    "name": "Google Search",
+    "url": "https://www.google.com",
+    "domain": "google.com",
+    "category": "search-research",
+    "tagline": "Find web pages, instant calculations, definitions, and live results across the open web.",
+    "summary": "Google Search indexes billions of web pages, documents, and live data sources so you can locate answers, compare products, or research topics in seconds.",
+    "detailedGuide": [
+      "Open google.com and enter plain-language questions, exact phrases inside quotation marks, or quick utility queries like unit conversions, currency rates, and time zones.",
+      "Use built-in search operators to narrow noisy results: type site:domain.com to search inside one website, filetype:pdf to find downloadable guides, or put a minus sign before a word to exclude it.",
+      "Switch to the News, Images, Scholar, or Books tabs directly below the search bar when you need primary sources, visual references, or academic papers instead of general web pages."
+    ],
+    "bestFor": "Everyday web discovery, quick fact lookups, technical troubleshooting, and targeted site searches.",
+    "keyFeatures": [
+      "Exact-match quotes and site: / filetype: search operators",
+      "Built-in calculator, timer, unit converter, and weather cards",
+      "Instant filtering by date range, verbatim match, and content type"
+    ],
+    "proTip": "Add after:2025 or before:2024 to any query to filter results by publication year without opening the Tools menu.",
+    "pricing": "Free",
+    "alternatives": ["perplexity", "wolfram-alpha"],
+    "featured": true,
+    "addedAt": "2026-12-01",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "domain": "perplexity.ai",
+    "category": "ai-tools",
+    "tagline": "Get cited, real-time answers synthesized directly from live web sources.",
+    "summary": "Perplexity combines live web search with AI synthesis, returning concise answers backed by clickable inline citations so you can verify every claim.",
+    "detailedGuide": [
+      "Type a multi-part research question instead of short keywords. Perplexity breaks down your question, reads multiple live web pages, and writes a structured summary with numbered source links.",
+      "Click any citation pill to open the original source page directly and confirm numbers, dates, or technical specifications.",
+      "Use follow-up prompts inside the same thread to compare options, ask for a table, or narrow your search to academic papers or recent news."
+    ],
+    "bestFor": "Fast literature reviews, product comparisons, and checking current events with direct source links.",
+    "keyFeatures": [
+      "Real-time web search with inline clickable citations",
+      "Focus modes for academic papers, writing, and general web",
+      "Threaded follow-up questions that preserve research context"
+    ],
+    "proTip": "Always click through two or three cited primary sources when making financial, medical, or technical decisions.",
+    "pricing": "Freemium",
+    "alternatives": ["google-search", "wolfram-alpha"],
+    "featured": true,
+    "addedAt": "2026-12-01",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "photopea",
+    "name": "Photopea",
+    "url": "https://www.photopea.com",
+    "domain": "photopea.com",
+    "category": "design-media",
+    "tagline": "Edit PSD, Sketch, XD, and RAW image files directly inside your browser.",
+    "summary": "Photopea is a full-featured raster and vector photo editor that runs locally in your browser tab, supporting layers, masks, smart objects, and Photoshop keyboard shortcuts.",
+    "detailedGuide": [
+      "Visit photopea.com and drag any PSD, PNG, JPG, SVG, or PDF file straight into the browser window. Your files are processed locally on your device rather than uploaded to a remote server.",
+      "Use standard layer masks, adjustment layers, healing brushes, and pen tools just as you would in desktop image editors.",
+      "Export finished graphics via File > Export As to choose exact dimensions, PNG transparency, WebP compression, or layered PSD backup."
+    ],
+    "bestFor": "Quick thumbnail edits, opening PSD templates on low-RAM laptops, and photo retouching without installing heavy software.",
+    "keyFeatures": [
+      "Native support for PSD, AI, Sketch, Figma, and RAW files",
+      "Runs locally in the browser with no account required",
+      "Familiar Photoshop-style shortcuts, layers, and blend modes"
+    ],
+    "proTip": "Press Ctrl+Alt+Shift+S (or Cmd+Option+Shift+S) to open the quick export dialog with live file-size preview.",
+    "pricing": "Freemium",
+    "alternatives": ["squoosh", "coolors"],
+    "featured": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com",
+    "domain": "excalidraw.com",
+    "category": "productivity",
+    "tagline": "Sketch clean hand-drawn system diagrams, wireframes, and flowcharts instantly.",
+    "summary": "Excalidraw is an open-source virtual whiteboard designed for drawing architecture diagrams, UI wireframes, and visual notes with a warm hand-sketched aesthetic.",
+    "detailedGuide": [
+      "Open excalidraw.com and start drawing immediately with zero signup. Pick rectangles, arrows, diamonds, or freehand strokes from the top toolbar.",
+      "Bind arrows to shapes so connectors stay attached automatically when you move boxes around while refining a flowchart.",
+      "Export your diagram as a crisp SVG or transparent PNG, or click Live Collaboration to share an end-to-end encrypted editing link with teammates."
+    ],
+    "bestFor": "Software architecture diagrams, quick UI wireframes, teaching visuals, and brainstorming sessions.",
+    "keyFeatures": [
+      "Instant browser canvas with end-to-end encrypted live collaboration",
+      "Community icon libraries for cloud, UI, and system design shapes",
+      "Clean PNG, SVG, and reusable .excalidraw file exports"
+    ],
+    "proTip": "Press Ctrl+Shift+E to export a transparent PNG with embedded scene data so you can re-open and edit the image later.",
+    "pricing": "Open Source",
+    "alternatives": ["notion"],
+    "featured": false,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "wayback-machine",
+    "name": "Wayback Machine",
+    "url": "https://web.archive.org",
+    "domain": "web.archive.org",
+    "category": "search-research",
+    "tagline": "Inspect historical snapshots of websites and recover vanished pages.",
+    "summary": "Maintained by the Internet Archive, the Wayback Machine stores hundreds of billions of archived web pages so you can view past versions of sites or retrieve broken links.",
+    "detailedGuide": [
+      "Paste any website URL into the search bar at web.archive.org to see a calendar timeline of every date the page was captured.",
+      "Click a highlighted date and timestamp to load the archived snapshot exactly as it appeared on that day.",
+      "Use the Save Page Now tool on the homepage whenever you want to preserve an important article, reference table, or citation before it changes or goes offline."
+    ],
+    "bestFor": "Recovering dead links, checking historical pricing or documentation, and preserving public research citations.",
+    "keyFeatures": [
+      "Calendar timeline showing snapshots going back to 1996",
+      "Save Page Now feature for instant on-demand archiving",
+      "Changes view to compare text differences between two dates"
+    ],
+    "proTip": "Paste a broken URL into web.archive.org/web/*/YOUR-URL to jump straight to the snapshot calendar.",
+    "pricing": "Free",
+    "alternatives": ["google-search"],
+    "featured": false,
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "mdn-web-docs",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "domain": "developer.mozilla.org",
+    "category": "learning-docs",
+    "tagline": "Read authoritative references and live examples for HTML, CSS, and JavaScript.",
+    "summary": "MDN Web Docs is the standard community-maintained reference for open web technologies, combining clear explanations, interactive code sandboxes, and browser compatibility tables.",
+    "detailedGuide": [
+      "Search for any HTML element, CSS property, or JavaScript Web API to get syntax, parameter descriptions, and runnable live examples at the top of the page.",
+      "Scroll to the Browser Compatibility table at the bottom of every reference page to confirm whether a feature works safely across Chrome, Firefox, and Safari.",
+      "Follow the Learn Web Development structured track if you are building core fundamentals from scratch."
+    ],
+    "bestFor": "Web developers, students learning frontend engineering, and checking exact CSS or JavaScript behavior.",
+    "keyFeatures": [
+      "Interactive live code editors embedded inside reference pages",
+      "Up-to-date Baseline and browser compatibility matrices",
+      "Accessibility and web security best-practice guides"
+    ],
+    "proTip": "Append mdn to any CSS or JS search query in your browser bar to land directly on the official reference page.",
+    "pricing": "Free",
+    "alternatives": ["roadmap-sh"],
+    "featured": true,
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "squoosh",
+    "name": "Squoosh",
+    "url": "https://squoosh.app",
+    "domain": "squoosh.app",
+    "category": "free-utilities",
+    "tagline": "Shrink images to WebP or AVIF with a live side-by-side quality slider.",
+    "summary": "Built by the Google Chrome Labs team, Squoosh compresses and converts images entirely inside your browser so you can cut website page weight without visible quality loss.",
+    "detailedGuide": [
+      "Drop a large PNG or JPG onto squoosh.app. The split-screen preview immediately compares the original image on the left with the compressed output on the right.",
+      "Select MozJPEG, WebP, or AVIF in the right-hand panel and drag the quality slider while zooming in to inspect fine text and edges.",
+      "Toggle Resize when preparing hero images or thumbnails so you never ship oversized 4K photos into small containers."
+    ],
+    "bestFor": "Optimizing website images for faster Core Web Vitals, converting PNGs to WebP/AVIF, and private offline compression.",
+    "keyFeatures": [
+      "100% client-side compression using WebAssembly codecs",
+      "Interactive split-screen slider with real-time file size delta",
+      "Supports AVIF, WebP, MozJPEG, OxiPNG, and resizing"
+    ],
+    "proTip": "Install Squoosh as a Progressive Web App from your browser address bar to compress images completely offline.",
+    "pricing": "Open Source",
+    "alternatives": ["photopea"],
+    "featured": false,
+    "addedAt": "2026-12-04",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "wolfram-alpha",
+    "name": "WolframAlpha",
+    "url": "https://www.wolframalpha.com",
+    "domain": "wolframalpha.com",
+    "category": "search-research",
+    "tagline": "Compute symbolic math, physics formulas, statistics, and curated datasets.",
+    "summary": "Unlike standard search engines that return links, WolframAlpha computes answers directly from structured algorithms and curated scientific data.",
+    "detailedGuide": [
+      "Enter an equation, integral, matrix operation, chemical formula, or statistical distribution directly into the input box using natural English or math notation.",
+      "Inspect the generated plots, alternative algebraic forms, roots, and numerical approximations returned in clean result pods.",
+      "Compare real-world data such as nutrition values, country populations, mortgage amortization, or astronomical positions."
+    ],
+    "bestFor": "STEM students, engineers verifying calculus or linear algebra steps, and structured data computations.",
+    "keyFeatures": [
+      "Symbolic algebra, calculus, and differential equation solver",
+      "Interactive 2D/3D function plotting and unit-aware physics",
+      "Verified datasets for chemistry, finance, and demographics"
+    ],
+    "proTip": "Use plain comparisons like 'compare GDP of India and Japan since 2000' to generate instant side-by-side charts.",
+    "pricing": "Freemium",
+    "alternatives": ["google-search", "perplexity"],
+    "featured": false,
+    "addedAt": "2026-12-04",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "coolors",
+    "name": "Coolors",
+    "url": "https://coolors.co",
+    "domain": "coolors.co",
+    "category": "design-media",
+    "tagline": "Generate balanced color palettes and test WCAG contrast ratios fast.",
+    "summary": "Coolors helps designers and developers build harmonious color systems, check text accessibility contrast, and export ready-to-use CSS variables.",
+    "detailedGuide": [
+      "Open the palette generator and press the Spacebar to cycle through curated five-color combinations. Click the lock icon on any color you want to keep while regenerating the rest.",
+      "Open the Contrast Checker tool to verify that your text and background hex codes meet WCAG AA (4.5:1) or AAA accessibility contrast before writing CSS.",
+      "Click Export to copy CSS custom properties, Tailwind config objects, or SCSS variables directly into your project."
+    ],
+    "bestFor": "Picking cohesive UI color palettes, checking accessibility contrast, and extracting colors from reference photos.",
+    "keyFeatures": [
+      "One-key Spacebar palette generation with color locking",
+      "Built-in WCAG contrast checker and color-blindness simulator",
+      "Direct export to CSS variables, SVG, PDF, and Tailwind"
+    ],
+    "proTip": "Click the glasses icon in the generator toolbar to preview how your palette looks across different types of color vision deficiency.",
+    "pricing": "Freemium",
+    "alternatives": ["photopea"],
+    "featured": false,
+    "addedAt": "2026-12-05",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "roadmap-sh",
+    "name": "roadmap.sh",
+    "url": "https://roadmap.sh",
+    "domain": "roadmap.sh",
+    "category": "learning-docs",
+    "tagline": "Follow community-built visual learning paths for developer and tech careers.",
+    "summary": "roadmap.sh maps out step-by-step skill trees for frontend, backend, DevOps, AI, cybersecurity, and more, linking each topic to free study resources.",
+    "detailedGuide": [
+      "Choose a role-based roadmap (like Frontend or Backend) or a skill-based roadmap (like Python, SQL, or Git) from the homepage.",
+      "Click any node on the interactive flowchart to open a side panel with a concise overview and links to free articles, videos, and official docs.",
+      "Track your learning progress by marking topics as Done or In Progress so you always know what to study next."
+    ],
+    "bestFor": "Self-taught developers, college students planning a study path, and engineers switching specialties.",
+    "keyFeatures": [
+      "Interactive visual roadmaps across 30+ tech roles and skills",
+      "Curated free learning links attached to every topic node",
+      "Project ideas and interview practice questions per track"
+    ],
+    "proTip": "Focus only on the purple recommended path nodes first before exploring optional side branches.",
+    "pricing": "Open Source",
+    "alternatives": ["mdn-web-docs"],
+    "featured": false,
+    "addedAt": "2026-12-05",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "url": "https://www.notion.so",
+    "domain": "notion.so",
+    "category": "productivity",
+    "tagline": "Combine docs, relational databases, and project trackers in one workspace.",
+    "summary": "Notion lets individuals and teams write clean notes, organize wikis, and turn simple tables into kanban boards, calendars, and filtered galleries.",
+    "detailedGuide": [
+      "Create a page and type / to insert headings, callouts, checklists, toggle lists, or embedded tables without touching menus.",
+      "Use Databases to track recurring workflows like content calendars, study schedules, or reading lists, switching views between Table, Board, and Calendar.",
+      "Share any individual page publicly as a read-only web link when you need a quick portfolio, guide, or class handout."
+    ],
+    "bestFor": "Personal knowledge bases, content planning calendars, study notes, and lightweight team wikis.",
+    "keyFeatures": [
+      "Flexible block editor with clean Markdown shortcuts",
+      "Relational databases with Table, Board, List, and Calendar views",
+      "Cross-platform sync across web, desktop, and mobile"
+    ],
+    "proTip": "Start with one simple inbox page and two databases rather than building complex nested dashboards on day one.",
+    "pricing": "Freemium",
+    "alternatives": ["excalidraw"],
+    "featured": false,
+    "addedAt": "2026-12-06",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "localsend",
+    "name": "LocalSend",
+    "url": "https://localsend.org",
+    "domain": "localsend.org",
+    "category": "free-utilities",
+    "tagline": "Send files and text between nearby devices over local Wi-Fi without cloud uploads.",
+    "summary": "LocalSend is a free, open-source alternative to AirDrop that transfers photos, videos, and folders directly across Android, iOS, Windows, macOS, and Linux.",
+    "detailedGuide": [
+      "Visit localsend.org to download the lightweight app on any two devices connected to the same Wi-Fi network or mobile hotspot.",
+      "Open LocalSend on both devices: each device appears automatically with a random alias name, requiring no login, account, or internet bandwidth.",
+      "Select files, folders, or clipboard text on the sender and tap the receiver device to transfer at full local network speed."
+    ],
+    "bestFor": "Moving large videos between phone and PC, sharing files offline, and cross-platform transfers without cables.",
+    "keyFeatures": [
+      "Works across Windows, macOS, Linux, Android, and iOS",
+      "Encrypted local Wi-Fi transfer with no file-size limits",
+      "Zero accounts, zero cloud servers, and completely open source"
+    ],
+    "proTip": "Turn on Quick Save in Settings when transferring batches of files between your own phone and laptop.",
+    "pricing": "Open Source",
+    "alternatives": ["squoosh"],
+    "featured": false,
+    "addedAt": "2026-12-06",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "free-programming-books",
+    "name": "Free Programming Books",
+    "url": "https://github.com/EbookFoundation/free-programming-books",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A community-maintained library of free programming books in dozens of languages.",
+    "summary": "The Free Programming Books repository collects thousands of legally free books, courses, cheat sheets, and language references, organised by topic and spoken language.",
+    "detailedGuide": [
+      "Open the repository on GitHub and use the table of contents to jump to your language, framework, or subject area instead of scrolling the whole list.",
+      "Follow the language index pages to find books, interactive courses, and playgrounds that are free to read from the publisher or author.",
+      "Use GitHub's search inside the repository when you already know the title or author, then check the licence before downloading or redistributing anything."
+    ],
+    "bestFor": "Learners who want no-cost books and structured reading lists for programming, computer science, and adjacent technical fields.",
+    "keyFeatures": [
+      "Thousands of free books and courses organised by language and topic",
+      "Separate indexes for dozens of spoken languages",
+      "Community review and link maintenance through GitHub pull requests"
+    ],
+    "proTip": "Open the repository's raw Markdown index on a phone or e-reader for a distraction-free reading list that still links to every book.",
+    "pricing": "Open Source",
+    "alternatives": ["mdn-web-docs", "roadmap-sh"],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "public-apis",
+    "name": "Public APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Browse a collective list of free APIs for software and web development.",
+    "summary": "Public APIs is a maintained index of free and freemium APIs, grouped by domain such as weather, finance, maps, and machine learning, with authentication and CORS notes.",
+    "detailedGuide": [
+      "Open the repository and scan the category index at the top to find the domain your project needs, from geocoding to currency rates.",
+      "Read each row's authentication, HTTPS, and CORS columns before wiring a request; those three fields decide whether a browser-only app can call the API directly.",
+      "Click the direct documentation link for the service you chose and confirm its current rate limits, terms, and free-tier quotas on the provider's own site."
+    ],
+    "bestFor": "Developers looking for a quick shortlist of APIs to prototype with, especially when they need a free tier and browser-safe CORS support.",
+    "keyFeatures": [
+      "Hundreds of APIs grouped into practical categories",
+      "Authentication, HTTPS, and CORS status shown for every entry",
+      "Community-maintained with a clear contribution guide"
+    ],
+    "proTip": "Filter for APIs marked No authentication and Yes CORS when you want a front-end-only prototype that works without a backend proxy.",
+    "pricing": "Open Source",
+    "alternatives": ["free-programming-books", "mdn-web-docs"],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  }
+]

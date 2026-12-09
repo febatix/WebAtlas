@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-12-09T02:02:20.113Z",
+  "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
+  "logos": {
+    "google-search": {
+      "file": "assets/logos/google-search.ico",
+      "source": "https://www.google.com/favicon.ico",
+      "page": "https://www.google.com/",
+      "contentType": "image/x-icon",
+      "bytes": 5430,
+      "sha256": "6da5620880159634",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:51:59.422Z"
+    },
+    "perplexity": {
+      "file": "assets/logos/perplexity.png",
+      "source": "https://www.perplexity.ai/apple-touch-icon.png",
+      "page": "https://www.perplexity.ai/",
+      "contentType": "image/png",
+      "bytes": 8912,
+      "sha256": "52ec4e92be76dca9",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:52:00.043Z"
+    },
+    "photopea": {
+      "file": "assets/logos/photopea.png",
+      "source": "https://www.photopea.com/promo/icon512.png",
+      "page": "https://www.photopea.com/",
+      "contentType": "image/png",
+      "bytes": 17293,
+      "sha256": "827ae434531bf0ad",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:52:01.466Z"
+    },
+    "excalidraw": {
+      "file": "assets/logos/excalidraw.png",
+      "source": "https://excalidraw.com/apple-touch-icon.png",
+      "page": "https://excalidraw.com/",
+      "contentType": "image/png",
+      "bytes": 4182,
+      "sha256": "b6a6c4464319a3b1",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-08T16:52:55.987Z"
+    },
+    "wayback-machine": {
+      "file": "assets/logos/wayback-machine.ico",
+      "source": "https://web-static.archive.org/_static/images/archive.ico",
+      "page": "https://web.archive.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 4286,
+      "sha256": "abac83a6e6813515",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:52:59.260Z"
+    },
+    "mdn-web-docs": {
+      "file": "assets/logos/mdn-web-docs.png",
+      "source": "https://developer.mozilla.org/apple-touch-icon.png",
+      "page": "https://developer.mozilla.org/en-US/",
+      "contentType": "image/png",
+      "bytes": 2171,
+      "sha256": "b9bbd8ac23a561e1",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:53:01.889Z"
+    },
+    "squoosh": {
+      "file": "assets/logos/squoosh.png",
+      "source": "https://squoosh.app/c/icon-large-maskable-c2078ced.png",
+      "page": "https://squoosh.app/",
+      "contentType": "image/png",
+      "bytes": 34541,
+      "sha256": "333f8909fbc77e83",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:53:03.257Z"
+    },
+    "wolfram-alpha": {
+      "file": "assets/logos/wolfram-alpha.ico",
+      "source": "https://www.wolframalpha.com/_next/static/images/favicon_b48d893b991ff67016124a4d51822e63.ico",
+      "page": "https://www.wolframalpha.com/",
+      "contentType": "image/x-icon",
+      "bytes": 27054,
+      "sha256": "4bd93b0250508831",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:53:06.313Z"
+    },
+    "roadmap-sh": {
+      "file": "assets/logos/roadmap-sh.png",
+      "source": "https://roadmap.sh/manifest/apple-touch-icon.png",
+      "page": "https://roadmap.sh/",
+      "contentType": "image/png",
+      "bytes": 1969,
+      "sha256": "5187b3a714370535",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-08T16:53:07.512Z"
+    },
+    "notion": {
+      "file": "assets/logos/notion.svg",
+      "source": "https://www.notion.com/front-static/shared/logos/block-sticker.svg",
+      "page": "https://www.notion.so/",
+      "contentType": "image/svg+xml",
+      "bytes": 2655,
+      "sha256": "d4ce4fbc5006dc93",
+      "rel": "official",
+      "sizes": "",
+      "fetchedAt": "2026-12-08T16:54:15.949Z"
+    },
+    "localsend": {
+      "file": "assets/logos/localsend.png",
+      "source": "https://localsend.org/apple-touch-icon.png",
+      "page": "https://localsend.org/",
+      "contentType": "image/png",
+      "bytes": 4265,
+      "sha256": "bfe072d9dc6b19dc",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-08T16:53:09.868Z"
+    },
+    "free-programming-books": {
+      "file": "assets/logos/free-programming-books.png",
+      "source": "https://avatars.githubusercontent.com/u/14127308?v=4",
+      "page": "https://github.com/EbookFoundation/free-programming-books",
+      "contentType": "image/png",
+      "bytes": 31139,
+      "sha256": "08b2ac0f200fc02c",
+      "rel": "official",
+      "sizes": "",
+      "fetchedAt": "2026-12-09T02:02:18.494Z"
+    },
+    "public-apis": {
+      "file": "assets/logos/public-apis.png",
+      "source": "https://avatars.githubusercontent.com/u/51121562?v=4",
+      "page": "https://github.com/public-apis/public-apis",
+      "contentType": "image/png",
+      "bytes": 3215,
+      "sha256": "93d33927dfb6721f",
+      "rel": "official",
+      "sizes": "",
+      "fetchedAt": "2026-12-09T02:02:19.706Z"
+    }
+  }
+}

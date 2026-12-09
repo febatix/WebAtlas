@@ -1,0 +1,11 @@
+{
+  "siteName": "WebAtlas",
+  "siteUrl": "https://mukund-buddy.github.io/WebAtlas",
+  "basePath": "",
+  "tagline": "Curated index of genuinely useful websites",
+  "description": "Discover handpicked websites, free online tools, and practical web resources with clear guides on how to get the most out of every link.",
+  "language": "en",
+  "author": "Mukund",
+  "githubRepo": "https://github.com/mukund-buddy/WebAtlas",
+  "defaultOgImage": "/assets/og-cover.svg"
+}
