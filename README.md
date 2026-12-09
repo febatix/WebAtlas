@@ -2,6 +2,8 @@
 
 A fast, zero-dependency static directory built with plain HTML, CSS, and JavaScript. It generates a full page for every website and discipline, a private local-only collection with notes, an installable PWA, and machine-readable files for search engines and AI agents.
 
+**Live site:** https://mukund-buddy.github.io/WebAtlas/
+
 ## What is in the box
 
 - **Editorial directory** — hand-checked website entries, priced and categorised, each with a field guide.
