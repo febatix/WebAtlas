@@ -483,5 +483,92 @@
     "featured": false,
     "addedAt": "2026-12-09",
     "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "yt-dlp",
+    "name": "yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "domain": "github.com",
+    "category": "free-utilities",
+    "tagline": "Download video and audio from over a thousand sites with one command.",
+    "summary": "yt-dlp is a free command line tool that saves video and audio from YouTube and many other websites. It is a faster, actively maintained fork of youtube-dl and runs on Windows, macOS and Linux. The project is public and maintained by a large community.",
+    "detailedGuide": [
+      "Install it with pip, Homebrew or a prebuilt binary from the releases page, then run yt-dlp followed by a page link to download at the best quality available.",
+      "Use flags such as -f to pick a format, -x to extract audio only, and --playlist-start or --playlist-end to grab just part of a playlist.",
+      "Pass -o with a name template to keep file names tidy, and add --cookies-from-browser so private or age restricted pages work."
+    ],
+    "bestFor": "People who want to keep their own copies of videos and audio offline.",
+    "keyFeatures": [
+      "Works with more than a thousand video and audio sites",
+      "Unlicense, so it is free to use and modify",
+      "Format, quality and playlist controls from the command line"
+    ],
+    "proTip": "Run yt-dlp -U to update the tool, because sites change often and old builds stop working.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "squoosh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "rustdesk",
+    "name": "RustDesk",
+    "url": "https://github.com/rustdesk/rustdesk",
+    "domain": "github.com",
+    "category": "productivity",
+    "tagline": "Free remote desktop access you can run on your own server.",
+    "summary": "RustDesk is an open source remote desktop app, built as a free alternative to TeamViewer and AnyDesk. You can connect through the public relay servers or host the relay yourself for full control of your data. It works on Windows, macOS, Linux, Android and iOS.",
+    "detailedGuide": [
+      "Download the app for both computers, open it and note the nine digit ID and password shown on the machine you want to reach.",
+      "Enter that ID from the other computer, accept the prompt, and the remote screen opens in a window you can resize.",
+      "For regular use, set a permanent password and host your own relay server so sessions never pass through a third party."
+    ],
+    "bestFor": "People who need to help family or reach their own computers from a distance.",
+    "keyFeatures": [
+      "AGPL-3.0 licence with a self hosted relay option",
+      "File transfer and clipboard sharing inside a session",
+      "Clients for desktop and mobile"
+    ],
+    "proTip": "Save trusted devices in the address book so you do not have to type an ID every time.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "mermaid-live",
+    "name": "Mermaid Live Editor",
+    "url": "https://mermaid.live",
+    "domain": "mermaid.live",
+    "category": "design-media",
+    "tagline": "Turn plain text into flowcharts and diagrams in the browser.",
+    "summary": "Mermaid Live Editor draws flowcharts, sequence diagrams, Gantt charts and class diagrams from short text code. The diagram redraws as you type, so changes take seconds. It is the official online editor for the open source Mermaid project and needs no account.",
+    "detailedGuide": [
+      "Open mermaid.live and pick a sample diagram from the templates menu to see the text syntax.",
+      "Replace the sample lines with your own steps, and watch the preview update on the right as you type.",
+      "Export the result as PNG or SVG, or copy the text code into GitHub, Notion or any Markdown file that supports Mermaid."
+    ],
+    "bestFor": "Anyone who needs a clean diagram without dragging shapes around.",
+    "keyFeatures": [
+      "Live preview of every change as you type",
+      "Export to PNG, SVG or a shareable edit link",
+      "Mermaid is MIT licensed and works inside Markdown"
+    ],
+    "proTip": "Keep the code in your notes next to the image, so you can fix the diagram later without redrawing it.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "excalidraw",
+      "tldraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]
