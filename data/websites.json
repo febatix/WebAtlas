@@ -570,5 +570,90 @@
     "featured": false,
     "addedAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "freecodecamp",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org",
+    "domain": "freecodecamp.org",
+    "category": "learning-docs",
+    "tagline": "Learn to code free with full courses, projects, and certifications.",
+    "summary": "freeCodeCamp teaches web development, data science, and machine learning through hands-on lessons in the browser. Every course, project, and certification is free and open source.",
+    "detailedGuide": [
+      "Open freecodecamp.org and pick a certification, from Responsive Web Design to Machine Learning with Python. Lessons start at the very beginning, so no setup is needed.",
+      "Each step asks you to write code in the editor and run it straight away. The site checks your answer at once and shows the tests that still fail.",
+      "Finish the five projects in a certification to claim its free certificate. Adapt the same projects for your own portfolio, and join the forum or the Discord for help."
+    ],
+    "bestFor": "Beginners who want a structured, free coding path and working projects for a portfolio.",
+    "keyFeatures": [
+      "Hundreds of hours of interactive lessons and projects",
+      "Free verified certifications in web development and data science",
+      "Built-in editor with instant test results"
+    ],
+    "proTip": "Use the curriculum search box on the site to jump straight to one topic instead of scrolling the whole map.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "roadmap-sh",
+      "mdn-web-docs"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "slug": "have-i-been-pwned",
+    "name": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com",
+    "domain": "haveibeenpwned.com",
+    "category": "free-utilities",
+    "tagline": "Check if your email or password leaked in a known data breach.",
+    "summary": "Have I Been Pwned collects known data breaches and lets you search them by email address. It tells you which breaches touched your account and what data was exposed.",
+    "detailedGuide": [
+      "Open haveibeenpwned.com and enter your email address. The site lists every breach that included it, with the date and the kinds of data taken, such as emails, passwords, or phone numbers.",
+      "Read the advice under each breach: change the password there, turn on two-factor login, and stop reusing that password on other sites.",
+      "Check a password on the passwords page before you use it. The page shows how many times that exact password appeared in public leaks, without storing what you typed."
+    ],
+    "bestFor": "Anyone who wants to check old and current accounts and block reused passwords.",
+    "keyFeatures": [
+      "Free email search across thousands of known breaches",
+      "Password check that does not upload the password itself",
+      "Email alerts when a new breach includes your address"
+    ],
+    "proTip": "Sign up for the free notify service so the site emails you when your address shows up in a new breach.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "google-search"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "slug": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org",
+    "domain": "openstreetmap.org",
+    "category": "search-research",
+    "tagline": "Free open map of the world that anyone can read and improve.",
+    "summary": "OpenStreetMap is a community-built map that covers every country, with streets, shops, footpaths, and landmarks. The data is open, so anyone can use it for apps, research, or offline maps.",
+    "detailedGuide": [
+      "Open openstreetmap.org and search for a place, then zoom in to see streets, paths, and points of interest that other maps often skip.",
+      "Right-click any spot to see its coordinates and a list of nearby objects. Use the share button to copy a link or get directions from another map tool.",
+      "Click Edit to contribute: trace a missing road, add a shop, or fix a wrong name. Install one of the free phone apps to keep the map offline."
+    ],
+    "bestFor": "Navigation without a closed map service, local map data, and map data for apps or study.",
+    "keyFeatures": [
+      "Complete open map data in many languages",
+      "Free offline map apps for phone",
+      "Community editing with no paid plan"
+    ],
+    "proTip": "Use the share panel to copy exact coordinates for any point instead of reading them by hand.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "google-search"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
   }
 ]
