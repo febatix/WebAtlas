@@ -1,1 +1,172 @@
-[]
+[
+  {
+    "slug": "google-search",
+    "name": "Google Search",
+    "url": "https://www.google.com",
+    "domain": "google.com",
+    "category": "search-research",
+    "tagline": "Find web pages, instant calculations, definitions, and live results across the open web.",
+    "summary": "Google Search indexes billions of web pages, documents, and live data sources so you can locate answers, compare products, or research topics in seconds.",
+    "detailedGuide": [
+      "Open google.com and enter plain-language questions, exact phrases inside quotation marks, or quick utility queries like unit conversions, currency rates, and time zones.",
+      "Use built-in search operators to narrow noisy results: type site:domain.com to search inside one website, filetype:pdf to find downloadable guides, or put a minus sign before a word to exclude it.",
+      "Switch to the News, Images, Scholar, or Books tabs directly below the search bar when you need primary sources, visual references, or academic papers instead of general web pages."
+    ],
+    "bestFor": "Everyday web discovery, quick fact lookups, technical troubleshooting, and targeted site searches.",
+    "keyFeatures": [
+      "Exact-match quotes and site: / filetype: search operators",
+      "Built-in calculator, timer, unit converter, and weather cards",
+      "Instant filtering by date range, verbatim match, and content type"
+    ],
+    "proTip": "Add after:2025 or before:2024 to any query to filter results by publication year without opening the Tools menu.",
+    "pricing": "Free",
+    "alternatives": [
+      "perplexity",
+      "wolfram-alpha"
+    ],
+    "featured": true,
+    "addedAt": "2026-12-01",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "domain": "perplexity.ai",
+    "category": "ai-tools",
+    "tagline": "Get cited, real-time answers synthesized directly from live web sources.",
+    "summary": "Perplexity combines live web search with AI synthesis, returning concise answers backed by clickable inline citations so you can verify every claim.",
+    "detailedGuide": [
+      "Type a multi-part research question instead of short keywords. Perplexity breaks down your question, reads multiple live web pages, and writes a structured summary with numbered source links.",
+      "Click any citation pill to open the original source page directly and confirm numbers, dates, or technical specifications.",
+      "Use follow-up prompts inside the same thread to compare options, ask for a table, or narrow your search to academic papers or recent news."
+    ],
+    "bestFor": "Fast literature reviews, product comparisons, and checking current events with direct source links.",
+    "keyFeatures": [
+      "Real-time web search with inline clickable citations",
+      "Focus modes for academic papers, writing, and general web",
+      "Threaded follow-up questions that preserve research context"
+    ],
+    "proTip": "Always click through two or three cited primary sources when making financial, medical, or technical decisions.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "google-search",
+      "wolfram-alpha"
+    ],
+    "featured": true,
+    "addedAt": "2026-12-01",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "photopea",
+    "name": "Photopea",
+    "url": "https://www.photopea.com",
+    "domain": "photopea.com",
+    "category": "design-media",
+    "tagline": "Edit PSD, Sketch, XD, and RAW image files directly inside your browser.",
+    "summary": "Photopea is a full-featured raster and vector photo editor that runs locally in your browser tab, supporting layers, masks, smart objects, and Photoshop keyboard shortcuts.",
+    "detailedGuide": [
+      "Visit photopea.com and drag any PSD, PNG, JPG, SVG, or PDF file straight into the browser window. Your files are processed locally on your device rather than uploaded to a remote server.",
+      "Use standard layer masks, adjustment layers, healing brushes, and pen tools just as you would in desktop image editors.",
+      "Export finished graphics via File > Export As to choose exact dimensions, PNG transparency, WebP compression, or layered PSD backup."
+    ],
+    "bestFor": "Quick thumbnail edits, opening PSD templates on low-RAM laptops, and photo retouching without installing heavy software.",
+    "keyFeatures": [
+      "Native support for PSD, AI, Sketch, Figma, and RAW files",
+      "Runs locally in the browser with no account required",
+      "Familiar Photoshop-style shortcuts, layers, and blend modes"
+    ],
+    "proTip": "Press Ctrl+Alt+Shift+S (or Cmd+Option+Shift+S) to open the quick export dialog with live file-size preview.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "squoosh",
+      "coolors"
+    ],
+    "featured": true,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com",
+    "domain": "excalidraw.com",
+    "category": "productivity",
+    "tagline": "Sketch clean hand-drawn system diagrams, wireframes, and flowcharts instantly.",
+    "summary": "Excalidraw is an open-source virtual whiteboard designed for drawing architecture diagrams, UI wireframes, and visual notes with a warm hand-sketched aesthetic.",
+    "detailedGuide": [
+      "Open excalidraw.com and start drawing immediately with zero signup. Pick rectangles, arrows, diamonds, or freehand strokes from the top toolbar.",
+      "Bind arrows to shapes so connectors stay attached automatically when you move boxes around while refining a flowchart.",
+      "Export your diagram as a crisp SVG or transparent PNG, or click Live Collaboration to share an end-to-end encrypted editing link with teammates."
+    ],
+    "bestFor": "Software architecture diagrams, quick UI wireframes, teaching visuals, and brainstorming sessions.",
+    "keyFeatures": [
+      "Instant browser canvas with end-to-end encrypted live collaboration",
+      "Community icon libraries for cloud, UI, and system design shapes",
+      "Clean PNG, SVG, and reusable .excalidraw file exports"
+    ],
+    "proTip": "Press Ctrl+Shift+E to export a transparent PNG with embedded scene data so you can re-open and edit the image later.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-02",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "wayback-machine",
+    "name": "Wayback Machine",
+    "url": "https://web.archive.org",
+    "domain": "web.archive.org",
+    "category": "search-research",
+    "tagline": "Inspect historical snapshots of websites and recover vanished pages.",
+    "summary": "Maintained by the Internet Archive, the Wayback Machine stores hundreds of billions of archived web pages so you can view past versions of sites or retrieve broken links.",
+    "detailedGuide": [
+      "Paste any website URL into the search bar at web.archive.org to see a calendar timeline of every date the page was captured.",
+      "Click a highlighted date and timestamp to load the archived snapshot exactly as it appeared on that day.",
+      "Use the Save Page Now tool on the homepage whenever you want to preserve an important article, reference table, or citation before it changes or goes offline."
+    ],
+    "bestFor": "Recovering dead links, checking historical pricing or documentation, and preserving public research citations.",
+    "keyFeatures": [
+      "Calendar timeline showing snapshots going back to 1996",
+      "Save Page Now feature for instant on-demand archiving",
+      "Changes view to compare text differences between two dates"
+    ],
+    "proTip": "Paste a broken URL into web.archive.org/web/*/YOUR-URL to jump straight to the snapshot calendar.",
+    "pricing": "Free",
+    "alternatives": [
+      "google-search"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "slug": "mdn-web-docs",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "domain": "developer.mozilla.org",
+    "category": "learning-docs",
+    "tagline": "Read authoritative references and live examples for HTML, CSS, and JavaScript.",
+    "summary": "MDN Web Docs is the standard community-maintained reference for open web technologies, combining clear explanations, interactive code sandboxes, and browser compatibility tables.",
+    "detailedGuide": [
+      "Search for any HTML element, CSS property, or JavaScript Web API to get syntax, parameter descriptions, and runnable live examples at the top of the page.",
+      "Scroll to the Browser Compatibility table at the bottom of every reference page to confirm whether a feature works safely across Chrome, Firefox, and Safari.",
+      "Follow the Learn Web Development structured track if you are building core fundamentals from scratch."
+    ],
+    "bestFor": "Web developers, students learning frontend engineering, and checking exact CSS or JavaScript behavior.",
+    "keyFeatures": [
+      "Interactive live code editors embedded inside reference pages",
+      "Up-to-date Baseline and browser compatibility matrices",
+      "Accessibility and web security best-practice guides"
+    ],
+    "proTip": "Append mdn to any CSS or JS search query in your browser bar to land directly on the official reference page.",
+    "pricing": "Free",
+    "alternatives": [
+      "roadmap-sh"
+    ],
+    "featured": true,
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-08"
+  },
