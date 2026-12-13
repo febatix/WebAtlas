@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "hoppscotch",
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "domain": "hoppscotch.io",
+    "category": "free-utilities",
+    "tagline": "Send API requests from your browser without installing desktop software.",
+    "summary": "Hoppscotch is an open source API client that runs in the browser. You can send REST, GraphQL, WebSocket, SSE and MQTT requests, inspect responses, and save requests into collections. It needs no account for basic use and the whole project is MIT licensed.",
+    "detailedGuide": [
+      "Open the site and pick a method such as GET, then paste an endpoint like a public test API and press Send. The response, status code, headers and timing appear in the right panel.",
+      "Organise your work into collections and environments, so tokens and base URLs stay in one place and you can swap between a test and production server.",
+      "Share a collection link with a teammate, or use the code snippet button to copy the same request as curl or JavaScript for your own project."
+    ],
+    "bestFor": "Developers testing APIs quickly, and anyone without admin rights to install a desktop API client.",
+    "keyFeatures": [
+      "Open source under the MIT licence",
+      "REST, GraphQL, WebSocket, SSE and MQTT support",
+      "Collections, environments and shareable links",
+      "Works in the browser with no install"
+    ],
+    "proTip": "Save your tokens as environment variables instead of pasting them into each request. It keeps secrets out of shared collection links.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "regex101",
+      "public-apis"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "carbon",
+    "name": "Carbon",
+    "url": "https://carbon.now.sh",
+    "domain": "carbon.now.sh",
+    "category": "design-media",
+    "tagline": "Turn code into clean, shareable images for posts, slides and documentation.",
+    "summary": "Carbon creates good looking images of source code. Paste a snippet, choose a theme and window style, and export a PNG or SVG. It is a favourite for posts on social media, blog headers and teaching slides, and it is MIT licensed open source.",
+    "detailedGuide": [
+      "Paste your code into the editor. Syntax highlighting is picked up from the language you select, and the preview updates as you type.",
+      "Open the settings panel to change the theme, font, padding, window controls and background. Use the colour picker to match your brand or blog.",
+      "Export as PNG or SVG, or copy the image straight to the clipboard. For a whole series, keep the same settings so every image in the set looks the same."
+    ],
+    "bestFor": "Bloggers, teachers and developers who share code snippets as images.",
+    "keyFeatures": [
+      "Open source under the MIT licence",
+      "Many themes, fonts and window styles",
+      "PNG and SVG export, or copy to clipboard",
+      "No account or install needed"
+    ],
+    "proTip": "Keep snippets under about 20 lines. Small code reads better in a feed, and the default padding makes long files look cramped.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "photopea",
+      "excalidraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "art-of-command-line",
+    "name": "The Art of Command Line",
+    "url": "https://github.com/jlevy/the-art-of-command-line",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A one page guide to the terminal skills that save you hours every week.",
+    "summary": "The Art of Command Line is a free GitHub guide for people who use Bash, PowerShell or zsh. It covers basics, everyday commands, file and data processing, debugging, useful one-liners and lesser known tools. It is one of the most starred learning repositories on GitHub and is translated into more than 15 languages.",
+    "detailedGuide": [
+      "Read the Basics and Everyday use sections first. They cover history, file navigation, find, xargs and process control, which covers most daily work.",
+      "Move to Processing files and data and System debugging when you need to filter logs, join files or track down why a service fails.",
+      "Keep the one-liners and the obscure but useful sections as a reference, and use the macOS or Windows notes when a command behaves differently on your system."
+    ],
+    "bestFor": "Beginners learning the terminal and experienced users who want a fast reference.",
+    "keyFeatures": [
+      "Free and open source under CC BY-SA 4.0",
+      "Translations in more than 15 languages",
+      "Sections for macOS and Windows specific tips",
+      "Short, copyable examples for every tip"
+    ],
+    "proTip": "Search the page with your browser instead of reading top to bottom. Look up the task you have now, such as finding large files, and learn that command well.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "free-programming-books",
+      "system-design-primer"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  }
+]
