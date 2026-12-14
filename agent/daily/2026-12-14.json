@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "url": "https://github.com/ollama/ollama",
+    "domain": "github.com",
+    "category": "ai-tools",
+    "tagline": "Run large language models on your own computer with one command.",
+    "summary": "Ollama is an open source tool that downloads and runs AI models locally on your machine. You get chat and coding models such as Llama, Gemma, Qwen and DeepSeek without sending your data to a cloud service. It runs on macOS, Windows and Linux, and it also serves a local API that other apps can use.",
+    "detailedGuide": [
+      "Install the app from the download page or with the package command for your system, then run ollama run with a model name to start chatting in the terminal.",
+      "Pick models by size and task. Small models run on laptops with little memory, while larger models need a strong GPU or more RAM. The model library lists the size of every option.",
+      "Point your own scripts or tools at the local API on port 11434 to use the same model from other software, and keep the models you use most so they load without a download."
+    ],
+    "bestFor": "Developers and privacy-focused users who want AI models on their own hardware.",
+    "keyFeatures": [
+      "Free and open source under the MIT licence",
+      "Local chat and coding models with no cloud account",
+      "One command to download and run each model",
+      "Local API that other apps can call",
+      "Works on macOS, Windows and Linux"
+    ],
+    "proTip": "Run ollama list to see what you already downloaded before pulling a new model. Deleting unused models frees several gigabytes.",
+    "pricing": "Open Source",
+    "alternatives": ["perplexity", "notion"],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "tinypng",
+    "name": "TinyPNG",
+    "url": "https://tinypng.com",
+    "domain": "tinypng.com",
+    "category": "design-media",
+    "tagline": "Shrink PNG, JPEG and WebP images without losing visible quality.",
+    "summary": "TinyPNG compresses images in the browser so pages and designs load faster. It reduces PNG and JPEG files by a large amount with little visible change, and it now handles WebP, AVIF and PDF output too. There is nothing to install and no account is needed for small batches.",
+    "detailedGuide": [
+      "Drop your images on the page. TinyPNG compresses each one and shows the old size, the new size and the saving, then you download them as a zip.",
+      "Use the settings to convert to WebP, AVIF or JPEG and to resize by width or percentage before download. This is the fastest way to make web-ready images.",
+      "For large sets or a build step, use the developer API or the Photoshop and Figma plugins so compression happens without manual uploads."
+    ],
+    "bestFor": "Web developers, bloggers and designers who need lighter image files fast.",
+    "keyFeatures": [
+      "Compresses PNG, JPEG, WebP and AVIF",
+      "Batch upload with one zip download",
+      "Resize and format conversion in the same step",
+      "Plugins for Photoshop and Figma",
+      "Free for small batches, paid plans for more"
+    ],
+    "proTip": "Convert photos to WebP and keep the same visual result at about half the size. Use PNG only for screenshots and flat graphics.",
+    "pricing": "Freemium",
+    "alternatives": ["squoosh", "photopea"],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "coding-interview-university",
+    "name": "Coding Interview University",
+    "url": "https://github.com/jwasham/coding-interview-university",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A free study plan that takes you from basics to confident technical interviews.",
+    "summary": "Coding Interview University is a GitHub study plan written by a developer who moved from a non-technical job into a software role at a large company. It lists topics in order, from data structures and algorithms to system design, with links to free videos, articles and practice problems. It is one of the most starred learning repositories on GitHub.",
+    "detailedGuide": [
+      "Start with the prerequisites section and pick one language for all exercises. Keep the language fixed so you practise the ideas and not new syntax.",
+      "Work through the plan in order. Each topic has a short reading list, a video and practice problems. Tick items off as you go instead of jumping ahead.",
+      "Use the final sections for mock interviews, resume notes and system design revision, and return to the checklists when a topic feels weak."
+    ],
+    "bestFor": "Self-taught developers and students preparing for software engineering interviews.",
+    "keyFeatures": [
+      "Free and open source under CC BY-SA 4.0",
+      "Ordered plan from arrays to system design",
+      "Free videos and articles for every topic",
+      "Checklists to track progress",
+      "Community translations in many languages"
+    ],
+    "proTip": "Study one topic a day and write the code by hand, without an editor autocomplete. Interviews are done on a whiteboard or a plain document.",
+    "pricing": "Open Source",
+    "alternatives": ["system-design-primer", "freecodecamp"],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  }
+]

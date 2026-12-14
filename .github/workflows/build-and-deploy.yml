@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Verify site health
+        run: node scripts/verify-sites.js
+
       - name: Validate data files
         run: node agent/validate.js
 
