@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:34:02.170Z",
+  "generatedAt": "2026-12-15T04:07:55.344Z",
   "method": "Reachability over HTTPS, public phishing/malware blocklists, and the GitHub repository API.",
   "feeds": [
     {
@@ -22,10 +22,10 @@
     }
   ],
   "summary": {
-    "sites": 35,
-    "clean": 35,
+    "sites": 58,
+    "clean": 58,
     "blocked": 0,
-    "unreachable": 1,
+    "unreachable": 2,
     "archivedRepositories": 0
   },
   "sites": [
@@ -33,7 +33,7 @@
       "slug": "google-search",
       "url": "https://www.google.com",
       "host": "www.google.com",
-      "checkedAt": "2026-12-15T03:33:26.981Z",
+      "checkedAt": "2026-12-15T04:06:45.766Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -47,7 +47,7 @@
       "slug": "perplexity",
       "url": "https://www.perplexity.ai",
       "host": "www.perplexity.ai",
-      "checkedAt": "2026-12-15T03:33:27.816Z",
+      "checkedAt": "2026-12-15T04:06:46.599Z",
       "https": true,
       "reachable": false,
       "status": 403,
@@ -62,7 +62,7 @@
       "slug": "photopea",
       "url": "https://www.photopea.com",
       "host": "www.photopea.com",
-      "checkedAt": "2026-12-15T03:33:28.588Z",
+      "checkedAt": "2026-12-15T04:06:47.403Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -76,7 +76,7 @@
       "slug": "excalidraw",
       "url": "https://excalidraw.com",
       "host": "excalidraw.com",
-      "checkedAt": "2026-12-15T03:33:29.373Z",
+      "checkedAt": "2026-12-15T04:06:48.276Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -90,7 +90,7 @@
       "slug": "wayback-machine",
       "url": "https://web.archive.org",
       "host": "web.archive.org",
-      "checkedAt": "2026-12-15T03:33:30.158Z",
+      "checkedAt": "2026-12-15T04:06:49.174Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -104,7 +104,7 @@
       "slug": "mdn-web-docs",
       "url": "https://developer.mozilla.org",
       "host": "developer.mozilla.org",
-      "checkedAt": "2026-12-15T03:33:30.990Z",
+      "checkedAt": "2026-12-15T04:06:50.204Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -118,7 +118,7 @@
       "slug": "squoosh",
       "url": "https://squoosh.app",
       "host": "squoosh.app",
-      "checkedAt": "2026-12-15T03:33:31.796Z",
+      "checkedAt": "2026-12-15T04:06:50.989Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -132,7 +132,7 @@
       "slug": "wolfram-alpha",
       "url": "https://www.wolframalpha.com",
       "host": "www.wolframalpha.com",
-      "checkedAt": "2026-12-15T03:33:32.626Z",
+      "checkedAt": "2026-12-15T04:06:51.917Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -146,21 +146,22 @@
       "slug": "coolors",
       "url": "https://coolors.co",
       "host": "coolors.co",
-      "checkedAt": "2026-12-15T03:33:33.412Z",
+      "checkedAt": "2026-12-15T04:06:52.811Z",
       "https": true,
-      "reachable": true,
-      "status": 200,
+      "reachable": false,
+      "status": 403,
       "finalUrl": "https://coolors.co/",
       "blocklists": {
         "clean": true,
         "matches": []
-      }
+      },
+      "error": "HTTP 403"
     },
     {
       "slug": "roadmap-sh",
       "url": "https://roadmap.sh",
       "host": "roadmap.sh",
-      "checkedAt": "2026-12-15T03:33:34.505Z",
+      "checkedAt": "2026-12-15T04:06:53.628Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -174,7 +175,7 @@
       "slug": "notion",
       "url": "https://www.notion.so",
       "host": "www.notion.so",
-      "checkedAt": "2026-12-15T03:33:35.297Z",
+      "checkedAt": "2026-12-15T04:06:54.465Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -188,7 +189,7 @@
       "slug": "localsend",
       "url": "https://localsend.org",
       "host": "localsend.org",
-      "checkedAt": "2026-12-15T03:33:36.383Z",
+      "checkedAt": "2026-12-15T04:06:55.354Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -202,7 +203,7 @@
       "slug": "free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:37.205Z",
+      "checkedAt": "2026-12-15T04:06:56.287Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -216,15 +217,15 @@
         "archived": false,
         "disabled": false,
         "license": "CC-BY-4.0",
-        "stars": 403804,
-        "updatedAt": "2026-12-15T03:27:10Z"
+        "stars": 403806,
+        "updatedAt": "2026-12-15T04:04:42Z"
       }
     },
     {
       "slug": "public-apis",
       "url": "https://github.com/public-apis/public-apis",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:38.640Z",
+      "checkedAt": "2026-12-15T04:06:57.703Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -238,15 +239,15 @@
         "archived": false,
         "disabled": false,
         "license": "MIT",
-        "stars": 504875,
-        "updatedAt": "2026-12-15T03:33:15Z"
+        "stars": 504879,
+        "updatedAt": "2026-12-15T04:04:22Z"
       }
     },
     {
       "slug": "devdocs",
       "url": "https://devdocs.io",
       "host": "devdocs.io",
-      "checkedAt": "2026-12-15T03:33:40.065Z",
+      "checkedAt": "2026-12-15T04:06:59.194Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -260,7 +261,7 @@
       "slug": "regex101",
       "url": "https://regex101.com",
       "host": "regex101.com",
-      "checkedAt": "2026-12-15T03:33:41.166Z",
+      "checkedAt": "2026-12-15T04:07:00.188Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -274,7 +275,7 @@
       "slug": "tldraw",
       "url": "https://tldraw.com",
       "host": "tldraw.com",
-      "checkedAt": "2026-12-15T03:33:42.579Z",
+      "checkedAt": "2026-12-15T04:07:01.446Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -288,7 +289,7 @@
       "slug": "yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:43.527Z",
+      "checkedAt": "2026-12-15T04:07:02.448Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -302,15 +303,15 @@
         "archived": false,
         "disabled": false,
         "license": "Unlicense",
-        "stars": 215589,
-        "updatedAt": "2026-12-15T03:30:07Z"
+        "stars": 215597,
+        "updatedAt": "2026-12-15T03:55:19Z"
       }
     },
     {
       "slug": "rustdesk",
       "url": "https://rustdesk.com",
       "host": "rustdesk.com",
-      "checkedAt": "2026-12-15T03:33:44.960Z",
+      "checkedAt": "2026-12-15T04:07:03.909Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -324,7 +325,7 @@
       "slug": "mermaid-live",
       "url": "https://mermaid.live",
       "host": "mermaid.live",
-      "checkedAt": "2026-12-15T03:33:45.981Z",
+      "checkedAt": "2026-12-15T04:07:05.609Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -338,7 +339,7 @@
       "slug": "freecodecamp",
       "url": "https://www.freecodecamp.org",
       "host": "www.freecodecamp.org",
-      "checkedAt": "2026-12-15T03:33:46.748Z",
+      "checkedAt": "2026-12-15T04:07:06.428Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -352,7 +353,7 @@
       "slug": "have-i-been-pwned",
       "url": "https://haveibeenpwned.com",
       "host": "haveibeenpwned.com",
-      "checkedAt": "2026-12-15T03:33:47.611Z",
+      "checkedAt": "2026-12-15T04:07:07.403Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -366,7 +367,7 @@
       "slug": "openstreetmap",
       "url": "https://www.openstreetmap.org",
       "host": "www.openstreetmap.org",
-      "checkedAt": "2026-12-15T03:33:48.387Z",
+      "checkedAt": "2026-12-15T04:07:08.229Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -380,7 +381,7 @@
       "slug": "drawio",
       "url": "https://app.diagrams.net",
       "host": "app.diagrams.net",
-      "checkedAt": "2026-12-15T03:33:49.643Z",
+      "checkedAt": "2026-12-15T04:07:09.356Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -394,7 +395,7 @@
       "slug": "caniuse",
       "url": "https://caniuse.com",
       "host": "caniuse.com",
-      "checkedAt": "2026-12-15T03:33:50.430Z",
+      "checkedAt": "2026-12-15T04:07:10.239Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -408,7 +409,7 @@
       "slug": "system-design-primer",
       "url": "https://github.com/donnemartin/system-design-primer",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:51.431Z",
+      "checkedAt": "2026-12-15T04:07:13.631Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -422,15 +423,15 @@
         "archived": false,
         "disabled": false,
         "license": "NOASSERTION",
-        "stars": 380434,
-        "updatedAt": "2026-12-15T03:25:17Z"
+        "stars": 380435,
+        "updatedAt": "2026-12-15T03:33:59Z"
       }
     },
     {
       "slug": "hoppscotch",
       "url": "https://hoppscotch.io",
       "host": "hoppscotch.io",
-      "checkedAt": "2026-12-15T03:33:52.934Z",
+      "checkedAt": "2026-12-15T04:07:15.098Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -444,7 +445,7 @@
       "slug": "carbon",
       "url": "https://carbon.now.sh",
       "host": "carbon.now.sh",
-      "checkedAt": "2026-12-15T03:33:53.720Z",
+      "checkedAt": "2026-12-15T04:07:16.049Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -458,7 +459,7 @@
       "slug": "art-of-command-line",
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:54.518Z",
+      "checkedAt": "2026-12-15T04:07:17.015Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -480,7 +481,7 @@
       "slug": "ollama",
       "url": "https://github.com/ollama/ollama",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:55.867Z",
+      "checkedAt": "2026-12-15T04:07:18.320Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -494,15 +495,15 @@
         "archived": false,
         "disabled": false,
         "license": "MIT",
-        "stars": 190185,
-        "updatedAt": "2026-12-15T03:29:01Z"
+        "stars": 190184,
+        "updatedAt": "2026-12-15T03:52:44Z"
       }
     },
     {
       "slug": "tinypng",
       "url": "https://tinypng.com",
       "host": "tinypng.com",
-      "checkedAt": "2026-12-15T03:33:57.240Z",
+      "checkedAt": "2026-12-15T04:07:20.020Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -516,7 +517,7 @@
       "slug": "coding-interview-university",
       "url": "https://github.com/jwasham/coding-interview-university",
       "host": "github.com",
-      "checkedAt": "2026-12-15T03:33:58.045Z",
+      "checkedAt": "2026-12-15T04:07:20.924Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -538,7 +539,7 @@
       "slug": "the-odin-project",
       "url": "https://www.theodinproject.com",
       "host": "www.theodinproject.com",
-      "checkedAt": "2026-12-15T03:33:59.364Z",
+      "checkedAt": "2026-12-15T04:07:22.410Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -552,7 +553,7 @@
       "slug": "tldr-pages",
       "url": "https://tldr.sh",
       "host": "tldr.sh",
-      "checkedAt": "2026-12-15T03:34:00.498Z",
+      "checkedAt": "2026-12-15T04:07:23.378Z",
       "https": true,
       "reachable": true,
       "status": 200,
@@ -566,11 +567,341 @@
       "slug": "pomofocus",
       "url": "https://pomofocus.io",
       "host": "pomofocus.io",
-      "checkedAt": "2026-12-15T03:34:01.286Z",
+      "checkedAt": "2026-12-15T04:07:24.373Z",
       "https": true,
       "reachable": true,
       "status": 200,
       "finalUrl": "https://pomofocus.io/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "ihatepdf",
+      "url": "https://www.ihatepdf.cv",
+      "host": "www.ihatepdf.cv",
+      "checkedAt": "2026-12-15T04:07:25.385Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.ihatepdf.cv/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "fileflorist",
+      "url": "https://fileflorist.com",
+      "host": "fileflorist.com",
+      "checkedAt": "2026-12-15T04:07:26.234Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://fileflorist.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "ihatefiles",
+      "url": "https://ihatefiles.com",
+      "host": "ihatefiles.com",
+      "checkedAt": "2026-12-15T04:07:27.152Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://ihatefiles.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "rankhonestly",
+      "url": "https://rankhonestly.com",
+      "host": "rankhonestly.com",
+      "checkedAt": "2026-12-15T04:07:27.994Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://rankhonestly.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "ilovepdf",
+      "url": "https://www.ilovepdf.com",
+      "host": "www.ilovepdf.com",
+      "checkedAt": "2026-12-15T04:07:28.876Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.ilovepdf.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "smallpdf",
+      "url": "https://smallpdf.com",
+      "host": "smallpdf.com",
+      "checkedAt": "2026-12-15T04:07:29.694Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://smallpdf.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "stirling-pdf",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "host": "github.com",
+      "checkedAt": "2026-12-15T04:07:30.501Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      },
+      "github": {
+        "fullName": "Stirling-Tools/Stirling-PDF",
+        "archived": false,
+        "disabled": false,
+        "license": "NOASSERTION",
+        "stars": 98882,
+        "updatedAt": "2026-12-15T04:02:31Z"
+      }
+    },
+    {
+      "slug": "pdf24-tools",
+      "url": "https://tools.pdf24.org/en",
+      "host": "tools.pdf24.org",
+      "checkedAt": "2026-12-15T04:07:32.238Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://tools.pdf24.org/en",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "sejda-pdf",
+      "url": "https://www.sejda.com",
+      "host": "www.sejda.com",
+      "checkedAt": "2026-12-15T04:07:33.261Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.sejda.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "pdfgear",
+      "url": "https://www.pdfgear.com",
+      "host": "www.pdfgear.com",
+      "checkedAt": "2026-12-15T04:07:34.241Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.pdfgear.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "pdfcandy",
+      "url": "https://pdfcandy.com",
+      "host": "pdfcandy.com",
+      "checkedAt": "2026-12-15T04:07:35.079Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://pdfcandy.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "xodo",
+      "url": "https://xodo.com",
+      "host": "xodo.com",
+      "checkedAt": "2026-12-15T04:07:36.108Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://xodo.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "exiftool",
+      "url": "https://exiftool.org",
+      "host": "exiftool.org",
+      "checkedAt": "2026-12-15T04:07:37.398Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://exiftool.org/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "exifcleaner",
+      "url": "https://exifcleaner.com",
+      "host": "exifcleaner.com",
+      "checkedAt": "2026-12-15T04:07:38.432Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://exifcleaner.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "imageoptim",
+      "url": "https://imageoptim.com/mac",
+      "host": "imageoptim.com",
+      "checkedAt": "2026-12-15T04:07:39.378Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://imageoptim.com/mac",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "metadata-cleaner",
+      "url": "https://gitlab.com/rmnvgr/metadata-cleaner",
+      "host": "gitlab.com",
+      "checkedAt": "2026-12-15T04:07:40.716Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://gitlab.com/rmnvgr/metadata-cleaner",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "exifremove",
+      "url": "https://www.exifremove.com",
+      "host": "www.exifremove.com",
+      "checkedAt": "2026-12-15T04:07:41.822Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.exifremove.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "scrambled-exif",
+      "url": "https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/",
+      "host": "f-droid.org",
+      "checkedAt": "2026-12-15T04:07:42.691Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "miro",
+      "url": "https://miro.com",
+      "host": "miro.com",
+      "checkedAt": "2026-12-15T04:07:50.420Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://miro.com/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "figjam",
+      "url": "https://www.figma.com/figjam/",
+      "host": "www.figma.com",
+      "checkedAt": "2026-12-15T04:07:51.398Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.figma.com/figjam/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "mural",
+      "url": "https://www.mural.co",
+      "host": "www.mural.co",
+      "checkedAt": "2026-12-15T04:07:52.485Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://www.mural.co/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "whiteboard-fi",
+      "url": "https://whiteboard.fi",
+      "host": "whiteboard.fi",
+      "checkedAt": "2026-12-15T04:07:53.359Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://whiteboard.fi/",
+      "blocklists": {
+        "clean": true,
+        "matches": []
+      }
+    },
+    {
+      "slug": "wbo",
+      "url": "https://wbo.ophir.dev",
+      "host": "wbo.ophir.dev",
+      "checkedAt": "2026-12-15T04:07:54.313Z",
+      "https": true,
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://wbo.ophir.dev/",
       "blocklists": {
         "clean": true,
         "matches": []

@@ -34,5 +34,17 @@
     "name": "Free Utilities",
     "description": "Single-purpose browser utilities for image compression, file transfer, and quick everyday tasks.",
     "order": 6
+  },
+  {
+    "slug": "pdf-tools",
+    "name": "PDF Tools",
+    "description": "Editors, compressors, mergers, converters and signers for PDF files, in the browser or on your device.",
+    "order": 7
+  },
+  {
+    "slug": "privacy-security",
+    "name": "Privacy & Security",
+    "description": "Tools that remove hidden metadata, check leaked data, and keep your files and accounts private.",
+    "order": 8
   }
 ]
