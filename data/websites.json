@@ -925,5 +925,91 @@
     "featured": false,
     "addedAt": "2026-12-14",
     "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "the-odin-project",
+    "name": "The Odin Project",
+    "url": "https://www.theodinproject.com",
+    "domain": "theodinproject.com",
+    "category": "learning-docs",
+    "tagline": "A free, full open-source curriculum that takes you from zero to job-ready web developer.",
+    "summary": "The Odin Project is a complete, community-built web development course that covers HTML, CSS, JavaScript, React, Node and databases in a fixed learning path. It links every topic to the best free articles, videos and documentation, and each section ends with a hands-on project you build yourself.",
+    "detailedGuide": [
+      "Sign up for a free account, pick the Foundations course, and work through the lessons in order: each one tells you exactly what to read or watch and ends with a small coding task.",
+      "After Foundations, choose the Full Stack JavaScript or Full Stack Ruby on Rails path; both mix theory with real builds like a landing page, a calculator, a weather app and a full-stack API project.",
+      "Join the Discord community when you get stuck, and publish finished projects on GitHub so your portfolio grows while you learn."
+    ],
+    "bestFor": "Self-taught beginners who want a structured, free path into web development.",
+    "keyFeatures": [
+      "Two complete paths: Full Stack JavaScript and Full Stack Ruby on Rails",
+      "Project-based lessons with GitHub submission and community code review",
+      "Free, open-source curriculum with no signup fees or upsells"
+    ],
+    "proTip": "Do not skip the projects even when a lesson feels easy: the portfolio you build is what hiring managers actually look at.",
+    "pricing": "Free",
+    "alternatives": [
+      "freecodecamp",
+      "roadmap-sh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "tldr-pages",
+    "name": "tldr pages",
+    "url": "https://tldr.sh",
+    "domain": "tldr.sh",
+    "category": "learning-docs",
+    "tagline": "Short, practical examples for command-line tools instead of long man pages.",
+    "summary": "tldr pages is a community-maintained collection of simplified help pages for command-line programs. Each page shows the handful of commands people actually use, with a one-line explanation for every example, and it works in the browser or straight from your terminal.",
+    "detailedGuide": [
+      "Open tldr.sh and type a command name such as tar, ffmpeg or git rebase to see five to ten common use cases with a short description of each.",
+      "Install the client on your own machine with npm install -g tldr, or use the community clients listed for Homebrew, pip, apt and other package managers, then run tldr <command> offline.",
+      "Every page has an edit link and a translate button; fixes and new language translations are welcome through the GitHub repository."
+    ],
+    "bestFor": "Developers and Linux users who need the right command fast, not the full manual.",
+    "keyFeatures": [
+      "Thousands of commands across many operating systems and languages",
+      "Examples with short explanations instead of dense manual text",
+      "Offline terminal clients plus translations in many languages"
+    ],
+    "proTip": "Run tldr --update regularly so your local pages match the newest commands and fixes.",
+    "pricing": "Free",
+    "alternatives": [
+      "devdocs",
+      "art-of-command-line"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "pomofocus",
+    "name": "Pomofocus",
+    "url": "https://pomofocus.io",
+    "domain": "pomofocus.io",
+    "category": "productivity",
+    "tagline": "A clean Pomodoro timer in the browser that tracks your focus sessions and tasks.",
+    "summary": "Pomofocus is a simple online Pomodoro timer with task lists, short and long breaks, and daily reports. It needs no install and keeps your settings and history in the browser, so you can start a focus session in seconds and see how much deep work you did.",
+    "detailedGuide": [
+      "Open pomofocus.io and press Start: the default cycle is 25 minutes of focus, a 5 minute short break, and a 15 minute long break after four rounds.",
+      "Add your tasks in the right-hand list and mark one as active so the timer records which task each session belongs to.",
+      "Check the Report tab for daily and weekly focus time, and adjust timer lengths, auto-start behaviour and sounds in Settings."
+    ],
+    "bestFor": "Students and remote workers who want a no-signup focus timer with simple stats.",
+    "keyFeatures": [
+      "Customisable Pomodoro, short break and long break lengths",
+      "Task list that records focus time per task",
+      "Daily and weekly focus reports with no account needed"
+    ],
+    "proTip": "Enable the browser notification in Settings so you hear the break alarm even when the tab is in the background.",
+    "pricing": "Free",
+    "alternatives": [
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
   }
 ]
