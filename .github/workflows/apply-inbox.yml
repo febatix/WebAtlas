@@ -1,0 +1,46 @@
+name: Apply inbox entries
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Apply pending entries
+        run: node scripts/apply-inbox.js
+
+      - name: Verify sites
+        run: node scripts/verify-sites.js
+
+      - name: Validate
+        run: node agent/validate.js
+
+      - name: Fetch logos
+        run: node scripts/fetch-logos.js
+
+      - name: Build
+        run: node scripts/build.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "content(sites): apply inbox entries and refresh checks"
+            git push
+          fi
