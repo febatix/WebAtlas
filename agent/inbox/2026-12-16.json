@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "entries": [
+    {
+      "slug": "hugging-face",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co",
+      "domain": "huggingface.co",
+      "category": "ai-tools",
+      "tagline": "Run and share open AI models, datasets and demo apps in the browser.",
+      "summary": "Hugging Face is the largest public hub for open machine learning models, datasets and demo apps. You can try thousands of models in browser spaces without writing code, and download or host your own models and datasets for free.",
+      "detailedGuide": [
+        "Start with the Models tab and search for a task like text generation, speech or image segmentation. Each model page explains what it does and gives sample code you can copy.",
+        "Open the Spaces tab to try working demo apps in your browser. Many spaces run small models on free CPU, so you can test an idea before you set up any hardware.",
+        "To publish your own work, create a free account, make a repository, and push files with git or the web uploader. Dataset and model pages come with an automatic API card you can use from Python in one line."
+      ],
+      "bestFor": "Developers and students who want open AI models and ready demo apps",
+      "keyFeatures": [
+        "Thousands of open models with sample code",
+        "Free browser demo apps in Spaces",
+        "Public datasets with a hosted API",
+        "Free account for hosting model and dataset repos"
+      ],
+      "proTip": "Append /chat to a model repo URL to open its chat page when the model supports conversation.",
+      "pricing": "Freemium",
+      "alternatives": [
+        "ollama",
+        "perplexity"
+      ],
+      "featured": true,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "url": "https://www.figma.com",
+      "domain": "figma.com",
+      "category": "design-media",
+      "tagline": "Design and prototype in the browser with a team, free for personal work.",
+      "summary": "Figma is a browser based design tool for interfaces, diagrams and prototypes. Everything saves in the cloud, so a link is enough to share a design and many people can edit the same file at the same time.",
+      "detailedGuide": [
+        "Create a free account, click New design, and pick a frame size for a phone screen or a website. Draw with the shape, text and pen tools, or copy a starter from the community.",
+        "Use components and auto layout to build parts that you can reuse. Turn a frame into a prototype and press Play to click through your screens without any coding.",
+        "Share a view only link when you only need feedback, and use the export panel to get PNG, SVG or PDF files. The free plan allows three collaborative files and unlimited personal drafts."
+      ],
+      "bestFor": "UI designers, students and teams who need shared browser based design files",
+      "keyFeatures": [
+        "Real time multiplayer editing",
+        "Components and auto layout",
+        "Clickable prototypes from static frames",
+        "Large community file library"
+      ],
+      "proTip": "Press K in a file to open the quick search and jump to any frame or component by name.",
+      "pricing": "Freemium",
+      "alternatives": [
+        "photopea",
+        "figjam",
+        "miro"
+      ],
+      "featured": false,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "slug": "the-algorithms",
+      "name": "The Algorithms",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "domain": "github.com",
+      "category": "learning-docs",
+      "tagline": "Open source code for classic algorithms and data structures in many languages.",
+      "summary": "The Algorithms is a large collection of algorithm and data structure implementations written by the community. Each entry is short, commented and tested, which makes it a practical reference while you study for exams or interviews.",
+      "detailedGuide": [
+        "Open the repository and browse the folders by topic, for example sorts, graphs or dynamic programming. Every file is a full runnable example in that language, not a snippet.",
+        "Look for the same algorithm in other languages through the organisation page, so you can compare how Python and C++ approach the same idea.",
+        "Run a file locally with your language runtime to see the output, or read the tests included next to it. The MIT licence lets you copy code into your own projects with attribution."
+      ],
+      "bestFor": "Students preparing for exams or interviews who learn from working code",
+      "keyFeatures": [
+        "Hundreds of commented algorithm implementations",
+        "Same algorithm in many languages",
+        "Tests next to the code",
+        "MIT licence, free to reuse"
+      ],
+      "proTip": "Use GitHub code search inside the organisation with a function name to find the exact algorithm fast.",
+      "pricing": "Open Source",
+      "alternatives": [
+        "coding-interview-university",
+        "system-design-primer",
+        "free-programming-books"
+      ],
+      "featured": false,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    }
+  ]
+}
