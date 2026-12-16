@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:09:14.154Z",
+  "generatedAt": "2026-12-16T03:35:27.575Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -606,6 +606,39 @@
       "rel": "apple-touch-icon",
       "sizes": "",
       "fetchedAt": "2026-12-15T04:09:13.753Z"
+    },
+    "hugging-face": {
+      "file": "assets/logos/hugging-face.ico",
+      "source": "https://huggingface.co/favicon.ico",
+      "page": "https://huggingface.co/",
+      "contentType": "image/x-icon",
+      "bytes": 205556,
+      "sha256": "7266292a50733887",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-16T03:35:25.068Z"
+    },
+    "figma": {
+      "file": "assets/logos/figma.png",
+      "source": "https://static.figma.com/app/icon/2/touch-180.png",
+      "page": "https://www.figma.com/",
+      "contentType": "image/png",
+      "bytes": 2667,
+      "sha256": "9dcf5f02c319af4c",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-16T03:35:26.502Z"
+    },
+    "the-algorithms": {
+      "file": "assets/logos/the-algorithms.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/TheAlgorithms/Python",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-16T03:35:27.174Z"
     }
   }
 }
