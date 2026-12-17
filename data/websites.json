@@ -1792,5 +1792,99 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "slug": "khan-academy",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "domain": "khanacademy.org",
+    "category": "learning-docs",
+    "tagline": "Free courses and practice exercises in maths, science, computing and more.",
+    "summary": "Khan Academy is a non-profit learning platform with structured video lessons and practice questions across school and college subjects. It is free, works in the browser and tracks your progress so you can pick up where you left off.",
+    "detailedGuide": [
+      "Create a free account, or open the course list directly and pick a subject like Algebra, Physics or Computing. Each course is split into small units with short videos and quizzes.",
+      "Work through the practice exercises after every few videos. Wrong answers show step-by-step hints, and the dashboard shows which skills you have mastered and which need another try.",
+      "Use the search bar to jump to a single topic before an exam, and check the Paid or free courses page for test prep such as SAT and AP practice."
+    ],
+    "bestFor": "Students and self-learners who want free structured lessons with practice",
+    "keyFeatures": [
+      "Free video lessons for maths, science and computing",
+      "Practice exercises with hints and progress tracking",
+      "Test prep for SAT and other exams",
+      "Run by a non-profit, no ads"
+    ],
+    "proTip": "Open the course map on the dashboard and mark skills as mastered to see exactly what is left before an exam.",
+    "pricing": "Free",
+    "alternatives": [
+      "freecodecamp",
+      "the-odin-project",
+      "the-algorithms"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "domain": "bitwarden.com",
+    "category": "privacy-security",
+    "tagline": "Open source password manager that stores and fills logins across devices.",
+    "summary": "Bitwarden is an open source password manager with browser extensions, mobile apps and a web vault. The free plan covers unlimited passwords for one user and syncs across all your devices, which makes it an easy way to stop reusing logins.",
+    "detailedGuide": [
+      "Create an account on the website and set a strong master password. Save your recovery key somewhere safe, because the master password is the key to your vault.",
+      "Install the browser extension or mobile app, then import passwords from your browser's saved list or a CSV from another manager.",
+      "Turn on two-step login for the account, and use the built-in generator to create and autofill unique passwords for each site."
+    ],
+    "bestFor": "Anyone who wants unique passwords on every site without paying first",
+    "keyFeatures": [
+      "Unlimited passwords on the free plan",
+      "Browser extensions and mobile apps",
+      "Password generator and autofill",
+      "Open source code audited by third parties",
+      "Self-hosting option for advanced users"
+    ],
+    "proTip": "Use the Send feature to share a password or note with someone as a link that expires after one view or a set time.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "have-i-been-pwned",
+      "metadata-cleaner",
+      "scrambled-exif"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "gimp",
+    "name": "GIMP",
+    "url": "https://www.gimp.org",
+    "domain": "gimp.org",
+    "category": "design-media",
+    "tagline": "Free open source image editor for photo retouching and graphic design.",
+    "summary": "GIMP is a free desktop image editor available for Windows, macOS and Linux. It offers layers, masks, filters and a scripting interface, so it works as a free alternative to paid photo editors for editing photos, thumbnails and graphics.",
+    "detailedGuide": [
+      "Download the installer for your operating system from the site and install it. The first launch opens an empty image window with the toolbox on the left.",
+      "Open your photo with File and Open, then edit with layers and tools from the Colors, Filters and Layer menus. Save your work as an XCF file to keep layers editable.",
+      "When you are done, export to PNG, JPG or WebP from File and Export As. Plugins and scripts under Filters let you automate repeated edits."
+    ],
+    "bestFor": "Creators who need a free desktop photo editor with layers and masks",
+    "keyFeatures": [
+      "Layers, masks and retouching tools",
+      "Free and open source (GPL licence)",
+      "Available on Windows, macOS and Linux",
+      "Plugin and script support for automation"
+    ],
+    "proTip": "Use the built-in Batch mode from the console to apply the same resize or format conversion to a whole folder of images.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "photopea",
+      "squoosh",
+      "imageoptim"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
   }
 ]

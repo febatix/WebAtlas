@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:35:27.575Z",
+  "generatedAt": "2026-12-17T03:33:34.248Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -639,6 +639,39 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-16T03:35:27.174Z"
+    },
+    "khan-academy": {
+      "file": "assets/logos/khan-academy.ico",
+      "source": "https://www.khanacademy.org/favicon.ico",
+      "page": "https://www.khanacademy.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 4286,
+      "sha256": "64228aa99b47c8bf",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-17T03:33:32.771Z"
+    },
+    "bitwarden": {
+      "file": "assets/logos/bitwarden.png",
+      "source": "https://bitwarden.com/icons/icon-512x512.png",
+      "page": "https://bitwarden.com/",
+      "contentType": "image/png",
+      "bytes": 6861,
+      "sha256": "a8d0e5a1b0c64eb1",
+      "rel": "apple-touch-icon",
+      "sizes": "512x512",
+      "fetchedAt": "2026-12-17T03:33:33.298Z"
+    },
+    "gimp": {
+      "file": "assets/logos/gimp.png",
+      "source": "https://www.gimp.org/images/wilber32.png",
+      "page": "https://www.gimp.org/",
+      "contentType": "image/png",
+      "bytes": 1591,
+      "sha256": "a23e34d0078e57f1",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-17T03:33:33.847Z"
     }
   }
 }

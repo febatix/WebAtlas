@@ -23,7 +23,11 @@
       ],
       "proTip": "Open the course map on the dashboard and mark skills as mastered to see exactly what is left before an exam.",
       "pricing": "Free",
-      "alternatives": ["freecodecamp", "the-odin-project", "the-algorithms"],
+      "alternatives": [
+        "freecodecamp",
+        "the-odin-project",
+        "the-algorithms"
+      ],
       "featured": false,
       "addedAt": "2026-12-17",
       "updatedAt": "2026-12-17"
@@ -51,7 +55,11 @@
       ],
       "proTip": "Use the Send feature to share a password or note with someone as a link that expires after one view or a set time.",
       "pricing": "Freemium",
-      "alternatives": ["have-i-been-pwned", "metadata-cleaner", "scrambled-exif"],
+      "alternatives": [
+        "have-i-been-pwned",
+        "metadata-cleaner",
+        "scrambled-exif"
+      ],
       "featured": false,
       "addedAt": "2026-12-17",
       "updatedAt": "2026-12-17"
@@ -78,7 +86,11 @@
       ],
       "proTip": "Use the built-in Batch mode from the console to apply the same resize or format conversion to a whole folder of images.",
       "pricing": "Open Source",
-      "alternatives": ["photopea", "squoosh", "imageoptim"],
+      "alternatives": [
+        "photopea",
+        "squoosh",
+        "imageoptim"
+      ],
       "featured": false,
       "addedAt": "2026-12-17",
       "updatedAt": "2026-12-17"
