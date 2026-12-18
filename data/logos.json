@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:33:34.248Z",
+  "generatedAt": "2026-12-18T03:33:24.496Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -672,6 +672,39 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-17T03:33:33.847Z"
+    },
+    "deepl": {
+      "file": "assets/logos/deepl.png",
+      "source": "https://www.deepl.com/apple-icon?ed95cb9948e32ca1",
+      "page": "https://www.deepl.com/en",
+      "contentType": "image/png",
+      "bytes": 3389,
+      "sha256": "6ed40da8109c28b7",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-18T03:33:22.159Z"
+    },
+    "proton-mail": {
+      "file": "assets/logos/proton-mail.png",
+      "source": "https://proton.me/favicons/apple-touch-icon.png",
+      "page": "https://proton.me/",
+      "contentType": "image/png",
+      "bytes": 4350,
+      "sha256": "903407da14289589",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-18T03:33:23.241Z"
+    },
+    "obs-studio": {
+      "file": "assets/logos/obs-studio.png",
+      "source": "https://obsproject.com/favicon-96x96.png",
+      "page": "https://obsproject.com/",
+      "contentType": "image/png",
+      "bytes": 12002,
+      "sha256": "36328acb7effb071",
+      "rel": "icon",
+      "sizes": "96x96",
+      "fetchedAt": "2026-12-18T03:33:24.095Z"
     }
   }
 }

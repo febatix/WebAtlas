@@ -23,7 +23,11 @@
       ],
       "proTip": "Click any translated word to see other choices and pick the tone that fits your message before copying it.",
       "pricing": "Freemium",
-      "alternatives": ["perplexity", "notion", "hugging-face"],
+      "alternatives": [
+        "perplexity",
+        "notion",
+        "hugging-face"
+      ],
       "featured": false,
       "addedAt": "2026-12-18",
       "updatedAt": "2026-12-18"
@@ -50,7 +54,11 @@
       ],
       "proTip": "Set a password-protected message expiry for sensitive emails so the recipient cannot forward or keep the message.",
       "pricing": "Freemium",
-      "alternatives": ["bitwarden", "have-i-been-pwned", "metadata-cleaner"],
+      "alternatives": [
+        "bitwarden",
+        "have-i-been-pwned",
+        "metadata-cleaner"
+      ],
       "featured": false,
       "addedAt": "2026-12-18",
       "updatedAt": "2026-12-18"
@@ -77,7 +85,11 @@
       ],
       "proTip": "Create separate scenes for Intro, Gameplay and Ending, and switch with a hotkey so you never show your desktop during a stream.",
       "pricing": "Open Source",
-      "alternatives": ["gimp", "photopea", "figma"],
+      "alternatives": [
+        "gimp",
+        "photopea",
+        "figma"
+      ],
       "featured": false,
       "addedAt": "2026-12-18",
       "updatedAt": "2026-12-18"
