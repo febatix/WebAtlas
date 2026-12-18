@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-18",
+  "entries": [
+    {
+      "slug": "deepl",
+      "name": "DeepL Translate",
+      "url": "https://www.deepl.com",
+      "domain": "deepl.com",
+      "category": "productivity",
+      "tagline": "Fast translation tool with natural-sounding output in 30+ languages.",
+      "summary": "DeepL translates text, documents and web pages between many languages. Its output often reads more naturally than other translators, and the free tier needs no account for quick text translations.",
+      "detailedGuide": [
+        "Open the translator page, paste or type your text in the left box and pick the target language on the right. The translation appears as you type.",
+        "Switch to the Documents tab to upload a Word or PDF file and get a translated copy that keeps the original layout.",
+        "Use DeepL Write to polish English or German sentences for grammar and tone, and install the browser extension to translate pages without leaving them."
+      ],
+      "bestFor": "Students, writers and workers who translate text or documents daily",
+      "keyFeatures": [
+        "Text and document translation",
+        "Natural phrasing in 30+ languages",
+        "DeepL Write for grammar and tone",
+        "Browser extension and desktop apps"
+      ],
+      "proTip": "Click any translated word to see other choices and pick the tone that fits your message before copying it.",
+      "pricing": "Freemium",
+      "alternatives": ["perplexity", "notion", "hugging-face"],
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "proton-mail",
+      "name": "Proton Mail",
+      "url": "https://proton.me",
+      "domain": "proton.me",
+      "category": "privacy-security",
+      "tagline": "Encrypted email and private apps from a Swiss company.",
+      "summary": "Proton Mail is an email service with end-to-end encryption and no ads. The same account also gives you Proton Drive for encrypted file storage, Proton VPN and Proton Pass, which makes it a private replacement for Google or Microsoft accounts.",
+      "detailedGuide": [
+        "Sign up for a free Proton Mail address on the website and choose a password. The free plan includes 1 GB of storage and one alias address.",
+        "Send and read mail in the web app or install the mobile app. Emails between Proton users are end-to-end encrypted automatically.",
+        "Turn on two-factor authentication in security settings, and use Proton Drive from the same account to store files that only you can open."
+      ],
+      "bestFor": "People who want private email without ads or tracking",
+      "keyFeatures": [
+        "End-to-end encrypted email",
+        "Free plan with 1 GB storage",
+        "Proton Drive encrypted file storage",
+        "Swiss privacy laws, open source apps"
+      ],
+      "proTip": "Set a password-protected message expiry for sensitive emails so the recipient cannot forward or keep the message.",
+      "pricing": "Freemium",
+      "alternatives": ["bitwarden", "have-i-been-pwned", "metadata-cleaner"],
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
+    },
+    {
+      "slug": "obs-studio",
+      "name": "OBS Studio",
+      "url": "https://obsproject.com",
+      "domain": "obsproject.com",
+      "category": "design-media",
+      "tagline": "Free open source app for screen recording and live streaming.",
+      "summary": "OBS Studio records your screen, webcam and audio, and streams to YouTube, Twitch and other services. It is free, open source and runs on Windows, macOS and Linux, with scenes and sources that let you switch layouts during a stream.",
+      "detailedGuide": [
+        "Download and install OBS Studio for your system. On first launch, the auto-configuration wizard picks good settings for your screen and internet speed.",
+        "Add sources from the Sources panel, such as Display Capture for the screen, Window Capture for one app, or Video Capture Device for a webcam. Arrange them in the preview.",
+        "Click Start Recording to save a local video, or set a stream key in Settings and click Start Streaming. Use Studio Mode to prepare the next scene before showing it."
+      ],
+      "bestFor": "Creators who record tutorials, gameplay or live streams",
+      "keyFeatures": [
+        "Screen, webcam and audio recording",
+        "Live streaming to YouTube and Twitch",
+        "Scenes and sources for layout switching",
+        "Free and open source (GPL licence)"
+      ],
+      "proTip": "Create separate scenes for Intro, Gameplay and Ending, and switch with a hotkey so you never show your desktop during a stream.",
+      "pricing": "Open Source",
+      "alternatives": ["gimp", "photopea", "figma"],
+      "featured": false,
+      "addedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
+    }
+  ]
+}
