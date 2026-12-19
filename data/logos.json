@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:33:24.496Z",
+  "generatedAt": "2026-12-19T03:33:32.720Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -89,6 +89,17 @@
       "rel": "shortcut icon",
       "sizes": "",
       "fetchedAt": "2026-12-08T16:53:06.313Z"
+    },
+    "coolors": {
+      "file": "assets/logos/coolors.png",
+      "source": "https://coolors.co/assets/img/favicon.png",
+      "page": "https://coolors.co/",
+      "contentType": "image/png",
+      "bytes": 4956,
+      "sha256": "9b8fb8687f8bda26",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-19T03:33:25.920Z"
     },
     "roadmap-sh": {
       "file": "assets/logos/roadmap-sh.png",
@@ -705,6 +716,39 @@
       "rel": "icon",
       "sizes": "96x96",
       "fetchedAt": "2026-12-18T03:33:24.095Z"
+    },
+    "overleaf": {
+      "file": "assets/logos/overleaf.png",
+      "source": "https://cdn.overleaf.com/apple-touch-icon.png",
+      "page": "https://www.overleaf.com/",
+      "contentType": "image/png",
+      "bytes": 3828,
+      "sha256": "27905a91517e984c",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-19T03:33:28.103Z"
+    },
+    "tor-browser": {
+      "file": "assets/logos/tor-browser.ico",
+      "source": "https://www.torproject.org/static/images/favicon/favicon.ico",
+      "page": "https://www.torproject.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "sha256": "4870562d1fb1c889",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-19T03:33:29.829Z"
+    },
+    "vlc": {
+      "file": "assets/logos/vlc.png",
+      "source": "https://images.videolan.org/images/favicon-192.png",
+      "page": "https://www.videolan.org/",
+      "contentType": "image/png",
+      "bytes": 23977,
+      "sha256": "dfc7aabf875655c0",
+      "rel": "icon",
+      "sizes": "192x192",
+      "fetchedAt": "2026-12-19T03:33:32.318Z"
     }
   }
 }

@@ -23,7 +23,11 @@
       ],
       "proTip": "Use the History panel to restore any earlier version of your document after an accidental edit.",
       "pricing": "Freemium",
-      "alternatives": ["notion", "devdocs", "proton-mail"],
+      "alternatives": [
+        "notion",
+        "devdocs",
+        "proton-mail"
+      ],
       "featured": false,
       "addedAt": "2026-12-19",
       "updatedAt": "2026-12-19"
@@ -50,7 +54,11 @@
       ],
       "proTip": "Use the .onion address of a site when it offers one. It stays inside the Tor network and works even when the normal site is blocked.",
       "pricing": "Free",
-      "alternatives": ["proton-mail", "bitwarden", "have-i-been-pwned"],
+      "alternatives": [
+        "proton-mail",
+        "bitwarden",
+        "have-i-been-pwned"
+      ],
       "featured": false,
       "addedAt": "2026-12-19",
       "updatedAt": "2026-12-19"
@@ -77,7 +85,11 @@
       ],
       "proTip": "Press the bracket keys to change playback speed in small steps, and use the Convert feature to turn a video into MP3 audio.",
       "pricing": "Open Source",
-      "alternatives": ["imageoptim", "localsend", "squoosh"],
+      "alternatives": [
+        "imageoptim",
+        "localsend",
+        "squoosh"
+      ],
       "featured": false,
       "addedAt": "2026-12-19",
       "updatedAt": "2026-12-19"
