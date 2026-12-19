@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-19",
+  "entries": [
+    {
+      "slug": "overleaf",
+      "name": "Overleaf",
+      "url": "https://www.overleaf.com",
+      "domain": "overleaf.com",
+      "category": "productivity",
+      "tagline": "Online LaTeX editor with live preview and ready-made templates.",
+      "summary": "Overleaf is a browser-based editor for LaTeX documents such as theses, research papers and resumes. You write on the left, see the formatted PDF on the right, and the free plan lets one collaborator edit with you in real time.",
+      "detailedGuide": [
+        "Create a free account and start a new project from a template, such as a resume or an IEEE paper. The template sets up the document structure for you.",
+        "Edit the text and commands in the left panel. The PDF preview on the right updates as you type, and errors show next to the line that caused them.",
+        "Invite a collaborator from the Share button to write together, or download the compiled PDF and source files when you are done."
+      ],
+      "bestFor": "Students and researchers writing papers, theses or resumes in LaTeX",
+      "keyFeatures": [
+        "Live LaTeX preview in the browser",
+        "Templates for papers, theses and resumes",
+        "Real-time collaboration on the free plan",
+        "Download PDF and source files"
+      ],
+      "proTip": "Use the History panel to restore any earlier version of your document after an accidental edit.",
+      "pricing": "Freemium",
+      "alternatives": ["notion", "devdocs", "proton-mail"],
+      "featured": false,
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "tor-browser",
+      "name": "Tor Browser",
+      "url": "https://www.torproject.org",
+      "domain": "torproject.org",
+      "category": "privacy-security",
+      "tagline": "Free browser that hides your IP address and browsing history.",
+      "summary": "Tor Browser is a free browser built on Firefox that routes your traffic through the Tor network so websites cannot easily see who you are or where you connect from. It also blocks trackers by default and clears your browsing data when you close it.",
+      "detailedGuide": [
+        "Download Tor Browser for Windows, macOS, Linux or Android from the site and verify the download signature if you want extra safety.",
+        "Open the browser and click Connect. Each session uses a new route, so your real IP address is not shown to websites.",
+        "Use the shield menu to raise the security level on sites you do not trust, and avoid logging into personal accounts if you want to stay anonymous."
+      ],
+      "bestFor": "People who want private browsing on untrusted networks or sites",
+      "keyFeatures": [
+        "Routes traffic through the Tor network",
+        "Blocks trackers by default",
+        "Clears history when the browser closes",
+        "Free and open source, runs on desktop and Android"
+      ],
+      "proTip": "Use the .onion address of a site when it offers one. It stays inside the Tor network and works even when the normal site is blocked.",
+      "pricing": "Free",
+      "alternatives": ["proton-mail", "bitwarden", "have-i-been-pwned"],
+      "featured": false,
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "vlc",
+      "name": "VLC Media Player",
+      "url": "https://www.videolan.org",
+      "domain": "videolan.org",
+      "category": "free-utilities",
+      "tagline": "Free open source player that opens almost any video or audio file.",
+      "summary": "VLC Media Player plays nearly every video and audio format without extra codecs, including MKV, MP4, AVI and damaged or partially downloaded files. It is free, open source and available on Windows, macOS, Linux and Android.",
+      "detailedGuide": [
+        "Download VLC for your device from the site and install it. Then open any file with File and Open, or simply drag the file onto the window.",
+        "Use the Playback menu to change speed, add subtitles or loop a section. The Audio and Video menus let you adjust equaliser settings and filters.",
+        "Open the Media menu and choose Convert or Stream to change a video's format or save a stream to a file."
+      ],
+      "bestFor": "Anyone who needs a reliable player for any media format",
+      "keyFeatures": [
+        "Plays almost every video and audio format",
+        "Works on Windows, macOS, Linux and Android",
+        "Subtitle sync and playback speed control",
+        "Free and open source (GPL licence)"
+      ],
+      "proTip": "Press the bracket keys to change playback speed in small steps, and use the Convert feature to turn a video into MP3 audio.",
+      "pricing": "Open Source",
+      "alternatives": ["imageoptim", "localsend", "squoosh"],
+      "featured": false,
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19"
+    }
+  ]
+}
