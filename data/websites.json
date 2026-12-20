@@ -2072,5 +2072,98 @@
     "featured": false,
     "addedAt": "2026-12-19",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "slug": "project-gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org",
+    "domain": "gutenberg.org",
+    "category": "learning-docs",
+    "tagline": "Over 75,000 free classic books to read online or download.",
+    "summary": "Project Gutenberg is the oldest free digital library, offering more than 75,000 public domain books as plain text, EPUB and Kindle files. You can read classics, history, science and philosophy without an account or a paywall.",
+    "detailedGuide": [
+      "Open the site and use the search box or browse by author, title, language or topic. Popular picks such as Pride and Prejudice or The Art of War are on the first pages.",
+      "Each book page offers several download formats. Choose EPUB for most readers and phones, Kindle format for a Kindle device, or read the HTML version straight in the browser.",
+      "Use the Bookshelves section to find curated lists by subject, and the offline catalogs if you want to download many books at once for a long trip."
+    ],
+    "bestFor": "Readers who want free classic books and students looking for public domain texts",
+    "keyFeatures": [
+      "Over 75,000 public domain books",
+      "EPUB, Kindle, plain text and HTML downloads",
+      "No account and no ads",
+      "Curated bookshelves by topic"
+    ],
+    "proTip": "Search the full text of all books from the search page, so you can find a quote even when you do not know which book it comes from.",
+    "pricing": "Free",
+    "alternatives": [
+      "free-programming-books",
+      "khan-academy",
+      "openstreetmap"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "json-crack",
+    "name": "JSON Crack",
+    "url": "https://jsoncrack.com",
+    "domain": "jsoncrack.com",
+    "category": "free-utilities",
+    "tagline": "Turn messy JSON into a clear interactive diagram in seconds.",
+    "summary": "JSON Crack converts JSON, YAML, CSV and XML data into an interactive graph you can expand, search and export. It runs in the browser and helps you understand large configs, API responses and data files at a glance.",
+    "detailedGuide": [
+      "Paste your JSON into the editor on the home page. The diagram updates as you type, with each key shown as a node.",
+      "Use the search box and the collapse controls to focus on one branch of a big file. Click a node to see its value and path.",
+      "Export the graph as an image or a PDF, or share a link to the data so a teammate can open the same view."
+    ],
+    "bestFor": "Developers reading API responses, config files and large data sets",
+    "keyFeatures": [
+      "JSON, YAML, CSV, XML and TOON input",
+      "Interactive graph with search and collapse",
+      "Image and PDF export",
+      "Works offline as a desktop app and has a VS Code extension"
+    ],
+    "proTip": "Paste a minified API response straight in. The graph makes nested objects readable without any manual formatting.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "mermaid-live",
+      "excalidraw",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "project-based-learning",
+    "name": "Project Based Learning",
+    "url": "https://github.com/practical-tutorials/project-based-learning",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Hundreds of free tutorials that teach coding by building real projects.",
+    "summary": "Project Based Learning is a curated GitHub list of tutorials where you build a real app, game, compiler or clone instead of watching lessons. Tutorials are grouped by language and cover Python, JavaScript, C, Go, Rust and more.",
+    "detailedGuide": [
+      "Open the repository and use the table of contents to jump to the language you want to learn.",
+      "Pick a project that interests you, such as building a search engine, a text editor or a small game. Each link goes to a free step by step tutorial.",
+      "Fork the repository and add a tutorial you liked. The project accepts pull requests, which is a simple first open source contribution."
+    ],
+    "bestFor": "Self taught developers who learn best by building real things",
+    "keyFeatures": [
+      "Tutorials grouped by programming language",
+      "Free links to full project tutorials",
+      "Beginner to advanced projects",
+      "MIT licensed and open to contributions"
+    ],
+    "proTip": "Start with a project you would actually use. Finishing one small tool teaches more than three unfinished big ones.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-odin-project",
+      "freecodecamp",
+      "coding-interview-university"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   }
 ]

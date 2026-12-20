@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:33:32.720Z",
+  "generatedAt": "2026-12-20T03:35:27.030Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -749,6 +749,39 @@
       "rel": "icon",
       "sizes": "192x192",
       "fetchedAt": "2026-12-19T03:33:32.318Z"
+    },
+    "project-gutenberg": {
+      "file": "assets/logos/project-gutenberg.ico",
+      "source": "https://www.gutenberg.org/gutenberg/favicon.ico",
+      "page": "https://www.gutenberg.org/",
+      "contentType": "image/x-icon",
+      "bytes": 764,
+      "sha256": "b71e72a17c6bffa5",
+      "rel": "icon",
+      "sizes": "16x16",
+      "fetchedAt": "2026-12-20T03:35:25.050Z"
+    },
+    "json-crack": {
+      "file": "assets/logos/json-crack.ico",
+      "source": "https://jsoncrack.com/favicon.ico",
+      "page": "https://jsoncrack.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "sha256": "0b2913b7626c0177",
+      "rel": "icon",
+      "sizes": "48x48",
+      "fetchedAt": "2026-12-20T03:35:26.077Z"
+    },
+    "project-based-learning": {
+      "file": "assets/logos/project-based-learning.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/practical-tutorials/project-based-learning",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-20T03:35:26.628Z"
     }
   }
 }
