@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:35:27.030Z",
+  "generatedAt": "2026-12-21T03:35:57.094Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -782,6 +782,39 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-20T03:35:26.628Z"
+    },
+    "mit-opencourseware": {
+      "file": "assets/logos/mit-opencourseware.ico",
+      "source": "https://ocw.mit.edu/favicon.ico",
+      "page": "https://ocw.mit.edu/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 5558,
+      "sha256": "6d27d37a515c3498",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-21T03:35:55.523Z"
+    },
+    "cloudconvert": {
+      "file": "assets/logos/cloudconvert.png",
+      "source": "https://static.cloudconvert.com/build/assets/apple-touch-icon-gaCvqugM.png",
+      "page": "https://cloudconvert.com/",
+      "contentType": "image/png",
+      "bytes": 5617,
+      "sha256": "6e92c3da434627d8",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-21T03:35:56.137Z"
+    },
+    "cryptomator": {
+      "file": "assets/logos/cryptomator.ico",
+      "source": "https://cryptomator.org/favicon.ico",
+      "page": "https://cryptomator.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "50a14d24186ce32a",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-21T03:35:56.693Z"
     }
   }
 }
