@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "entries": [
+    {
+      "slug": "mit-opencourseware",
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu",
+      "domain": "mit.edu",
+      "category": "learning-docs",
+      "tagline": "Free MIT course materials, lectures and exams for over 2,500 courses.",
+      "summary": "MIT OpenCourseWare publishes the teaching materials of thousands of MIT courses for free, including lecture notes, problem sets, exams and video lectures. You can follow a full course on your own schedule without enrolling or paying.",
+      "detailedGuide": [
+        "Search by topic, course number or department on the home page, then open a course to see its syllabus and list of materials.",
+        "Download lecture notes and problem sets from the course page, and watch recorded lectures where the course offers video.",
+        "Use the course syllabus to plan your study week by week, and check the exams section to test yourself before moving on."
+      ],
+      "bestFor": "Students and self learners who want real university course material for free",
+      "keyFeatures": [
+        "Materials for over 2,500 MIT courses",
+        "Lecture videos, notes, problem sets and exams",
+        "Free with no sign up",
+        "Search and browse by department"
+      ],
+      "proTip": "Start from the course syllabus, not the video list. It shows the correct order and which readings go with each lecture.",
+      "pricing": "Free",
+      "alternatives": [
+        "khan-academy",
+        "freecodecamp",
+        "the-odin-project"
+      ],
+      "featured": false,
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "slug": "cloudconvert",
+      "name": "CloudConvert",
+      "url": "https://cloudconvert.com",
+      "domain": "cloudconvert.com",
+      "category": "free-utilities",
+      "tagline": "Convert files between more than 200 formats without installing anything.",
+      "summary": "CloudConvert changes documents, images, audio, video, spreadsheets and ebooks from one format to another in the browser. It handles common jobs such as PDF to Word, MP4 to MP3 and HEIC to JPG, and it keeps a free daily allowance for light users.",
+      "detailedGuide": [
+        "Choose the format you have and the format you want, then upload the file. The converter picks a suitable engine automatically.",
+        "Use the options panel to set quality, resolution or page range before you start the conversion.",
+        "Download the result, or connect Google Drive, Dropbox or OneDrive to read and save files directly there."
+      ],
+      "bestFor": "Anyone who needs a quick file conversion and does not want to install software",
+      "keyFeatures": [
+        "Over 200 supported file formats",
+        "Batch conversion of many files",
+        "Direct links to Google Drive and Dropbox",
+        "Free daily conversion minutes"
+      ],
+      "proTip": "For a large batch, zip the folder and upload the zip. CloudConvert can unpack it and convert every file inside.",
+      "pricing": "Freemium",
+      "alternatives": [
+        "ilovepdf",
+        "squoosh",
+        "pdf24-tools"
+      ],
+      "featured": false,
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "slug": "cryptomator",
+      "name": "Cryptomator",
+      "url": "https://cryptomator.org",
+      "domain": "cryptomator.org",
+      "category": "privacy-security",
+      "tagline": "Encrypt your cloud files before they leave your device.",
+      "summary": "Cryptomator puts an encrypted vault inside Dropbox, Google Drive, OneDrive or any cloud folder. Files are locked on your device before upload, so the cloud provider only sees scrambled data, and the app is free and open source.",
+      "detailedGuide": [
+        "Install Cryptomator for Windows, macOS, Linux, Android or iOS, then create a new vault inside your synced cloud folder.",
+        "Set a strong password and choose where the vault folder lives. Unlock the vault to get a normal drive letter or folder that your apps can use.",
+        "Save files into the unlocked vault as usual. Lock it when you finish, and the cloud app syncs only the encrypted copies."
+      ],
+      "bestFor": "People who store private documents in cloud services",
+      "keyFeatures": [
+        "Client side AES encryption",
+        "Works with Dropbox, Google Drive, OneDrive and local folders",
+        "Free and open source (GPLv3)",
+        "Apps for desktop and mobile"
+      ],
+      "proTip": "Keep the vault password in a password manager such as Bitwarden. There is no password recovery if you lose it.",
+      "pricing": "Open Source",
+      "alternatives": [
+        "bitwarden",
+        "proton-mail",
+        "tor-browser"
+      ],
+      "featured": false,
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    }
+  ]
+}
