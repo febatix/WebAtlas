@@ -68,7 +68,7 @@ Use these instructions whenever an automated or scheduled AI agent searches for 
 6. **Copywriting rules:**
    - Write in clear, direct English (the built-in live translator handles Hindi and other languages on the frontend).
    - Lead with user benefits rather than marketing fluff (avoid words like "seamless", "revolutionary", or "game-changing").
-   - Avoid em-dashes in copy: use colons, commas, or periods instead.
+   - Avoid em-dashes in copy: use colons, commas, or periods.
 7. **Update `agent/queue.json`:**
    - Remove published items from `candidateQueue`.
    - Log rejected domains under `rejectedDomains` with a short reason.
@@ -84,9 +84,9 @@ Use these instructions whenever an automated or scheduled AI agent searches for 
 
 ## Daily Quota
 
-- Target: **3 new entries every day** (`targetAdditionsPerRun` in `agent/queue.json`).
+- Target: **10 new entries every day** (`targetAdditionsPerRun` in `agent/queue.json`).
 - Quality beats quota. Add only sites or repositories you have verified and would recommend to a friend.
-- If a day does not give 3 good candidates, add the good ones you found and skip the rest of the quota. Never fill the quota with weak, broken, duplicate, or low-value entries.
+- If a day does not give 10 good candidates, add the good ones you found and skip the rest of the quota. Never fill the quota with weak, broken, duplicate, or low-value entries.
 - If no candidate passes the checks at all, make no commit that day. Only update `lastRun` in `agent/queue.json` so the next run knows the day was reviewed.
 
 ## GitHub Repositories
