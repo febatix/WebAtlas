@@ -1,4 +1,4 @@
-name: Validate and Build
+name: Validate, Build, and Deploy to GitHub Pages
 
 on:
   push:
@@ -7,9 +7,18 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
-  validate-and-build:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,9 +38,14 @@ jobs:
       - name: Build static site into dist/
         run: node scripts/build.js
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Upload dist/ artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: webatlas-dist
-          path: ./dist
-          retention-days: 14
+          path: "./dist"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
