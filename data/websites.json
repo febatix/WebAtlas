@@ -2258,5 +2258,315 @@
     "featured": false,
     "addedAt": "2026-12-21",
     "updatedAt": "2026-12-21"
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "url": "https://obsidian.md",
+    "domain": "obsidian.md",
+    "category": "productivity",
+    "tagline": "Local-first notes that link together into your own knowledge base.",
+    "summary": "Obsidian writes your notes as plain Markdown files on your own device, so you own them and can read them in any editor. Links between notes, tags and a graph view turn scattered notes into a connected wiki for study, research or work.",
+    "detailedGuide": [
+      "Install the app, choose a folder as your vault, and create your first note. Every note is a simple .md file in that folder.",
+      "Type two square brackets around a note name to link to it. Links create new notes when the target does not exist yet.",
+      "Open the graph view to see how your notes connect, and add community plugins from the settings menu when you need extras like a calendar or kanban board."
+    ],
+    "bestFor": "Students, writers and researchers who want linked notes they fully own",
+    "keyFeatures": [
+      "Notes stored as plain Markdown files on your device",
+      "Wiki style links, tags and graph view",
+      "Free for personal use, no account needed",
+      "Large plugin library with sync and publish as paid extras"
+    ],
+    "proTip": "Keep one note per idea and link it from a few project notes. The graph stays readable and backlinks show you where each idea is used.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "notion",
+      "tldraw",
+      "excalidraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "url": "https://meet.jit.si",
+    "domain": "meet.jit.si",
+    "category": "free-utilities",
+    "tagline": "Free video calls in the browser with no account or install.",
+    "summary": "Jitsi Meet starts a video meeting from a browser tab in seconds. There is no sign up, no time limit and no software to install, and the whole platform is open source so anyone can host their own server.",
+    "detailedGuide": [
+      "Open meet.jit.si and type a room name. Share the link with the people you want to call.",
+      "Use the toolbar to mute, share your screen, record or open a text chat during the call.",
+      "For regular meetings, create a room with a hard to guess name and reuse it. Anyone with the link can join."
+    ],
+    "bestFor": "Quick group calls, online classes and screen sharing without paid plans",
+    "keyFeatures": [
+      "No account, no install, no meeting time limit",
+      "Screen sharing, chat and recording",
+      "Open source server software you can self-host",
+      "Works on desktop and mobile browsers"
+    ],
+    "proTip": "Use a long random room name for private calls. Short obvious names can be joined by anyone who guesses them.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "obs-studio",
+      "tor-browser"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "open-library",
+    "name": "Open Library",
+    "url": "https://openlibrary.org",
+    "domain": "openlibrary.org",
+    "category": "learning-docs",
+    "tagline": "Borrow and read millions of books free from an open library catalog.",
+    "summary": "Open Library is an Internet Archive project that catalogs millions of books and lets you borrow scanned copies for free with a free account. It also links out to public domain books you can read or download at once.",
+    "detailedGuide": [
+      "Search by title, author or subject, then open a book page to see the available editions and formats.",
+      "Create a free account to borrow a scanned copy for a limited time, or click a public domain edition to read it in the browser right away.",
+      "Use reading lists and the subject pages to follow a topic across books, and check the editions list when the first scan is already borrowed."
+    ],
+    "bestFor": "Readers and students looking for free access to old and out of print books",
+    "keyFeatures": [
+      "Millions of cataloged books with editions and covers",
+      "Free borrowing of scanned copies with an account",
+      "Public domain titles to read online or download",
+      "Reading lists and subject browsing"
+    ],
+    "proTip": "If a title is checked out, open the editions list. Older editions are often available to read immediately.",
+    "pricing": "Free",
+    "alternatives": [
+      "project-gutenberg",
+      "mit-opencourseware",
+      "openstax"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "openstax",
+    "name": "OpenStax",
+    "url": "https://openstax.org",
+    "domain": "openstax.org",
+    "category": "learning-docs",
+    "tagline": "Peer reviewed university textbooks free to read and download.",
+    "summary": "OpenStax publishes free, peer reviewed textbooks for college courses in maths, science, business and humanities. Every book is available to read online or download as a PDF, with no sign up and no cost.",
+    "detailedGuide": [
+      "Browse by subject from the home page and open a book to see its table of contents and description.",
+      "Read chapters in the browser or download the PDF or print copy option for offline study.",
+      "Use the instructor resources section for slides and test banks if you teach a course from the book."
+    ],
+    "bestFor": "College students and teachers who need a full textbook without paying",
+    "keyFeatures": [
+      "Peer reviewed textbooks from university authors",
+      "Free online reading and PDF downloads",
+      "Maths, science, business and humanities titles",
+      "Instructor resources with slides and question banks"
+    ],
+    "proTip": "Check the book's update date and errata page first. Corrections are listed there and matter for problem sets.",
+    "pricing": "Free",
+    "alternatives": [
+      "mit-opencourseware",
+      "open-library",
+      "khan-academy"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "geogebra",
+    "name": "GeoGebra",
+    "url": "https://www.geogebra.org",
+    "domain": "geogebra.org",
+    "category": "learning-docs",
+    "tagline": "Interactive maths tools for geometry, algebra, graphs and statistics.",
+    "summary": "GeoGebra puts a graphing calculator, geometry tool, spreadsheet and 3D view in one free web app. Teachers and students use ready made activities or build their own interactive diagrams and share them with a link.",
+    "detailedGuide": [
+      "Pick a calculator from the home page: graphing, geometry, 3D or scientific, and start typing equations or placing points.",
+      "Search the activity library for the topic you are studying and open a ready made interactive worksheet.",
+      "Save your work to a free account to get a share link, and open the same file on the mobile app when you need it offline."
+    ],
+    "bestFor": "Students and teachers working through maths and science visually",
+    "keyFeatures": [
+      "Graphing, geometry, spreadsheet and 3D tools",
+      "Large library of free classroom activities",
+      "Share links and embed interactive worksheets",
+      "Free apps for web, desktop and mobile"
+    ],
+    "proTip": "Use the input bar with named sliders. Dragging a slider then shows how one value changes the whole shape.",
+    "pricing": "Free",
+    "alternatives": [
+      "wolfram-alpha",
+      "khan-academy",
+      "mit-opencourseware"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "krita",
+    "name": "Krita",
+    "url": "https://krita.org",
+    "domain": "krita.org",
+    "category": "design-media",
+    "tagline": "Free open source painting studio for digital artists and illustrators.",
+    "summary": "Krita is a painting program built for illustrators, concept artists and comic makers. It brings a large brush engine, animation frames and wrap around mode for textures, all free with no subscription.",
+    "detailedGuide": [
+      "Download the desktop app for Windows, macOS or Linux, then create a new canvas with the size and resolution you need.",
+      "Open the brush presets docker to try the paint, ink and blending brushes, and press F5 to tweak size, opacity and texture.",
+      "Use the animation timeline for frame by frame work, and save as .kra while working so layers stay editable."
+    ],
+    "bestFor": "Digital painters and comic artists who want a free desktop studio",
+    "keyFeatures": [
+      "Large brush engine with textured and blending brushes",
+      "Layer, vector and assistant tools for clean line work",
+      "Frame by frame animation timeline",
+      "Free and open source on Windows, macOS and Linux"
+    ],
+    "proTip": "Turn on wrap around mode when painting seamless textures. Edges repeat while you draw so tiles line up.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "gimp",
+      "photopea",
+      "inkscape"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "inkscape",
+    "name": "Inkscape",
+    "url": "https://inkscape.org",
+    "domain": "inkscape.org",
+    "category": "design-media",
+    "tagline": "Free vector editor for logos, icons and print ready artwork.",
+    "summary": "Inkscape is a full vector graphics editor that works with SVG as its native format. It handles logos, icons, diagrams and print artwork, with path tools that stay sharp at any size.",
+    "detailedGuide": [
+      "Download the app for your system and open a new document. Set the page size to match the final output.",
+      "Draw with the shape tools first, then use the node editor to refine paths, and the path operations menu to combine or cut shapes.",
+      "Export PNG copies at the exact pixel size you need, and keep the .svg file as the master you edit later."
+    ],
+    "bestFor": "Designers making logos, icons and scalable artwork on a budget",
+    "keyFeatures": [
+      "Native SVG editing with full path tools",
+      "Boolean path operations and node editing",
+      "Text on path and bitmap tracing",
+      "Runs on Windows, macOS and Linux"
+    ],
+    "proTip": "Use the XML editor only for fixes. Clearing a stray transform attribute often solves shapes that snap to the wrong place.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "figma",
+      "photopea",
+      "krita"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "codesandbox",
+    "name": "CodeSandbox",
+    "url": "https://codesandbox.io",
+    "domain": "codesandbox.io",
+    "category": "free-utilities",
+    "tagline": "Run and share code projects in the browser with live preview.",
+    "summary": "CodeSandbox gives you a full development environment in a browser tab. Start from a template for React, Vue, Node or plain HTML, edit files and see the live preview update, then share the link so others can run the same code.",
+    "detailedGuide": [
+      "Create a sandbox from a template, or import a GitHub repository to work on it in the browser.",
+      "Edit files in the panel on the left and watch the preview reload. The built in terminal and dependency panel handle installs.",
+      "Click share to send an editor link or a read only preview link, and fork any public sandbox to build on it."
+    ],
+    "bestFor": "Learners and teams who want to try code without setting up a machine",
+    "keyFeatures": [
+      "Browser IDE with live preview and terminal",
+      "Templates for popular frameworks and static sites",
+      "Import from GitHub and export back",
+      "Share and fork sandboxes with a link"
+    ],
+    "proTip": "Fork a working example instead of starting empty. You get a runnable project with the right config already in place.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "hoppscotch",
+      "json-crack",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "ossu-computer-science",
+    "name": "OSSU Computer Science",
+    "url": "https://github.com/ossu/computer-science",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A free self taught computer science degree path built from open courses.",
+    "summary": "Open Source Society University collects free online courses into one ordered curriculum that matches a computer science degree. Each course links to free video lectures and assignments, so you can follow the path at your own pace.",
+    "detailedGuide": [
+      "Open the curriculum section and read the introduction and prerequisite chart before picking a course.",
+      "Follow the courses in order, starting with programming and maths, and use the linked lecture playlists and assignments for each one.",
+      "Track progress with the repo's checklist and join the community chat when you want study partners for a course."
+    ],
+    "bestFor": "Self learners who want a structured computer science path without tuition",
+    "keyFeatures": [
+      "Full curriculum mapped to a CS degree",
+      "Free courses, lectures and assignments for each step",
+      "MIT licence, community maintained",
+      "Progress checklist and study community links"
+    ],
+    "proTip": "Do the programming course fully before moving on. The later courses assume you can already write and debug code.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "coding-interview-university",
+      "the-odin-project",
+      "mit-opencourseware"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "javascript-algorithms",
+    "name": "JavaScript Algorithms",
+    "url": "https://github.com/trekhleb/javascript-algorithms",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Algorithms and data structures in JavaScript with clear explanations.",
+    "summary": "This repository implements common algorithms and data structures in JavaScript, each with an explanation and links to further reading. It works as a study guide for interviews and as a reference you can read in the browser.",
+    "detailedGuide": [
+      "Browse the contents table and open a topic such as sorting or graphs to see its explanation and complexity notes.",
+      "Read the JavaScript file for each implementation, then run the tests locally or in the browser playground linked from the README.",
+      "Use the Big O cheat sheet in the repo as a quick revision page before an interview."
+    ],
+    "bestFor": "Developers revising data structures and algorithms for interviews",
+    "keyFeatures": [
+      "Algorithms and data structures with explanations",
+      "Complexity notes and Big O cheat sheet",
+      "Tested JavaScript implementations",
+      "MIT licence, over 190k stars"
+    ],
+    "proTip": "Read the explanation, close the file and rewrite the algorithm yourself. Recall beats re-reading for interview prep.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-algorithms",
+      "coding-interview-university",
+      "system-design-primer"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   }
 ]

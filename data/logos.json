@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:35:57.094Z",
+  "generatedAt": "2026-12-22T03:39:56.383Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -815,6 +815,94 @@
       "rel": "favicon",
       "sizes": "",
       "fetchedAt": "2026-12-21T03:35:56.693Z"
+    },
+    "obsidian": {
+      "file": "assets/logos/obsidian.png",
+      "source": "https://obsidian.md/apple-touch-icon.png",
+      "page": "https://obsidian.md/",
+      "contentType": "image/png",
+      "bytes": 5856,
+      "sha256": "7dc5a6a3e4b7cb11",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:49.047Z"
+    },
+    "open-library": {
+      "file": "assets/logos/open-library.png",
+      "source": "https://openlibrary.org/static/images/openlibrary-180x180.png",
+      "page": "https://openlibrary.org/",
+      "contentType": "image/png",
+      "bytes": 4678,
+      "sha256": "72c8b4f1e9b33c0e",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-22T03:39:50.380Z"
+    },
+    "openstax": {
+      "file": "assets/logos/openstax.png",
+      "source": "https://openstax.org/dist/assets/apple-touch-icon-1024x1024.png",
+      "page": "https://openstax.org/",
+      "contentType": "image/png",
+      "bytes": 25973,
+      "sha256": "815c0570f2ca0ae7",
+      "rel": "apple-touch-icon",
+      "sizes": "1024x1024",
+      "fetchedAt": "2026-12-22T03:39:51.091Z"
+    },
+    "geogebra": {
+      "file": "assets/logos/geogebra.ico",
+      "source": "https://www.geogebra.org/favicon.ico",
+      "page": "https://www.geogebra.org/",
+      "contentType": "image/x-icon",
+      "bytes": 1150,
+      "sha256": "31a08ca8f057dddb",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:51.619Z"
+    },
+    "krita": {
+      "file": "assets/logos/krita.ico",
+      "source": "https://krita.org/favicon.ico",
+      "page": "https://krita.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "028be5442a772baa",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:52.776Z"
+    },
+    "inkscape": {
+      "file": "assets/logos/inkscape.png",
+      "source": "https://media.inkscape.org/static/images/inkscape-favicon.png",
+      "page": "https://inkscape.org/",
+      "contentType": "image/png",
+      "bytes": 19799,
+      "sha256": "f521c2098b77d6d8",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:53.643Z"
+    },
+    "ossu-computer-science": {
+      "file": "assets/logos/ossu-computer-science.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/ossu/computer-science",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:55.294Z"
+    },
+    "javascript-algorithms": {
+      "file": "assets/logos/javascript-algorithms.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/trekhleb/javascript-algorithms",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-22T03:39:55.982Z"
     }
   }
 }
