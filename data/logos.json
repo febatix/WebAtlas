@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:39:56.383Z",
+  "generatedAt": "2026-12-23T03:40:11.094Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -903,6 +903,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-22T03:39:55.982Z"
+    },
+    "libreoffice": {
+      "file": "assets/logos/libreoffice.ico",
+      "source": "https://www.libreoffice.org/favicon.ico",
+      "page": "https://www.libreoffice.org/",
+      "contentType": "image/x-icon",
+      "bytes": 5430,
+      "sha256": "237fb4f5a4d58beb",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:01.703Z"
+    },
+    "7-zip": {
+      "file": "assets/logos/7-zip.ico",
+      "source": "https://www.7-zip.org/favicon.ico",
+      "page": "https://www.7-zip.org/",
+      "contentType": "image/x-icon",
+      "bytes": 318,
+      "sha256": "7f3d039b2589636d",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:03.533Z"
+    },
+    "handbrake": {
+      "file": "assets/logos/handbrake.ico",
+      "source": "https://handbrake.fr/favicon.ico",
+      "page": "https://handbrake.fr/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 6518,
+      "sha256": "4ce472694aee510d",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:04.502Z"
+    },
+    "audacity": {
+      "file": "assets/logos/audacity.png",
+      "source": "https://www.audacityteam.org/apple-touch-icon.png",
+      "page": "https://www.audacityteam.org/",
+      "contentType": "image/png",
+      "bytes": 5020,
+      "sha256": "fa81ab4562e7c779",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:05.332Z"
+    },
+    "penpot": {
+      "file": "assets/logos/penpot.ico",
+      "source": "https://penpot.app/favicon.ico",
+      "page": "https://penpot.app/",
+      "contentType": "image/x-icon",
+      "bytes": 21662,
+      "sha256": "a7ebde783da47b74",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:06.440Z"
+    },
+    "zotero": {
+      "file": "assets/logos/zotero.ico",
+      "source": "https://www.zotero.org/favicon.ico",
+      "page": "https://www.zotero.org/",
+      "contentType": "image/x-icon",
+      "bytes": 6518,
+      "sha256": "78f27965abd9c6dc",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:07.151Z"
+    },
+    "anki": {
+      "file": "assets/logos/anki.svg",
+      "source": "https://apps.ankiweb.net/logo.svg",
+      "page": "https://apps.ankiweb.net/",
+      "contentType": "image/svg+xml",
+      "bytes": 23047,
+      "sha256": "26a60036d4a993a5",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:07.789Z"
+    },
+    "arxiv": {
+      "file": "assets/logos/arxiv.png",
+      "source": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png",
+      "page": "https://arxiv.org/",
+      "contentType": "image/png",
+      "bytes": 7360,
+      "sha256": "a5dd952e72f45dd0",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-23T03:40:08.506Z"
+    },
+    "privacy-guides": {
+      "file": "assets/logos/privacy-guides.png",
+      "source": "https://www.privacyguides.org/content/images/size/w256h256/2024/01/pg-yellow-2.png",
+      "page": "https://www.privacyguides.org/",
+      "contentType": "image/png",
+      "bytes": 14903,
+      "sha256": "ffaedd4b404c1d14",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:09.520Z"
+    },
+    "joplin": {
+      "file": "assets/logos/joplin.ico",
+      "source": "https://joplinapp.org/favicon.ico",
+      "page": "https://joplinapp.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "sha256": "31f9d2140308fbcd",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T03:40:10.694Z"
     }
   }
 }
