@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:40:11.094Z",
+  "generatedAt": "2026-12-24T03:38:32.126Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1013,6 +1013,116 @@
       "rel": "favicon",
       "sizes": "",
       "fetchedAt": "2026-12-23T03:40:10.694Z"
+    },
+    "wikipedia": {
+      "file": "assets/logos/wikipedia.png",
+      "source": "https://www.wikipedia.org/static/apple-touch/wikipedia.png",
+      "page": "https://www.wikipedia.org/",
+      "contentType": "image/png",
+      "bytes": 1313,
+      "sha256": "4c8bf96d667fa2e9",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:23.581Z"
+    },
+    "internet-archive": {
+      "file": "assets/logos/internet-archive.png",
+      "source": "https://archive.org/offshoot_assets/apple-touch-icon.png",
+      "page": "https://archive.org/",
+      "contentType": "image/png",
+      "bytes": 1313,
+      "sha256": "ad5f8f1006f3c186",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:24.339Z"
+    },
+    "cs50": {
+      "file": "assets/logos/cs50.ico",
+      "source": "https://cs50.harvard.edu/x/favicon.ico?1797872130",
+      "page": "https://cs50.harvard.edu/x/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 21238,
+      "sha256": "0f186bb4525d09e0",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:25.143Z"
+    },
+    "desmos": {
+      "file": "assets/logos/desmos.ico",
+      "source": "https://www.desmos.com/favicon.ico",
+      "page": "https://www.desmos.com/",
+      "contentType": "image/x-icon",
+      "bytes": 15086,
+      "sha256": "eb6efdbae1ab1415",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:25.760Z"
+    },
+    "monkeytype": {
+      "file": "assets/logos/monkeytype.png",
+      "source": "https://monkeytype.com/images/favicon/apple-touch-icon.png",
+      "page": "https://monkeytype.com/",
+      "contentType": "image/png",
+      "bytes": 3860,
+      "sha256": "41b105f2487bee5c",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-24T03:38:26.251Z"
+    },
+    "kdenlive": {
+      "file": "assets/logos/kdenlive.png",
+      "source": "https://kdenlive.org/apple-touch-icon.png",
+      "page": "https://kdenlive.org/",
+      "contentType": "image/png",
+      "bytes": 5851,
+      "sha256": "90f34909007263ae",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-24T03:38:27.561Z"
+    },
+    "trello": {
+      "file": "assets/logos/trello.ico",
+      "source": "https://www.trello.com/favicon.ico",
+      "page": "https://trello.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 2710,
+      "sha256": "6245384a876e446a",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:28.399Z"
+    },
+    "todoist": {
+      "file": "assets/logos/todoist.ico",
+      "source": "https://www.todoist.com/static/favicon.ico",
+      "page": "https://www.todoist.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "b2e0854d044a1ed0",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:29.274Z"
+    },
+    "cryptpad": {
+      "file": "assets/logos/cryptpad.png",
+      "source": "https://cryptpad.fr/customize/favicon/main-favicon.png",
+      "page": "https://cryptpad.fr/",
+      "contentType": "image/png",
+      "bytes": 16138,
+      "sha256": "db36b023d99b967d",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-24T03:38:30.646Z"
+    },
+    "firefox": {
+      "file": "assets/logos/firefox.png",
+      "source": "https://www.firefox.com/media/img/favicons/firefox/browser/apple-touch-icon.79c2abeb4e35.png",
+      "page": "https://www.firefox.com/en-US/",
+      "contentType": "image/png",
+      "bytes": 7215,
+      "sha256": "b52f82badc13b028",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-24T03:38:31.725Z"
     }
   }
 }

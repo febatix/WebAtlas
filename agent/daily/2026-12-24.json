@@ -22,7 +22,10 @@
       ],
       "proTip": "Add special:random to the URL to land on a random article, a good way to find topics you would never search for.",
       "pricing": "Free",
-      "alternatives": ["wayback-machine", "project-gutenberg"],
+      "alternatives": [
+        "wayback-machine",
+        "project-gutenberg"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -48,7 +51,10 @@
       ],
       "proTip": "In the Wayback Machine, add an asterisk after the domain in the URL search to list every captured page from that site.",
       "pricing": "Free",
-      "alternatives": ["wayback-machine", "project-gutenberg"],
+      "alternatives": [
+        "wayback-machine",
+        "project-gutenberg"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -74,7 +80,11 @@
       ],
       "proTip": "Do the labs before the problem sets, they are shorter and set up the exact ideas the problem set asks for.",
       "pricing": "Free",
-      "alternatives": ["ossu-computer-science", "mit-opencourseware", "freecodecamp"],
+      "alternatives": [
+        "ossu-computer-science",
+        "mit-opencourseware",
+        "freecodecamp"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -100,7 +110,10 @@
       ],
       "proTip": "Type a list like (1,2),(3,5) in one row to plot a set of points and fit a line to them in the next row.",
       "pricing": "Free",
-      "alternatives": ["geogebra", "wolfram-alpha"],
+      "alternatives": [
+        "geogebra",
+        "wolfram-alpha"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -126,7 +139,9 @@
       ],
       "proTip": "Do one 15 second test a day instead of a long session, short sprints fix bad habits faster than long ones.",
       "pricing": "Open Source",
-      "alternatives": ["pomofocus"],
+      "alternatives": [
+        "pomofocus"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -152,7 +167,10 @@
       ],
       "proTip": "Use proxy clips for heavy 4K footage, editing stays smooth and the final render still uses the full quality files.",
       "pricing": "Open Source",
-      "alternatives": ["handbrake", "obs-studio"],
+      "alternatives": [
+        "handbrake",
+        "obs-studio"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -178,7 +196,10 @@
       ],
       "proTip": "Add a checklist inside one card for steps, it keeps small subtasks out of the board and the board stays readable.",
       "pricing": "Freemium",
-      "alternatives": ["notion", "todoist"],
+      "alternatives": [
+        "notion",
+        "todoist"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -204,7 +225,10 @@
       ],
       "proTip": "Keep the inbox as a capture spot and sort it once a day, so quick ideas never clog the Today view.",
       "pricing": "Freemium",
-      "alternatives": ["trello", "pomofocus"],
+      "alternatives": [
+        "trello",
+        "pomofocus"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -230,7 +254,10 @@
       ],
       "proTip": "Set an expiry date on shared links for one-off documents, so the file and its key stop working when the work is done.",
       "pricing": "Open Source",
-      "alternatives": ["joplin", "cryptomator"],
+      "alternatives": [
+        "joplin",
+        "cryptomator"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"
@@ -256,7 +283,9 @@
       ],
       "proTip": "Use the container tabs extension to keep work and personal logins in separate cookie jars on the same site.",
       "pricing": "Free",
-      "alternatives": ["tor-browser"],
+      "alternatives": [
+        "tor-browser"
+      ],
       "featured": false,
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24"

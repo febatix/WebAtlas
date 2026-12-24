@@ -2854,5 +2854,294 @@
     "featured": false,
     "addedAt": "2026-12-23",
     "updatedAt": "2026-12-23"
+  },
+  {
+    "slug": "wikipedia",
+    "name": "Wikipedia",
+    "url": "https://www.wikipedia.org",
+    "domain": "wikipedia.org",
+    "category": "search-research",
+    "tagline": "The free encyclopedia written and checked by volunteers.",
+    "summary": "Wikipedia holds millions of articles on every subject in more than 300 languages. Every page lists its sources, and anyone can edit, so facts get corrected over time. It is the fastest way to get a first overview of a topic.",
+    "detailedGuide": [
+      "Open wikipedia.org and pick your language. Type the topic in the search box and press Enter to land on the closest article.",
+      "Use the Contents box on long articles to jump to a section, and click a blue link to move to a related page. Red links point to pages that do not exist yet.",
+      "Scroll to References at the bottom to see where each claim comes from. Use the Cite this page link in the sidebar if you need a source in a fixed format."
+    ],
+    "bestFor": "Quick background research before any serious study or article.",
+    "keyFeatures": [
+      "Articles in over 300 languages",
+      "Cited sources on almost every page",
+      "Free to read, edit, and reuse with credit"
+    ],
+    "proTip": "Add special:random to the URL to land on a random article, a good way to find topics you would never search for.",
+    "pricing": "Free",
+    "alternatives": [
+      "wayback-machine",
+      "project-gutenberg"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "internet-archive",
+    "name": "Internet Archive",
+    "url": "https://archive.org",
+    "domain": "archive.org",
+    "category": "search-research",
+    "tagline": "A free library of old websites, books, audio, and video.",
+    "summary": "The Internet Archive is a non-profit library that keeps copies of web pages, books, music, software, and films. Its Wayback Machine shows how any site looked on a past date. Borrowing and downloads are free.",
+    "detailedGuide": [
+      "Go to archive.org and use the search bar to look for a title, creator, or keyword. Filter the results by media type on the left.",
+      "For web history, open web.archive.org, paste a URL, and pick a date from the calendar to see that snapshot.",
+      "Create a free account to borrow scanned books for an hour at a time, or to save favourites. Many items download in the original format without an account."
+    ],
+    "bestFor": "Finding deleted pages, old books, and media that is no longer on sale.",
+    "keyFeatures": [
+      "Wayback Machine snapshots of websites",
+      "Millions of free books, audio, and video items",
+      "Non-profit and free to use"
+    ],
+    "proTip": "In the Wayback Machine, add an asterisk after the domain in the URL search to list every captured page from that site.",
+    "pricing": "Free",
+    "alternatives": [
+      "wayback-machine",
+      "project-gutenberg"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "cs50",
+    "name": "CS50",
+    "url": "https://cs50.harvard.edu/x/",
+    "domain": "cs50.harvard.edu",
+    "category": "learning-docs",
+    "tagline": "Harvard's free intro course to computer science, open to anyone.",
+    "summary": "CS50 is Harvard's introduction to computer science, published free online with lectures, notes, and problem sets. It starts from binary and Scratch and moves into C, Python, SQL, and web apps. Every problem set comes with an automatic checker.",
+    "detailedGuide": [
+      "Open cs50.harvard.edu/x and read Week 0. Watch the lecture video, then work through the shorts and the lab before the problem set.",
+      "Submit each problem set with check50 and submit50 through the command line or the CS50 codespace. The checker tells you which tests fail so you can fix them yourself.",
+      "Follow the weeks in order, and use the CS50 Duck debugger or the course forums when a test keeps failing. Finish the final project to get the free certificate."
+    ],
+    "bestFor": "Beginners who want a structured, well-taught first computer science course.",
+    "keyFeatures": [
+      "Full lectures, notes, and labs for free",
+      "check50 and submit50 give instant feedback",
+      "Ends with a free CS50 certificate"
+    ],
+    "proTip": "Do the labs before the problem sets, they are shorter and set up the exact ideas the problem set asks for.",
+    "pricing": "Free",
+    "alternatives": [
+      "ossu-computer-science",
+      "mit-opencourseware",
+      "freecodecamp"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "desmos",
+    "name": "Desmos",
+    "url": "https://www.desmos.com",
+    "domain": "desmos.com",
+    "category": "learning-docs",
+    "tagline": "Graph equations in the browser and see them change as you type.",
+    "summary": "Desmos is a free graphing calculator that runs in the browser. Type an equation and the graph appears at once, and sliders let you drag values to see what changes. It also has a scientific calculator and geometry tool.",
+    "detailedGuide": [
+      "Open desmos.com/calculator and type an equation such as y = a x + b. Press Enter and the line draws itself.",
+      "Click the plus button to add a slider for a variable, then drag the slider to watch the graph move. Use the wrench icon to set the axis range and grid.",
+      "Save a graph with your free account to get a share link, or export it as an image for homework and slides. Tables of points can be pasted straight into an expression row."
+    ],
+    "bestFor": "Students and teachers who need fast graphs and visual maths.",
+    "keyFeatures": [
+      "Live graphing with draggable sliders",
+      "Scientific calculator and geometry tool",
+      "Share links and image export"
+    ],
+    "proTip": "Type a list like (1,2),(3,5) in one row to plot a set of points and fit a line to them in the next row.",
+    "pricing": "Free",
+    "alternatives": [
+      "geogebra",
+      "wolfram-alpha"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "monkeytype",
+    "name": "Monkeytype",
+    "url": "https://monkeytype.com",
+    "domain": "monkeytype.com",
+    "category": "free-utilities",
+    "tagline": "A clean typing test that tracks your speed and accuracy over time.",
+    "summary": "Monkeytype is an open source typing test with no ads and no account needed to start. Pick a time or word count, type the text, and get words per minute plus accuracy. A free account keeps your history and charts your progress.",
+    "detailedGuide": [
+      "Open monkeytype.com and press any key to start the default 30 second test. Type the words shown, and the line scrolls as you go.",
+      "Use the top bar to change the test: time, words, quotes, punctuation, or numbers. Turn on the option to stop on errors if you want accuracy practice instead of speed.",
+      "Sign up with a name to save results and see graphs by day. Themes and custom word lists live under the settings gear, and everything is keyboard driven."
+    ],
+    "bestFor": "Anyone who wants to type faster with measurable daily practice.",
+    "keyFeatures": [
+      "No ads and no sign-up to start",
+      "History charts with a free account",
+      "Open source with custom themes and word lists"
+    ],
+    "proTip": "Do one 15 second test a day instead of a long session, short sprints fix bad habits faster than long ones.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "pomofocus"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "kdenlive",
+    "name": "Kdenlive",
+    "url": "https://kdenlive.org",
+    "domain": "kdenlive.org",
+    "category": "design-media",
+    "tagline": "Free open source video editor for cutting and finishing projects.",
+    "summary": "Kdenlive is a full video editor for Windows, macOS, and Linux that costs nothing. It handles multiple tracks, transitions, titles, and audio mixing, and exports to any format FFmpeg supports. It is a solid free step up from phone editors.",
+    "detailedGuide": [
+      "Download Kdenlive from kdenlive.org and set up a project folder for your clips. Drag media into the Project Bin, then double click a clip to preview it.",
+      "Drop clips on the timeline, use the razor tool to cut, and drag the edges to trim. Add transitions from the Effects list by dragging them between two clips.",
+      "Add titles with the Title tool and mix audio levels on each track. When done, press Render, pick a preset such as MP4 H.264, and set the output file."
+    ],
+    "bestFor": "Creators who need a free desktop editor for longer videos.",
+    "keyFeatures": [
+      "Multi-track timeline with transitions",
+      "Titles, audio mixing, and effects",
+      "Export presets for YouTube and phones"
+    ],
+    "proTip": "Use proxy clips for heavy 4K footage, editing stays smooth and the final render still uses the full quality files.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "handbrake",
+      "obs-studio"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "trello",
+    "name": "Trello",
+    "url": "https://trello.com",
+    "domain": "trello.com",
+    "category": "productivity",
+    "tagline": "Drag cards across lists to see work move from idea to done.",
+    "summary": "Trello is a board with lists and cards. Each card holds a task with a due date, checklist, files, and comments, and you move it across lists as it progresses. The free plan covers unlimited cards and up to 10 boards per workspace.",
+    "detailedGuide": [
+      "Sign up at trello.com and create a board. Start with three lists: To do, Doing, and Done.",
+      "Add a card for each task, then open it to set a due date, add a checklist, or attach files. Drag the card to the next list when the work moves on.",
+      "Invite people with the Share button and assign cards to them. Turn on Power-Ups such as Calendar or Slack if your team needs them, and use Butler rules to automate simple moves."
+    ],
+    "bestFor": "Small teams and personal projects that need a simple visual board.",
+    "keyFeatures": [
+      "Boards, lists, and draggable cards",
+      "Checklists, due dates, and file attachments",
+      "Free plan with unlimited cards"
+    ],
+    "proTip": "Add a checklist inside one card for steps, it keeps small subtasks out of the board and the board stays readable.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "notion",
+      "todoist"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "todoist",
+    "name": "Todoist",
+    "url": "https://todoist.com",
+    "domain": "todoist.com",
+    "category": "productivity",
+    "tagline": "A fast to-do list that understands plain language dates.",
+    "summary": "Todoist keeps tasks in projects and today and upcoming views. Typing a task such as call Sam tomorrow at 4pm sets the date for you. It syncs across phone, desktop, and browser, and the free plan covers most personal use.",
+    "detailedGuide": [
+      "Create a free account at todoist.com and make one project per area of life, such as Work and Home. Add a task with the plus button or the q shortcut.",
+      "Type dates and labels inside the task name, for example send invoice every month or buy milk p1. Todoist reads them and fills the fields.",
+      "Work from the Today view each morning and move finished items off the list. Use filters and the karma chart to see how consistent you are."
+    ],
+    "bestFor": "People who want a short daily list with natural language dates.",
+    "keyFeatures": [
+      "Natural language date and repeat entry",
+      "Today, upcoming, and filter views",
+      "Sync on web, desktop, and mobile"
+    ],
+    "proTip": "Keep the inbox as a capture spot and sort it once a day, so quick ideas never clog the Today view.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "trello",
+      "pomofocus"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "cryptpad",
+    "name": "CryptPad",
+    "url": "https://cryptpad.fr",
+    "domain": "cryptpad.fr",
+    "category": "privacy-security",
+    "tagline": "Encrypted documents and sheets that need no account to start.",
+    "summary": "CryptPad is an open source office suite where documents, sheets, slides, and whiteboards are encrypted in your browser. The server stores only encrypted data, so it cannot read your files. A link or a password is all you need to share one.",
+    "detailedGuide": [
+      "Open cryptpad.fr and pick a document type from the home screen. The file is created instantly with no sign-up, and the URL holds the key.",
+      "Edit as you would in any office app. Share with the share button: a link with a password gives read or edit access, and you can turn access off later.",
+      "Make a free account to keep files in a drive and to set them to expire. Export to Office or PDF formats from the File menu when you need a normal copy."
+    ],
+    "bestFor": "Private notes, shared drafts, and sensitive documents.",
+    "keyFeatures": [
+      "End to end encryption in the browser",
+      "Docs, sheets, slides, and whiteboards",
+      "Guest use with no account required"
+    ],
+    "proTip": "Set an expiry date on shared links for one-off documents, so the file and its key stop working when the work is done.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "joplin",
+      "cryptomator"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "firefox",
+    "name": "Firefox",
+    "url": "https://www.mozilla.org/firefox/",
+    "domain": "mozilla.org",
+    "category": "privacy-security",
+    "tagline": "A free browser from a non-profit that blocks trackers by default.",
+    "summary": "Firefox is a free browser made by Mozilla, a non-profit foundation. It blocks known trackers and third party cookies by default and syncs bookmarks and passwords across devices with an account. It runs on Windows, macOS, Linux, Android, and iOS.",
+    "detailedGuide": [
+      "Get Firefox from mozilla.org and import bookmarks and passwords from your old browser during setup. Set it as your default browser from Settings.",
+      "Turn on Strict tracking protection under Settings > Privacy and Security for stronger blocking. Add uBlock Origin from addons.mozilla.org if you want more control.",
+      "Create a free Firefox account to sync tabs, bookmarks, and passwords. Turn on Firefox Relay in settings to create masked email addresses for sign-ups."
+    ],
+    "bestFor": "People who want a fast browser with tracker blocking built in.",
+    "keyFeatures": [
+      "Tracker blocking on by default",
+      "Sync through a free account",
+      "Open source, made by a non-profit"
+    ],
+    "proTip": "Use the container tabs extension to keep work and personal logins in separate cookie jars on the same site.",
+    "pricing": "Free",
+    "alternatives": [
+      "tor-browser"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
   }
 ]
