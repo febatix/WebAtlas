@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-25",
+  "entries": [
+    {
+      "slug": "duckduckgo",
+      "name": "DuckDuckGo",
+      "url": "https://duckduckgo.com",
+      "domain": "duckduckgo.com",
+      "category": "search-research",
+      "tagline": "Private web search that does not track your queries or build a profile.",
+      "summary": "DuckDuckGo is a search engine focused on privacy. It shows instant answers, maps, images, and news results while blocking trackers, so your search history is not stored against you.",
+      "detailedGuide": [
+        "Open duckduckgo.com and type your query, or use operators like site: and filetype: to narrow results the same way you would on other search engines.",
+        "Use the tabs above the results for Images, Videos, News, and Maps, and add !bang shortcuts such as !w for Wikipedia to jump straight to another site.",
+        "Install the DuckDuckGo browser or extension on your phone or computer to block trackers on every page you visit, not only on search results."
+      ],
+      "bestFor": "Everyday searches when you want fewer ads, less tracking, and a clean results page.",
+      "keyFeatures": [
+        "No search history profiling and tracker blocking",
+        "Instant answers, maps, and unit or currency conversions",
+        "Bang shortcuts (!w, !yt) to search directly inside other websites"
+      ],
+      "proTip": "Type a job or topic followed by !so to search Stack Overflow directly from the address bar.",
+      "pricing": "Free",
+      "alternatives": ["google-search", "perplexity"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "exercism",
+      "name": "Exercism",
+      "url": "https://exercism.org",
+      "domain": "exercism.org",
+      "category": "learning-docs",
+      "tagline": "Learn to code by solving exercises and getting real mentor feedback.",
+      "summary": "Exercism offers free coding exercises in more than 60 programming languages. Each track has a test suite you run locally, and volunteer mentors review your code and explain how to improve it.",
+      "detailedGuide": [
+        "Create a free account, pick a language track, and choose the beginner or practice mode to start with small exercises that build up steadily.",
+        "Install the Exercism command line tool, download an exercise, run its tests, and submit your solution from the terminal when the tests pass.",
+        "After you submit, request feedback from a mentor and read the community solutions to compare your approach with other learners."
+      ],
+      "bestFor": "Beginners and intermediate programmers who want practice with human feedback instead of only video tutorials.",
+      "keyFeatures": [
+        "Free tracks in 60+ languages with local test runners",
+        "Mentor reviews on submitted solutions",
+        "Community solutions and concept explanations for every exercise"
+      ],
+      "proTip": "Filter exercises by concept in practice mode when you want to train one specific skill, such as recursion or string handling.",
+      "pricing": "Free",
+      "alternatives": ["freecodecamp", "the-odin-project"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "stackblitz",
+      "name": "StackBlitz",
+      "url": "https://stackblitz.com",
+      "domain": "stackblitz.com",
+      "category": "free-utilities",
+      "tagline": "Run and share full web app projects in the browser with no setup.",
+      "summary": "StackBlitz is a browser development environment that runs Node.js and web frameworks instantly. You can start a React, Vue, Next.js, or plain HTML project, see a live preview, and share the link with anyone.",
+      "detailedGuide": [
+        "Open stackblitz.com and start a project from a template such as HTML, React, or Node.js, or import a GitHub repository directly.",
+        "Edit code in the built-in editor and watch the preview reload on every save, with a terminal and package installer available in the same window.",
+        "Share the project URL to collaborate in real time, or fork someone else's StackBlitz demo to experiment without affecting their copy."
+      ],
+      "bestFor": "Quick prototyping, sharing bug reproductions, and learning a framework without installing anything.",
+      "keyFeatures": [
+        "Instant Node.js and framework environments in the browser",
+        "Import projects straight from GitHub",
+        "Live preview, terminal, and real-time collaboration"
+      ],
+      "proTip": "Add a GitHub repository name to stackblitz.com/edit/ to open the whole repo in a running environment in one step.",
+      "pricing": "Freemium",
+      "alternatives": ["codesandbox", "hoppscotch"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "windy",
+      "name": "Windy.com",
+      "url": "https://www.windy.com",
+      "domain": "windy.com",
+      "category": "search-research",
+      "tagline": "See live wind, rain, waves, and air quality on one animated map.",
+      "summary": "Windy.com is a weather visualisation site built on animated forecast maps. It shows wind, rain, temperature, waves, air quality, and wildfire data for anywhere on Earth, making it easy to see how weather is moving.",
+      "detailedGuide": [
+        "Open windy.com, drag the map to your location, and click any point to read the forecast for wind, rain, and temperature.",
+        "Use the layer menu on the right to switch between radar, satellite, waves, air quality, and fire layers, or press the play button to animate the next few days.",
+        "Pin your favourite places and check the meteogram at the bottom to see hourly wind and rain changes for that spot."
+      ],
+      "bestFor": "Outdoor plans, travel, cycling, boating, and anyone who wants weather beyond a one-line forecast.",
+      "keyFeatures": [
+        "Animated wind and precipitation forecast maps",
+        "Layers for waves, air quality, radar, and wildfires",
+        "Hourly meteogram for any pinned location"
+      ],
+      "proTip": "Right-click anywhere on the map and choose a forecast model comparison to see how different models disagree before you travel.",
+      "pricing": "Freemium",
+      "alternatives": ["openstreetmap", "wolfram-alpha"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "symbolab",
+      "name": "Symbolab",
+      "url": "https://www.symbolab.com",
+      "domain": "symbolab.com",
+      "category": "learning-docs",
+      "tagline": "Step-by-step math solver for algebra, calculus, and more.",
+      "summary": "Symbolab solves math problems and shows the method behind the answer. Type in an equation, integral, or inequality and it provides a step-by-step solution you can study, which makes it useful for homework and exam prep.",
+      "detailedGuide": [
+        "Open symbolab.com and type your equation, derivative, integral, or system of equations into the solver box, using the on-screen keypad if needed.",
+        "Read the solution steps below the answer and click any step to see the rule that was applied, so you learn the method instead of only getting the result.",
+        "Use the practice section to generate similar problems, and save your own problems to a folder for later revision."
+      ],
+      "bestFor": "School and college students who want to check answers and understand the steps of a math problem.",
+      "keyFeatures": [
+        "Step-by-step solutions for algebra, calculus, and trigonometry",
+        "Math practice generator and formula reference",
+        "Works on phone and desktop with a visual equation editor"
+      ],
+      "proTip": "Add your own notes to a saved solution so you can revise the exact problem before an exam.",
+      "pricing": "Freemium",
+      "alternatives": ["wolfram-alpha", "desmos"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "keepassxc",
+      "name": "KeePassXC",
+      "url": "https://keepassxc.org",
+      "domain": "keepassxc.org",
+      "category": "privacy-security",
+      "tagline": "Free open source password manager that stores your passwords offline.",
+      "summary": "KeePassXC is a desktop password manager that keeps all your passwords in one encrypted database file on your own computer. There is no company account or cloud sync required, so you stay in full control of your vault.",
+      "detailedGuide": [
+        "Download KeePassXC for Windows, macOS, or Linux, create a new database, and set a strong master password you will remember.",
+        "Add entries for each website and use the built-in password generator to create long random passwords, then copy them with the auto-fill shortcut.",
+        "Save the database file in a folder you trust, or sync it yourself with a service like Syncthing or a USB drive, and keep a backup copy in a safe place."
+      ],
+      "bestFor": "People who want strong unique passwords stored locally without a subscription.",
+      "keyFeatures": [
+        "Offline encrypted database with one master password",
+        "Built-in password generator and browser auto-fill",
+        "Open source code audited by the security community"
+      ],
+      "proTip": "Attach a key file to your database so an attacker also needs that file, not only your master password, to open it.",
+      "pricing": "Open Source",
+      "alternatives": ["bitwarden", "cryptomator"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "syncthing",
+      "name": "Syncthing",
+      "url": "https://syncthing.net",
+      "domain": "syncthing.net",
+      "category": "free-utilities",
+      "tagline": "Sync files directly between your devices with no cloud storage in between.",
+      "summary": "Syncthing is an open source file sync tool that keeps folders in sync across your phone, laptop, and desktop. Data travels directly from device to device over an encrypted connection, so no third party server stores your files.",
+      "detailedGuide": [
+        "Install Syncthing on each device, open its web interface, and note the device ID shown for each machine.",
+        "Add the other device by entering its ID, then share a folder from one device and accept the share request on the other.",
+        "Keep both devices online at the same time for the first sync, and check the folder status panel to confirm everything is up to date."
+      ],
+      "bestFor": "Backing up photos, notes, and documents across your own devices without paid cloud storage.",
+      "keyFeatures": [
+        "Direct encrypted device-to-device sync",
+        "Works on Android, Windows, macOS, and Linux",
+        "Version history so deleted or changed files can be recovered"
+      ],
+      "proTip": "Enable file versioning on your main device to keep old copies of edited files in case of a mistake.",
+      "pricing": "Open Source",
+      "alternatives": ["localsend", "cryptomator"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "jellyfin",
+      "name": "Jellyfin",
+      "url": "https://jellyfin.org",
+      "domain": "jellyfin.org",
+      "category": "design-media",
+      "tagline": "Free media server that streams your movies and music to every device.",
+      "summary": "Jellyfin is a free and open source media server that turns your computer or NAS into your own streaming service. It organises your films, shows, and music and streams them to your phone, TV, or browser with no subscription.",
+      "detailedGuide": [
+        "Install Jellyfin Server on the computer or NAS that stores your media, then open the setup page in a browser and create your admin account.",
+        "Point Jellyfin at your movie, series, and music folders and let it scan them, then fix any mismatched titles or artwork from the metadata page.",
+        "Install the Jellyfin app on your phone, smart TV, or browser and sign in with your server address to stream from anywhere on your network."
+      ],
+      "bestFor": "Anyone with a personal movie or music collection who wants a clean streaming interface without fees.",
+      "keyFeatures": [
+        "Automatic library organisation with posters and descriptions",
+        "Apps for Android, iOS, smart TVs, and browsers",
+        "Open source with plugins for live TV and subtitles"
+      ],
+      "proTip": "Enable hardware acceleration in the playback settings if your CPU or GPU supports it, so videos transcode smoothly on older devices.",
+      "pricing": "Open Source",
+      "alternatives": ["vlc", "kdenlive"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "javascript-info",
+      "name": "JavaScript.info",
+      "url": "https://javascript.info",
+      "domain": "javascript.info",
+      "category": "learning-docs",
+      "tagline": "Modern JavaScript tutorial that explains the language from the ground up.",
+      "summary": "JavaScript.info is a free, well-written tutorial series covering JavaScript from basics to advanced topics like promises, classes, and browser events. Each chapter has clear explanations, runnable examples, and practice tasks.",
+      "detailedGuide": [
+        "Start at the first chapter and read in order, running the code samples in your browser console as you go.",
+        "After each chapter, solve the tasks at the end without opening the solution first, then compare your code with the provided answer.",
+        "Use the search box or the table of contents to jump to specific topics like closures, error handling, or async functions when you need a quick refresher."
+      ],
+      "bestFor": "Beginners learning JavaScript and developers who want a reference that explains how things really work.",
+      "keyFeatures": [
+        "Free chapters from basics to advanced JavaScript",
+        "Interactive code examples and practice tasks",
+        "Separate sections on browser APIs, DOM, and Node basics"
+      ],
+      "proTip": "Bookmark the table of contents and read one chapter a day, including the tasks, to finish the basics within a month.",
+      "pricing": "Free",
+      "alternatives": ["mdn-web-docs", "freecodecamp"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "slug": "awesome-lists",
+      "name": "Awesome Lists",
+      "url": "https://github.com/sindresorhus/awesome",
+      "domain": "github.com",
+      "category": "learning-docs",
+      "tagline": "Huge index of curated link lists on programming, tools, and many other topics.",
+      "summary": "Awesome Lists is a community collection of curated link lists on GitHub. It points to focused lists for topics like Python, machine learning, self-hosting, design, and more, with each list checked by contributors for useful resources.",
+      "detailedGuide": [
+        "Open the repository page and browse the table of contents to find the topic you want, then click the linked list to see its resources.",
+        "Read the short description under each list to pick the one that matches your level, and use the GitHub search inside a list to find a specific tool.",
+        "Star the repository or watch it to keep the index handy, and check the contributing guide if you want to suggest a new list or fix an entry."
+      ],
+      "bestFor": "Finding high-quality curated resources quickly for a new topic or tool.",
+      "keyFeatures": [
+        "One index linking to hundreds of topic-specific lists",
+        "Contributor guidelines keep lists useful and spam-free",
+        "Released under the CC0 public domain licence"
+      ],
+      "proTip": "Search inside a list with Ctrl+F for words like free or open source to filter paid recommendations out.",
+      "pricing": "Open Source",
+      "alternatives": ["free-programming-books", "public-apis"],
+      "featured": false,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    }
+  ]
+}
