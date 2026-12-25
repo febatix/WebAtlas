@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:38:32.126Z",
+  "generatedAt": "2026-12-25T03:38:48.372Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1123,6 +1123,116 @@
       "rel": "apple-touch-icon",
       "sizes": "180x180",
       "fetchedAt": "2026-12-24T03:38:31.725Z"
+    },
+    "duckduckgo": {
+      "file": "assets/logos/duckduckgo.png",
+      "source": "https://duckduckgo.com/static-assets/favicons/DDG-iOS-icon_152x152.png",
+      "page": "https://duckduckgo.com/",
+      "contentType": "image/png",
+      "bytes": 3576,
+      "sha256": "f6e52a35e8854ebf",
+      "rel": "apple-touch-icon",
+      "sizes": "152x152",
+      "fetchedAt": "2026-12-25T03:38:41.166Z"
+    },
+    "exercism": {
+      "file": "assets/logos/exercism.png",
+      "source": "https://assets.exercism.org/meta/apple-touch-icon.png",
+      "page": "https://exercism.org/",
+      "contentType": "image/png",
+      "bytes": 21752,
+      "sha256": "6a238683dbb4a725",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-25T03:38:41.888Z"
+    },
+    "stackblitz": {
+      "file": "assets/logos/stackblitz.svg",
+      "source": "https://stackblitz.com/_astro/favicon.svg",
+      "page": "https://stackblitz.com/",
+      "contentType": "image/svg+xml",
+      "bytes": 235,
+      "sha256": "b6be048ac7abf855",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-25T03:38:42.873Z"
+    },
+    "windy": {
+      "file": "assets/logos/windy.png",
+      "source": "https://img.windy.com/albums/icons/logo-full.png?w=180",
+      "page": "https://www.windy.com/",
+      "contentType": "image/png",
+      "bytes": 8343,
+      "sha256": "4ab61618ebdcdce8",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-25T03:38:43.681Z"
+    },
+    "symbolab": {
+      "file": "assets/logos/symbolab.svg",
+      "source": "https://www.symbolab.com/public/favicon.svg",
+      "page": "https://www.symbolab.com/",
+      "contentType": "image/svg+xml",
+      "bytes": 4008,
+      "sha256": "b2980f5b980fe0ba",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-25T03:38:44.313Z"
+    },
+    "keepassxc": {
+      "file": "assets/logos/keepassxc.png",
+      "source": "https://keepassxc.org/assets/img/apple-touch-icon-precomposed.png",
+      "page": "https://keepassxc.org/",
+      "contentType": "image/png",
+      "bytes": 20491,
+      "sha256": "5c158d0d96e10d86",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "192x192",
+      "fetchedAt": "2026-12-25T03:38:44.946Z"
+    },
+    "syncthing": {
+      "file": "assets/logos/syncthing.png",
+      "source": "https://syncthing.net/img/favicons/apple-touch-icon-152x152.png",
+      "page": "https://syncthing.net/",
+      "contentType": "image/png",
+      "bytes": 18797,
+      "sha256": "f4753fc99b2b0a93",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "152x152",
+      "fetchedAt": "2026-12-25T03:38:45.515Z"
+    },
+    "jellyfin": {
+      "file": "assets/logos/jellyfin.ico",
+      "source": "https://jellyfin.org/images/favicon.ico",
+      "page": "https://jellyfin.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 6830,
+      "sha256": "2d01a6171b7ef8ff",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-25T03:38:46.140Z"
+    },
+    "javascript-info": {
+      "file": "assets/logos/javascript-info.png",
+      "source": "https://javascript.info/img/favicon/apple-touch-icon-precomposed.png",
+      "page": "https://javascript.info/",
+      "contentType": "image/png",
+      "bytes": 6004,
+      "sha256": "e46fb8bf443a6f6f",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "",
+      "fetchedAt": "2026-12-25T03:38:47.475Z"
+    },
+    "awesome-lists": {
+      "file": "assets/logos/awesome-lists.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/sindresorhus/awesome",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-25T03:38:47.972Z"
     }
   }
 }

@@ -22,7 +22,10 @@
       ],
       "proTip": "Type a job or topic followed by !so to search Stack Overflow directly from the address bar.",
       "pricing": "Free",
-      "alternatives": ["google-search", "perplexity"],
+      "alternatives": [
+        "google-search",
+        "perplexity"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -48,7 +51,10 @@
       ],
       "proTip": "Filter exercises by concept in practice mode when you want to train one specific skill, such as recursion or string handling.",
       "pricing": "Free",
-      "alternatives": ["freecodecamp", "the-odin-project"],
+      "alternatives": [
+        "freecodecamp",
+        "the-odin-project"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -74,7 +80,10 @@
       ],
       "proTip": "Add a GitHub repository name to stackblitz.com/edit/ to open the whole repo in a running environment in one step.",
       "pricing": "Freemium",
-      "alternatives": ["codesandbox", "hoppscotch"],
+      "alternatives": [
+        "codesandbox",
+        "hoppscotch"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -100,7 +109,10 @@
       ],
       "proTip": "Right-click anywhere on the map and choose a forecast model comparison to see how different models disagree before you travel.",
       "pricing": "Freemium",
-      "alternatives": ["openstreetmap", "wolfram-alpha"],
+      "alternatives": [
+        "openstreetmap",
+        "wolfram-alpha"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -126,7 +138,10 @@
       ],
       "proTip": "Add your own notes to a saved solution so you can revise the exact problem before an exam.",
       "pricing": "Freemium",
-      "alternatives": ["wolfram-alpha", "desmos"],
+      "alternatives": [
+        "wolfram-alpha",
+        "desmos"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -152,7 +167,10 @@
       ],
       "proTip": "Attach a key file to your database so an attacker also needs that file, not only your master password, to open it.",
       "pricing": "Open Source",
-      "alternatives": ["bitwarden", "cryptomator"],
+      "alternatives": [
+        "bitwarden",
+        "cryptomator"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -178,7 +196,10 @@
       ],
       "proTip": "Enable file versioning on your main device to keep old copies of edited files in case of a mistake.",
       "pricing": "Open Source",
-      "alternatives": ["localsend", "cryptomator"],
+      "alternatives": [
+        "localsend",
+        "cryptomator"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -204,7 +225,10 @@
       ],
       "proTip": "Enable hardware acceleration in the playback settings if your CPU or GPU supports it, so videos transcode smoothly on older devices.",
       "pricing": "Open Source",
-      "alternatives": ["vlc", "kdenlive"],
+      "alternatives": [
+        "vlc",
+        "kdenlive"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -230,7 +254,10 @@
       ],
       "proTip": "Bookmark the table of contents and read one chapter a day, including the tasks, to finish the basics within a month.",
       "pricing": "Free",
-      "alternatives": ["mdn-web-docs", "freecodecamp"],
+      "alternatives": [
+        "mdn-web-docs",
+        "freecodecamp"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
@@ -256,7 +283,10 @@
       ],
       "proTip": "Search inside a list with Ctrl+F for words like free or open source to filter paid recommendations out.",
       "pricing": "Open Source",
-      "alternatives": ["free-programming-books", "public-apis"],
+      "alternatives": [
+        "free-programming-books",
+        "public-apis"
+      ],
       "featured": false,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
