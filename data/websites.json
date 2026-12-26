@@ -3433,5 +3433,295 @@
     "featured": false,
     "addedAt": "2026-12-25",
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "it-tools",
+    "name": "IT Tools",
+    "url": "https://it-tools.tech",
+    "domain": "it-tools.tech",
+    "category": "free-utilities",
+    "tagline": "Open source page of small tools for text, code, files, and network checks.",
+    "summary": "IT Tools bundles dozens of everyday developer utilities on one clean page: JSON formatting, base64 and hash conversion, UUID and JWT tools, cron parsing, color conversion, and network helpers. Everything runs in the browser, so pasted data stays on your device.",
+    "detailedGuide": [
+      "Open it-tools.tech and use the search box on the left to jump straight to a tool, such as JSON prettify, base64 encode, or hash text.",
+      "Drop your input into the tool panel and the result appears live; use the copy button next to the output to move it into your editor.",
+      "Star a tool you use often to keep it at the top of the sidebar, and check the project repository if you want to self-host the same page on your own server."
+    ],
+    "bestFor": "Developers and students who need a single page of quick text, encoding, and network utilities.",
+    "keyFeatures": [
+      "Dozens of focused tools on one page with instant search",
+      "Runs fully in the browser with no uploads to a server",
+      "Published under the MIT licence with a self-hosted Docker image"
+    ],
+    "proTip": "Search for jwt to decode and inspect a token's header and payload without sending it anywhere.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "json-crack",
+      "cloudconvert"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "cyberchef",
+    "name": "CyberChef",
+    "url": "https://gchq.github.io/CyberChef/",
+    "domain": "gchq.github.io",
+    "category": "free-utilities",
+    "tagline": "Drag, drop, and chain encoding, encryption, and data analysis operations in the browser.",
+    "summary": "CyberChef is a browser tool from GCHQ that turns messy data work into a visual recipe. You drag operations such as base64 decode, gzip inflate, XOR, or extract IP addresses onto a stack and watch the output update as each step runs.",
+    "detailedGuide": [
+      "Start on the left list of Operations, search for the transform you need, and drag it into the Recipe column in the middle.",
+      "Paste your input in the top right box; the Output box below shows the result of the whole chain, and any step can be disabled or reordered to compare outcomes.",
+      "Save a recipe as a link or a JSON file so you can rerun the same chain on new data, which is handy for repeatable debugging of logs and payloads."
+    ],
+    "bestFor": "People who decode, inspect, or transform unknown data often, such as analysts, support engineers, and students.",
+    "keyFeatures": [
+      "Hundreds of operations for encoding, encryption, compression, and parsing",
+      "Drag and drop recipe editor with live preview at every step",
+      "Apache 2.0 licence, plus an offline build you can run locally"
+    ],
+    "proTip": "Use the Magic operation first on unknown input; it guesses likely encodings and shows you what the data probably is.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "it-tools",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "compiler-explorer",
+    "name": "Compiler Explorer",
+    "url": "https://godbolt.org",
+    "domain": "godbolt.org",
+    "category": "free-utilities",
+    "tagline": "Write code and see the assembly, warnings, and optimisations it compiles to.",
+    "summary": "Compiler Explorer, known as Godbolt, compiles your C, C++, Rust, Go, or other code in the browser and shows the machine instructions beside it. It is the fastest way to learn what a language feature or compiler flag really costs.",
+    "detailedGuide": [
+      "Open godbolt.org, pick a language and compiler version from the dropdown, then type a small function in the left editor.",
+      "The right panel shows the generated assembly in the same colour as the matching source lines, so you can hover a line to see which instructions it produced.",
+      "Add flags such as -O2 in the compiler options box and compare the output, or share the page URL to hand a working example to someone else."
+    ],
+    "bestFor": "Programming students and engineers who want to understand compiler output and optimisation.",
+    "keyFeatures": [
+      "Dozens of compilers and languages in one page",
+      "Source to assembly colour matching and per-line highlighting",
+      "Shareable URLs and library support for full examples"
+    ],
+    "proTip": "Open two compiler versions in separate tabs and paste the same code to see exactly what changed between releases.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "codesandbox",
+      "stackblitz"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "google-fonts",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com",
+    "domain": "fonts.google.com",
+    "category": "design-media",
+    "tagline": "Thousands of free open licence fonts with previews, pairing ideas, and embed code.",
+    "summary": "Google Fonts is a library of free fonts you can use on websites, apps, and print projects. Each family page shows sample text, available weights, language support, and a ready CSS link for the web.",
+    "detailedGuide": [
+      "Search or filter by category, language, and properties such as variable width, then type your own sample text in the preview bar to judge a family.",
+      "Open a family, choose the styles you need, and copy the embed link or the @import line into your stylesheet, then set the font family name in your CSS.",
+      "Use the pairing suggestions on a family page when you need a second font, and download the files if you are working in a design app instead of the web."
+    ],
+    "bestFor": "Web designers, students, and anyone who needs free fonts that are safe to use commercially.",
+    "keyFeatures": [
+      "Large catalogue of open licence fonts with live preview",
+      "Ready CSS embed links and self-hosted downloads",
+      "Filters for language, weight, and variable font support"
+    ],
+    "proTip": "Prefer a variable font family where you can; one file covers every weight and keeps page load smaller.",
+    "pricing": "Free",
+    "alternatives": [
+      "coolors",
+      "figma"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "standard-ebooks",
+    "name": "Standard Ebooks",
+    "url": "https://standardebooks.org",
+    "domain": "standardebooks.org",
+    "category": "learning-docs",
+    "tagline": "Carefully edited public domain ebooks with modern covers and clean formatting.",
+    "summary": "Standard Ebooks takes public domain classics and rebuilds them by hand: consistent typography, modern covers, corrected text, and proper metadata. Every book is free to download as EPUB, and many are also available as audio and in a web reader.",
+    "detailedGuide": [
+      "Browse by author, title, or collection, then open a book page to read the summary and check the edition notes.",
+      "Download the EPUB for your e-reader or phone, or use the read online link to sample a chapter before you commit.",
+      "Follow a collection such as science fiction or mystery to get new releases, and copy the book into any reader app that accepts EPUB files."
+    ],
+    "bestFor": "Readers who want free classics that look and read as well as paid editions.",
+    "keyFeatures": [
+      "Hand-edited public domain texts with consistent formatting",
+      "EPUB downloads plus a browser reading view",
+      "Free of charge and free of licence restrictions in most countries"
+    ],
+    "proTip": "Open the edition page and check the word count and reading time before starting a long nineteenth century novel.",
+    "pricing": "Free",
+    "alternatives": [
+      "project-gutenberg",
+      "open-library"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "google-colab",
+    "name": "Google Colab",
+    "url": "https://colab.research.google.com",
+    "domain": "colab.research.google.com",
+    "category": "ai-tools",
+    "tagline": "Run Python and machine learning notebooks free in the browser, with a GPU option.",
+    "summary": "Google Colab gives you a hosted Jupyter notebook with common data science libraries already installed. You can train small models, run experiments, and share a working notebook with a link, without setting up Python on your own machine.",
+    "detailedGuide": [
+      "Sign in with a Google account, choose New notebook, and write Python in a cell; press Shift and Enter to run it and see output directly below.",
+      "Install anything extra with a line such as pip install package-name in a cell, and switch to a GPU runtime from the Runtime menu when you need more speed.",
+      "Save a copy to your own Drive so the notebook persists, then use Share to send a read or edit link to a classmate or teammate."
+    ],
+    "bestFor": "Students and beginners who want to try Python, data analysis, or AI models with no local setup.",
+    "keyFeatures": [
+      "Zero install Jupyter notebooks in the browser",
+      "Free GPU and TPU access for short training runs",
+      "Easy sharing and saved copies in Google Drive"
+    ],
+    "proTip": "Free runtimes disconnect when idle; save checkpoints to Drive so a long training job can resume instead of restarting.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "kaggle",
+      "hugging-face"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "kaggle",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com",
+    "domain": "kaggle.com",
+    "category": "ai-tools",
+    "tagline": "Free datasets, notebooks, and machine learning competitions for practice.",
+    "summary": "Kaggle hosts thousands of public datasets and an online notebook environment for exploring them. Competitions, starter notebooks, and discussion threads let you learn machine learning by working on real problems beside other people.",
+    "detailedGuide": [
+      "Create a free account, open the Datasets section, and download or attach a dataset you care about to a new notebook.",
+      "Use the Notebook editor to load data with pandas, plot a few charts, and copy ideas from public notebooks on the same competition page.",
+      "Enter a competition and submit predictions to get a leaderboard score, or publish your own notebook to get feedback and votes."
+    ],
+    "bestFor": "Anyone learning data science or machine learning who wants real datasets and worked examples.",
+    "keyFeatures": [
+      "Large public dataset library with previews and licences",
+      "Free hosted notebooks with saved versions",
+      "Competitions and public notebooks for hands-on practice"
+    ],
+    "proTip": "Sort a competition's notebooks by Most Voted to find a clear explanation of the data before writing your own code.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "google-colab",
+      "hugging-face"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "python-tutor",
+    "name": "Python Tutor",
+    "url": "https://pythontutor.com",
+    "domain": "pythontutor.com",
+    "category": "learning-docs",
+    "tagline": "Step through Python, Java, C, and JavaScript code and watch memory change.",
+    "summary": "Python Tutor runs your code one line at a time and draws the variables, lists, and objects as diagrams. It is built for learners who can read code but still struggle to picture what happens in memory.",
+    "detailedGuide": [
+      "Paste a short program into the editor, choose the language, and press Visualize Execution to see the first line, the stack, and the objects it creates.",
+      "Press Forward to run one line at a time, or use the slider to jump to any point; arrows show which variable points to which list or dictionary.",
+      "Share the generated link with a friend or teacher, and generate a practice problem when you want to test the same idea yourself."
+    ],
+    "bestFor": "Programming beginners learning loops, references, lists, dictionaries, and recursion.",
+    "keyFeatures": [
+      "Line by line execution with a live memory diagram",
+      "Support for Python, Java, C, C++, and JavaScript",
+      "Shareable session links and generated practice problems"
+    ],
+    "proTip": "Use it on a recursive function to see the call stack grow and shrink; the picture makes the base case obvious.",
+    "pricing": "Free",
+    "alternatives": [
+      "exercism",
+      "javascript-info"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "veracrypt",
+    "name": "VeraCrypt",
+    "url": "https://www.veracrypt.fr",
+    "domain": "veracrypt.fr",
+    "category": "privacy-security",
+    "tagline": "Free open source disk encryption for your computer and portable drives.",
+    "summary": "VeraCrypt encrypts whole drives, partitions, or a single file container with strong ciphers and a password you control. It is the maintained successor to TrueCrypt and works on Windows, macOS, and Linux.",
+    "detailedGuide": [
+      "Download the installer for your system from veracrypt.fr and install it; keep a recovery disk image before encrypting a system drive.",
+      "Create a file container or encrypt a USB stick from the main window, choose a strong password and a filesystem, then mount it to use it like a normal drive.",
+      "Dismount the volume when you finish, and store the password somewhere safe; there is no reset if you lose it."
+    ],
+    "bestFor": "People who carry sensitive files on laptops or USB drives and want them protected if the device is lost.",
+    "keyFeatures": [
+      "Encrypts full drives, partitions, and portable containers",
+      "Strong ciphers with optional hidden volumes",
+      "Open source and free on Windows, macOS, and Linux"
+    ],
+    "proTip": "Encrypt a small file container on a USB stick rather than the whole stick, so the rest of the drive keeps working on any device.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "cryptomator",
+      "bitwarden"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "diffchecker",
+    "name": "Diffchecker",
+    "url": "https://www.diffchecker.com",
+    "domain": "diffchecker.com",
+    "category": "free-utilities",
+    "tagline": "Compare two texts, documents, or images and highlight every difference.",
+    "summary": "Diffchecker shows exactly what changed between two versions of a text, code snippet, PDF, or image. It is useful for proofreading edits, checking a config change, or spotting what a colleague altered in a document.",
+    "detailedGuide": [
+      "Paste the old version in the left box and the new version in the right, then press Find Difference to see the insertions and deletions coloured side by side.",
+      "Switch the input mode for files, images, or PDFs when you need to compare documents rather than plain text.",
+      "Save the comparison with a link or download the result, and use the ignore whitespace option when formatting changes should not count."
+    ],
+    "bestFor": "Writers, editors, and developers who need a quick visual comparison without installing a diff tool.",
+    "keyFeatures": [
+      "Side by side text and code comparison with colour highlights",
+      "Image and PDF comparison modes",
+      "Options to ignore case and whitespace"
+    ],
+    "proTip": "Turn on ignore whitespace when comparing reformatted code, so only real logic changes show up.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "it-tools",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
   }
 ]

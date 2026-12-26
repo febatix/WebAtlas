@@ -22,7 +22,10 @@
       ],
       "proTip": "Search for jwt to decode and inspect a token's header and payload without sending it anywhere.",
       "pricing": "Open Source",
-      "alternatives": ["json-crack", "cloudconvert"],
+      "alternatives": [
+        "json-crack",
+        "cloudconvert"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -48,7 +51,10 @@
       ],
       "proTip": "Use the Magic operation first on unknown input; it guesses likely encodings and shows you what the data probably is.",
       "pricing": "Open Source",
-      "alternatives": ["it-tools", "regex101"],
+      "alternatives": [
+        "it-tools",
+        "regex101"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -74,7 +80,10 @@
       ],
       "proTip": "Open two compiler versions in separate tabs and paste the same code to see exactly what changed between releases.",
       "pricing": "Open Source",
-      "alternatives": ["codesandbox", "stackblitz"],
+      "alternatives": [
+        "codesandbox",
+        "stackblitz"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -100,7 +109,10 @@
       ],
       "proTip": "Prefer a variable font family where you can; one file covers every weight and keeps page load smaller.",
       "pricing": "Free",
-      "alternatives": ["coolors", "figma"],
+      "alternatives": [
+        "coolors",
+        "figma"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -126,7 +138,10 @@
       ],
       "proTip": "Open the edition page and check the word count and reading time before starting a long nineteenth century novel.",
       "pricing": "Free",
-      "alternatives": ["project-gutenberg", "open-library"],
+      "alternatives": [
+        "project-gutenberg",
+        "open-library"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -152,7 +167,10 @@
       ],
       "proTip": "Free runtimes disconnect when idle; save checkpoints to Drive so a long training job can resume instead of restarting.",
       "pricing": "Freemium",
-      "alternatives": ["kaggle", "hugging-face"],
+      "alternatives": [
+        "kaggle",
+        "hugging-face"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -178,7 +196,10 @@
       ],
       "proTip": "Sort a competition's notebooks by Most Voted to find a clear explanation of the data before writing your own code.",
       "pricing": "Freemium",
-      "alternatives": ["google-colab", "hugging-face"],
+      "alternatives": [
+        "google-colab",
+        "hugging-face"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -204,7 +225,10 @@
       ],
       "proTip": "Use it on a recursive function to see the call stack grow and shrink; the picture makes the base case obvious.",
       "pricing": "Free",
-      "alternatives": ["exercism", "javascript-info"],
+      "alternatives": [
+        "exercism",
+        "javascript-info"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -230,7 +254,10 @@
       ],
       "proTip": "Encrypt a small file container on a USB stick rather than the whole stick, so the rest of the drive keeps working on any device.",
       "pricing": "Open Source",
-      "alternatives": ["cryptomator", "bitwarden"],
+      "alternatives": [
+        "cryptomator",
+        "bitwarden"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
@@ -256,7 +283,10 @@
       ],
       "proTip": "Turn on ignore whitespace when comparing reformatted code, so only real logic changes show up.",
       "pricing": "Freemium",
-      "alternatives": ["it-tools", "regex101"],
+      "alternatives": [
+        "it-tools",
+        "regex101"
+      ],
       "featured": false,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"

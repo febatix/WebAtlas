@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:38:48.372Z",
+  "generatedAt": "2026-12-26T03:40:48.844Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1233,6 +1233,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-25T03:38:47.972Z"
+    },
+    "it-tools": {
+      "file": "assets/logos/it-tools.png",
+      "source": "https://it-tools.tech/apple-touch-icon.png",
+      "page": "https://it-tools.tech/",
+      "contentType": "image/png",
+      "bytes": 6910,
+      "sha256": "c204c733a5cef598",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-26T03:40:41.369Z"
+    },
+    "cyberchef": {
+      "file": "assets/logos/cyberchef.ico",
+      "source": "https://gchq.github.io/CyberChef/assets/aecc661b69309290f600.ico",
+      "page": "https://gchq.github.io/CyberChef/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 1082,
+      "sha256": "9eeb302edeb3bfea",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:41.854Z"
+    },
+    "compiler-explorer": {
+      "file": "assets/logos/compiler-explorer.ico",
+      "source": "https://static.ce-cdn.net/favicon.ico",
+      "page": "https://godbolt.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 11100,
+      "sha256": "97c751fb218c83b0",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:42.530Z"
+    },
+    "google-fonts": {
+      "file": "assets/logos/google-fonts.png",
+      "source": "https://www.gstatic.com/images/branding/product/2x/google_fonts_96dp.png",
+      "page": "https://fonts.google.com/",
+      "contentType": "image/png",
+      "bytes": 3808,
+      "sha256": "525eb746859fb329",
+      "rel": "apple-touch-icon",
+      "sizes": "192x192",
+      "fetchedAt": "2026-12-26T03:40:43.281Z"
+    },
+    "standard-ebooks": {
+      "file": "assets/logos/standard-ebooks.png",
+      "source": "https://standardebooks.org/images/favicons/apple-touch-icon.png",
+      "page": "https://standardebooks.org/",
+      "contentType": "image/png",
+      "bytes": 4568,
+      "sha256": "f82c3cdefe5450d8",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-26T03:40:43.822Z"
+    },
+    "google-colab": {
+      "file": "assets/logos/google-colab.ico",
+      "source": "https://ssl.gstatic.com/colaboratory-static/common/67435152e9df7e728fd4c78fd731e654/img/favicon.ico",
+      "page": "https://colab.research.google.com/",
+      "contentType": "image/x-icon",
+      "bytes": 73070,
+      "sha256": "52232ddc81832d3e",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:44.499Z"
+    },
+    "kaggle": {
+      "file": "assets/logos/kaggle.png",
+      "source": "https://www.kaggle.com/static/images/kaggle-k-gradient-192.png",
+      "page": "https://www.kaggle.com/",
+      "contentType": "image/png",
+      "bytes": 23317,
+      "sha256": "0ff2259db2727813",
+      "rel": "apple-touch-icon",
+      "sizes": "192x192",
+      "fetchedAt": "2026-12-26T03:40:45.189Z"
+    },
+    "python-tutor": {
+      "file": "assets/logos/python-tutor.ico",
+      "source": "https://pythontutor.com/favicon.ico",
+      "page": "https://pythontutor.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "39a32ed052ec937b",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:46.080Z"
+    },
+    "veracrypt": {
+      "file": "assets/logos/veracrypt.ico",
+      "source": "https://veracrypt.io/favicon.ico",
+      "page": "https://veracrypt.io//",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 7358,
+      "sha256": "5b910f8369fc6cf0",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:47.881Z"
+    },
+    "diffchecker": {
+      "file": "assets/logos/diffchecker.ico",
+      "source": "https://www.diffchecker.com/favicon.ico",
+      "page": "https://www.diffchecker.com/",
+      "contentType": "image/x-icon",
+      "bytes": 5480,
+      "sha256": "50bc493aa1bd8d6c",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-26T03:40:48.443Z"
     }
   }
 }
