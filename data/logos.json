@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:40:48.844Z",
+  "generatedAt": "2026-12-27T03:40:28.674Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1343,6 +1343,116 @@
       "rel": "favicon",
       "sizes": "",
       "fetchedAt": "2026-12-26T03:40:48.443Z"
+    },
+    "languagetool": {
+      "file": "assets/logos/languagetool.png",
+      "source": "https://languagetool.org/images/favicons/apple-touch-icon-180x180.png",
+      "page": "https://languagetool.org/",
+      "contentType": "image/png",
+      "bytes": 1409,
+      "sha256": "98d477cea98f59d5",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-27T03:40:20.673Z"
+    },
+    "signal": {
+      "file": "assets/logos/signal.png",
+      "source": "https://signal.org/assets/images/favicon/apple-touch-icon.png",
+      "page": "https://signal.org/",
+      "contentType": "image/png",
+      "bytes": 2068,
+      "sha256": "c0942d76e440442b",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:21.242Z"
+    },
+    "nextcloud": {
+      "file": "assets/logos/nextcloud.png",
+      "source": "https://nextcloud.com/c/uploads/2022/03/favicon.png",
+      "page": "https://nextcloud.com/",
+      "contentType": "image/png",
+      "bytes": 804,
+      "sha256": "12d5c96b94ed2766",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:23.055Z"
+    },
+    "darktable": {
+      "file": "assets/logos/darktable.ico",
+      "source": "https://www.darktable.org/favicon.ico",
+      "page": "https://www.darktable.org/",
+      "contentType": "image/x-icon",
+      "bytes": 1150,
+      "sha256": "c36c5399c8a5977f",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:24.696Z"
+    },
+    "phet-simulations": {
+      "file": "assets/logos/phet-simulations.ico",
+      "source": "https://phet.colorado.edu/favicon.ico",
+      "page": "https://phet.colorado.edu/",
+      "contentType": "image/x-icon",
+      "bytes": 4286,
+      "sha256": "fbd33c8b41b959ee",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:25.166Z"
+    },
+    "libretexts": {
+      "file": "assets/logos/libretexts.ico",
+      "source": "https://www.libretexts.org/web/image/website/4/favicon?unique=78e7d0c",
+      "page": "https://www.libretexts.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 54629,
+      "sha256": "51b9b658849eeeb6",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:26.259Z"
+    },
+    "crontab-guru": {
+      "file": "assets/logos/crontab-guru.png",
+      "source": "https://crontab.guru/favicon.png",
+      "page": "https://crontab.guru/",
+      "contentType": "image/png",
+      "bytes": 4107,
+      "sha256": "c1d7535f57228ecd",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:26.772Z"
+    },
+    "semantic-scholar": {
+      "file": "assets/logos/semantic-scholar.png",
+      "source": "https://cdn.semanticscholar.org/002d18c212fe7596/img/apple-touch-icon-152x152.png",
+      "page": "https://www.semanticscholar.org/",
+      "contentType": "image/png",
+      "bytes": 14225,
+      "sha256": "895bf6f09b8fd7eb",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "152x152",
+      "fetchedAt": "2026-12-27T03:40:27.292Z"
+    },
+    "book-of-secret-knowledge": {
+      "file": "assets/logos/book-of-secret-knowledge.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:27.828Z"
+    },
+    "cheat-sh": {
+      "file": "assets/logos/cheat-sh.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/cheat/cheat",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-27T03:40:28.274Z"
     }
   }
 }
