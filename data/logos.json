@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:40:28.674Z",
+  "generatedAt": "2026-12-28T03:40:24.655Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1453,6 +1453,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-27T03:40:28.274Z"
+    },
+    "tails-os": {
+      "file": "assets/logos/tails-os.ico",
+      "source": "https://tails.net/favicon.ico",
+      "page": "https://tails.net/",
+      "contentType": "image/x-icon",
+      "bytes": 2134,
+      "sha256": "3fa80f2a7446155c",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:16.168Z"
+    },
+    "wikisource": {
+      "file": "assets/logos/wikisource.ico",
+      "source": "https://wikisource.org/static/favicon/wikisource.ico",
+      "page": "https://wikisource.org/wiki/Wikisource:Main_Page",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 5721,
+      "sha256": "1b91980d201b1027",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:16.735Z"
+    },
+    "librivox": {
+      "file": "assets/logos/librivox.ico",
+      "source": "https://librivox.org/wp-content/themes/librivox/favicon.ico",
+      "page": "https://librivox.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 1785,
+      "sha256": "ba6a0a43188345f7",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:18.523Z"
+    },
+    "dbeaver": {
+      "file": "assets/logos/dbeaver.png",
+      "source": "https://dbeaver.io/wp-content/uploads/2016/07/beaver_icon_32x32.png",
+      "page": "https://dbeaver.io/",
+      "contentType": "image/png",
+      "bytes": 1590,
+      "sha256": "f411294a4f8c2b61",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:19.133Z"
+    },
+    "bruno-api-client": {
+      "file": "assets/logos/bruno-api-client.png",
+      "source": "https://www.usebruno.com/favicon-48x48.png",
+      "page": "https://www.usebruno.com/",
+      "contentType": "image/png",
+      "bytes": 4422,
+      "sha256": "08f9f3af6b9608d8",
+      "rel": "icon",
+      "sizes": "48x48",
+      "fetchedAt": "2026-12-28T03:40:19.953Z"
+    },
+    "n8n": {
+      "file": "assets/logos/n8n.ico",
+      "source": "https://n8n.io/favicon.ico",
+      "page": "https://n8n.io/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "b4fe0deea49d1330",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:20.514Z"
+    },
+    "haikei": {
+      "file": "assets/logos/haikei.ico",
+      "source": "https://haikei.app/favicon.ico",
+      "page": "https://haikei.app/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 1358,
+      "sha256": "736f55946fdf5b0e",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:21.438Z"
+    },
+    "lm-studio": {
+      "file": "assets/logos/lm-studio.png",
+      "source": "https://lmstudio.ai/assets/marketing/logo-192x192.png",
+      "page": "https://lmstudio.ai/",
+      "contentType": "image/png",
+      "bytes": 12829,
+      "sha256": "e79ff2ac0fece5c0",
+      "rel": "apple-touch-icon",
+      "sizes": "192x192",
+      "fetchedAt": "2026-12-28T03:40:22.497Z"
+    },
+    "ml-for-beginners": {
+      "file": "assets/logos/ml-for-beginners.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/microsoft/ML-For-Beginners",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:23.487Z"
+    },
+    "every-programmer-should-know": {
+      "file": "assets/logos/every-programmer-should-know.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/mtdvio/every-programmer-should-know",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-28T03:40:24.254Z"
     }
   }
 }
