@@ -4323,5 +4323,315 @@
     "featured": false,
     "addedAt": "2026-12-28",
     "updatedAt": "2026-12-28"
+  },
+  {
+    "slug": "edx",
+    "name": "edX",
+    "url": "https://www.edx.org",
+    "domain": "edx.org",
+    "category": "learning-docs",
+    "tagline": "University level courses from MIT, Harvard and other top schools, free to audit.",
+    "summary": "edX hosts thousands of online courses from leading universities and companies. Most courses can be taken free in audit mode, with certificates and graded programs offered for a fee.",
+    "detailedGuide": [
+      "Create a free account, then search by subject or by university and pick a course that matches your level.",
+      "Choose the audit track when you enroll to study free. You can upgrade later if you want a certificate.",
+      "Track your progress on the dashboard and use the discussion forums to ask questions when you get stuck."
+    ],
+    "bestFor": "Learners who want structured university level courses at their own pace.",
+    "keyFeatures": [
+      "Courses from MIT, Harvard, Berkeley and more",
+      "Free audit access on most courses",
+      "Verified certificates and micro credentials",
+      "Mobile apps for offline study"
+    ],
+    "proTip": "Sort courses by start date and pick ones that are self paced first, so you can finish on your own schedule.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "mit-opencourseware",
+      "cs50",
+      "khan-academy"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "coursera",
+    "name": "Coursera",
+    "url": "https://www.coursera.org",
+    "domain": "coursera.org",
+    "category": "learning-docs",
+    "tagline": "Online courses and professional certificates from top universities and companies.",
+    "summary": "Coursera offers guided courses, specializations, and professional certificates in programming, data, business, design, and more. Many courses can be audited for free, and financial aid is available for paid programs.",
+    "detailedGuide": [
+      "Search for a subject or skill, open a course page, and check the syllabus before you enroll.",
+      "Use the audit option to watch lectures and read material for free, or apply for financial aid on a paid course.",
+      "Follow the weekly schedule and use hands on assignments and quizzes to lock in what you learn."
+    ],
+    "bestFor": "People building job ready skills with structured courses and certificates.",
+    "keyFeatures": [
+      "University and industry backed certificates",
+      "Free audit option on many courses",
+      "Guided projects you finish in under two hours",
+      "Financial aid for paid programs"
+    ],
+    "proTip": "Guided projects are a quick way to try a topic before committing to a full course.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "edx",
+      "mit-opencourseware",
+      "freecodecamp"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "url": "https://toggl.com",
+    "domain": "toggl.com",
+    "category": "productivity",
+    "tagline": "Simple time tracking that shows where your work hours really go.",
+    "summary": "Toggl Track is a clean time tracker for freelancers and teams. Start a timer with one click, tag the task and project, and get reports on how time is spent across clients and weeks.",
+    "detailedGuide": [
+      "Sign up and add your projects and clients in the workspace settings.",
+      "Hit the timer or type a short description to log time as you work, and edit entries later if you forget.",
+      "Open the reports view to see hours by project, then export a PDF or CSV for invoices and timesheets."
+    ],
+    "bestFor": "Freelancers and small teams who bill by the hour or want to track focus.",
+    "keyFeatures": [
+      "One click timer with idle detection",
+      "Reports by project, client and week",
+      "Apps for browser, desktop and mobile",
+      "Free plan for up to five users"
+    ],
+    "proTip": "Pin the browser extension and start the timer before opening a task, so nothing gets missed.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "pomofocus",
+      "todoist",
+      "trello"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "url": "https://openrouter.ai",
+    "domain": "openrouter.ai",
+    "category": "ai-tools",
+    "tagline": "One API key and one chat window for hundreds of AI models.",
+    "summary": "OpenRouter is a single gateway to models from many providers, including open source models and major hosted ones. You can compare prices, switch models in one click, and use the same API key across apps.",
+    "detailedGuide": [
+      "Create an account and open the models page to compare context size and price per million tokens.",
+      "Try models in the built in chat playground before you commit to one for your app.",
+      "Generate an API key and use the OpenAI compatible endpoint to switch models by changing the model name."
+    ],
+    "bestFor": "Developers and tinkerers who want to compare or switch AI models easily.",
+    "keyFeatures": [
+      "Hundreds of models from many providers",
+      "OpenAI compatible API endpoint",
+      "Clear per token pricing and model filters",
+      "Free tier models to start testing"
+    ],
+    "proTip": "Set a credit limit on your API key so a test script cannot spend more than you expect.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "hugging-face",
+      "ollama",
+      "lm-studio"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "ninite",
+    "name": "Ninite",
+    "url": "https://ninite.com",
+    "domain": "ninite.com",
+    "category": "free-utilities",
+    "tagline": "Install or update many Windows apps in one go, without bundled junk.",
+    "summary": "Ninite lets you tick the apps you want from a list of common Windows programs and downloads one installer that sets them all up silently. It skips toolbars and extra offers, and running it again updates the same apps.",
+    "detailedGuide": [
+      "Open Ninite, tick the browsers, media players and tools you need, then click Get Your Ninite.",
+      "Run the downloaded installer. It installs every selected app without popups or bundled software.",
+      "Keep the installer file and run it again later to update all those apps at once."
+    ],
+    "bestFor": "Windows users setting up a new PC or updating a stack of apps quickly.",
+    "keyFeatures": [
+      "One installer for many popular apps",
+      "No bundled toolbars or adware",
+      "64 bit versions chosen automatically",
+      "Re-run to update installed apps"
+    ],
+    "proTip": "Save the generated installer on a USB stick so a fresh Windows setup takes minutes.",
+    "pricing": "Free",
+    "alternatives": [
+      "7-zip",
+      "vlc",
+      "handbrake"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "rufus",
+    "name": "Rufus",
+    "url": "https://rufus.ie",
+    "domain": "rufus.ie",
+    "category": "free-utilities",
+    "tagline": "Create bootable USB drives for Windows and Linux in a few clicks.",
+    "summary": "Rufus is a small portable tool for making bootable USB sticks from ISO files. It is fast, works for Windows install media and most Linux distributions, and needs no installation.",
+    "detailedGuide": [
+      "Download the portable exe, plug in a USB stick, and let Rufus detect the drive.",
+      "Choose your ISO file, keep the default partition settings for most cases, and press Start.",
+      "Wait for the write and check to finish, then boot the target PC from the USB drive."
+    ],
+    "bestFor": "Anyone installing or repairing an operating system from a USB stick.",
+    "keyFeatures": [
+      "Portable, no installation needed",
+      "Supports Windows and most Linux ISOs",
+      "Checks the USB after writing",
+      "Option to skip Windows 11 hardware checks"
+    ],
+    "proTip": "In Windows 11 setups tick the option to remove the TPM and Microsoft account requirements.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "7-zip",
+      "vlc",
+      "syncthing"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "sharex",
+    "name": "ShareX",
+    "url": "https://getsharex.com",
+    "domain": "getsharex.com",
+    "category": "free-utilities",
+    "tagline": "Free screen capture and recording tool for Windows with built in editing.",
+    "summary": "ShareX handles screenshots, scrolling captures, GIFs and screen recordings, then uploads them to a host of your choice. It is open source, has no ads, and automates the whole capture to share workflow.",
+    "detailedGuide": [
+      "Install ShareX and pick a hotkey for the capture types you use most, like rectangle or window.",
+      "After a capture, use the built in editor to blur private details or add arrows and text.",
+      "Choose an upload destination such as Imgur or your own folder, and ShareX copies the link automatically."
+    ],
+    "bestFor": "Windows users who take lots of screenshots for guides, bug reports or chat.",
+    "keyFeatures": [
+      "Screenshots, scrolling capture, GIF and video",
+      "Built in editor with blur and annotations",
+      "Automatic upload and link copy",
+      "Automation workflows for repeating tasks"
+    ],
+    "proTip": "Make a workflow that saves screenshots to a folder and uploads them in one step, saved under a hotkey.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "exifcleaner",
+      "tinypng",
+      "obs-studio"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "microsoft-powertoys",
+    "name": "Microsoft PowerToys",
+    "url": "https://github.com/microsoft/PowerToys",
+    "domain": "github.com",
+    "category": "productivity",
+    "tagline": "Official Microsoft utilities that add missing features to Windows 10 and 11.",
+    "summary": "PowerToys is a set of small Windows tools from Microsoft. It includes FancyZones for window layouts, PowerToys Run for quick app search, a text extractor, color picker, keyboard remapper, and more.",
+    "detailedGuide": [
+      "Install from the Microsoft Store or the PowerToys Setup exe on the releases page.",
+      "Open the settings window and turn on the tools you need, such as FancyZones and PowerToys Run.",
+      "Customize hotkeys for each tool so they fit your workflow instead of the defaults."
+    ],
+    "bestFor": "Windows power users who want better window management and quick launchers.",
+    "keyFeatures": [
+      "FancyZones window layouts",
+      "PowerToys Run quick launcher",
+      "Text Extractor and Color Picker",
+      "MIT licensed, about 143k stars"
+    ],
+    "proTip": "Set PowerToys Run to Alt+Space and you get a fast launcher for apps, files and calculations.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "obsidian",
+      "notion",
+      "pomofocus"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "ohmyzsh",
+    "name": "Oh My Zsh",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "domain": "github.com",
+    "category": "free-utilities",
+    "tagline": "A community framework that makes the Zsh terminal easier and much more useful.",
+    "summary": "Oh My Zsh bundles Zsh configuration, hundreds of plugins and many themes in one place. It adds smart autocompletion, git shortcuts and a friendly prompt without you writing config by hand.",
+    "detailedGuide": [
+      "Install Zsh, then run the install script from the repository's readme.",
+      "Edit your .zshrc file and list the plugins you want, like git, docker and z.",
+      "Pick a theme by name in .zshrc and restart the terminal to see the new prompt."
+    ],
+    "bestFor": "Developers who spend a lot of time in the terminal and want handy defaults.",
+    "keyFeatures": [
+      "Hundreds of plugins and themes",
+      "Git status in the prompt",
+      "Smart history and tab completion",
+      "MIT licensed, about 191k stars"
+    ],
+    "proTip": "The z plugin remembers the folders you visit most, so you can jump to them with a short name.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "art-of-command-line",
+      "tldr-pages",
+      "cheat-sh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "seclists",
+    "name": "SecLists",
+    "url": "https://github.com/danielmiessler/SecLists",
+    "domain": "github.com",
+    "category": "privacy-security",
+    "tagline": "The security tester's collection of wordlists, payloads and patterns.",
+    "summary": "SecLists groups the lists security testers use most: usernames, passwords, URLs, fuzzing payloads and sensitive data patterns. It saves hours of searching for good wordlists during authorized testing and research.",
+    "detailedGuide": [
+      "Clone the repository or download only the folders you need, since the whole repo is large.",
+      "Read the readme to find which list fits your task, such as Discovery or Passwords.",
+      "Use the lists only on systems you own or have written permission to test."
+    ],
+    "bestFor": "Students and security testers doing authorized labs and assessments.",
+    "keyFeatures": [
+      "Many categories of ready made wordlists",
+      "Payload and fuzzing lists included",
+      "MIT licensed, about 75k stars",
+      "Actively updated by the community"
+    ],
+    "proTip": "Use a shallow git clone with sparse checkout to grab just one folder instead of the full repository.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "cyberchef",
+      "have-i-been-pwned",
+      "privacy-guides"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
   }
 ]

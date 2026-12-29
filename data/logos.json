@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:40:24.655Z",
+  "generatedAt": "2026-12-29T03:41:01.525Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -827,6 +827,17 @@
       "sizes": "",
       "fetchedAt": "2026-12-22T03:39:49.047Z"
     },
+    "jitsi-meet": {
+      "file": "assets/logos/jitsi-meet.png",
+      "source": "https://meet.jit.si/images/apple-touch-icon.png",
+      "page": "https://meet.jit.si/",
+      "contentType": "image/png",
+      "bytes": 17146,
+      "sha256": "b6d1a1dc4eb688ec",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:40:54.512Z"
+    },
     "open-library": {
       "file": "assets/logos/open-library.png",
       "source": "https://openlibrary.org/static/images/openlibrary-180x180.png",
@@ -1563,6 +1574,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-28T03:40:24.254Z"
+    },
+    "edx": {
+      "file": "assets/logos/edx.ico",
+      "source": "https://www.edx.org/favicon.ico?favicon.1vh56a8iegvde.ico?dpl=v0-300-0-249238d",
+      "page": "https://www.edx.org/",
+      "contentType": "image/x-icon",
+      "bytes": 26283,
+      "sha256": "88665426d245f5d1",
+      "rel": "icon",
+      "sizes": "256x256",
+      "fetchedAt": "2026-12-29T03:40:55.725Z"
+    },
+    "coursera": {
+      "file": "assets/logos/coursera.png",
+      "source": "https://d3njjcbhbojbot.cloudfront.net/web/images/favicons/apple-touch-icon-v2-180x180.png",
+      "page": "https://www.coursera.org/",
+      "contentType": "image/png",
+      "bytes": 9194,
+      "sha256": "18dcaf9572c721b7",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-29T03:40:56.945Z"
+    },
+    "toggl-track": {
+      "file": "assets/logos/toggl-track.png",
+      "source": "https://cdn.prod.website-files.com/69d5a66e796fcbe57f498e94/69f33041c3cd5f4319432537_webClip.png",
+      "page": "https://toggl.com/",
+      "contentType": "image/png",
+      "bytes": 5111,
+      "sha256": "3973e500e0e47f96",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:40:57.875Z"
+    },
+    "openrouter": {
+      "file": "assets/logos/openrouter.png",
+      "source": "https://openrouter.ai/apple-touch-icon.png",
+      "page": "https://openrouter.ai/",
+      "contentType": "image/png",
+      "bytes": 5891,
+      "sha256": "ec915bd303e5d850",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-29T03:40:58.455Z"
+    },
+    "ninite": {
+      "file": "assets/logos/ninite.png",
+      "source": "https://ninite.com/static/favicon-50c60524c110e749f013a1ca48f80b80.png",
+      "page": "https://ninite.com/",
+      "contentType": "image/png",
+      "bytes": 902,
+      "sha256": "7557e0990d6d9391",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:40:58.934Z"
+    },
+    "rufus": {
+      "file": "assets/logos/rufus.ico",
+      "source": "https://rufus.ie/favicon.ico",
+      "page": "https://rufus.ie/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 34494,
+      "sha256": "9f8683e9854eaa61",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:40:59.366Z"
+    },
+    "sharex": {
+      "file": "assets/logos/sharex.ico",
+      "source": "https://getsharex.com/favicon.ico",
+      "page": "https://getsharex.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15086,
+      "sha256": "ec562f4de200331b",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:40:59.824Z"
+    },
+    "microsoft-powertoys": {
+      "file": "assets/logos/microsoft-powertoys.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/microsoft/PowerToys",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:41:00.286Z"
+    },
+    "ohmyzsh": {
+      "file": "assets/logos/ohmyzsh.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/ohmyzsh/ohmyzsh",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:41:00.705Z"
+    },
+    "seclists": {
+      "file": "assets/logos/seclists.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/danielmiessler/SecLists",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-29T03:41:01.124Z"
     }
   }
 }
