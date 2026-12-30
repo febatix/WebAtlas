@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-30",
+  "entries": [
+    {
+      "slug": "svgrepo",
+      "name": "SVG Repo",
+      "url": "https://www.svgrepo.com",
+      "domain": "svgrepo.com",
+      "category": "design-media",
+      "tagline": "Search thousands of free SVG icons and vectors, then download one file.",
+      "summary": "SVG Repo brings hundreds of thousands of open SVG icons and vector illustrations from many icon packs into one search box. Every file downloads free and opens in any vector editor. Filters let you narrow by collection, licence and style.",
+      "detailedGuide": [
+        "Type what you need in the search bar, for example \"wifi\" or \"shopping cart\". Use the filter panel to keep only the collections, licences and icon styles you want.",
+        "Open an icon to preview it at different sizes and to see the pack it belongs to, its licence and the matching icons around it.",
+        "Download the SVG or copy the raw code straight into your HTML. Vector files scale to any size, so one icon works for a favicon and for a billboard."
+      ],
+      "bestFor": "Designers and developers who need free icons for sites, apps and slides.",
+      "keyFeatures": [
+        "Huge library of SVG icons from many open collections",
+        "Filters for licence, collection and style",
+        "Download as SVG or copy the code inline",
+        "Vector files that stay sharp at every size"
+      ],
+      "proTip": "Keep the licence filter on \"CC0\" or \"MIT\" when you plan to use icons in a paid product.",
+      "pricing": "Free",
+      "alternatives": ["google-fonts", "coolors"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "devhints",
+      "name": "Devhints",
+      "url": "https://devhints.io",
+      "domain": "devhints.io",
+      "category": "learning-docs",
+      "tagline": "Short, clean cheat sheets for languages, tools and command line programs.",
+      "summary": "Devhints collects compact cheat sheets for things like bash, git, React, Docker and PostgreSQL. Each sheet fits on one page and shows only the syntax you actually reach for. It is faster than opening full docs for a single flag.",
+      "detailedGuide": [
+        "Open the site and pick your topic from the list, or press the search box and type part of a command you half remember.",
+        "Each sheet is one page of grouped snippets. Copy the line you need and paste it into your terminal or code editor.",
+        "Bookmark the sheets you use weekly. Many are also readable offline in the same layout, so they work on a slow connection."
+      ],
+      "bestFor": "Developers who want a quick syntax reminder without reading long docs.",
+      "keyFeatures": [
+        "One page cheat sheets for many languages and tools",
+        "Grouped, copy ready snippets",
+        "Instant search across all sheets",
+        "Fast, light pages with no sign up"
+      ],
+      "proTip": "Search for the tool name plus a flag, such as \"git rebase\", to land on the exact section.",
+      "pricing": "Free",
+      "alternatives": ["devdocs", "tldr-pages"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "surveillance-self-defense",
+      "name": "Surveillance Self-Defense",
+      "url": "https://ssd.eff.org",
+      "domain": "ssd.eff.org",
+      "category": "privacy-security",
+      "tagline": "EFF guides that show how to protect your messages, files and identity.",
+      "summary": "Surveillance Self-Defense is a guide library from the Electronic Frontier Foundation. It explains real threats in plain language and walks you through tools step by step. Topics include phone security, encrypted chat, passwords and travel.",
+      "detailedGuide": [
+        "Start with the \"Playlist\" section and pick a situation that matches yours, such as protecting a phone or sending sensitive files.",
+        "Each guide gives the threat first, then the tool, then the exact settings to change. Screenshots cover Windows, macOS, Android and iOS.",
+        "Return to the site after each guide and check the next item in the playlist, so your protection grows in a sensible order."
+      ],
+      "bestFor": "Anyone who wants practical privacy steps without a technical background.",
+      "keyFeatures": [
+        "Plain language threat model explanations",
+        "Step by step setup guides with screenshots",
+        "Coverage of phones, chat, email and browsing",
+        "Free and free of ads or tracking"
+      ],
+      "proTip": "Read the \"things to consider\" part at the end of a guide, since it names the limits of each tool.",
+      "pricing": "Free",
+      "alternatives": ["privacy-guides", "have-i-been-pwned"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "ventoy",
+      "name": "Ventoy",
+      "url": "https://www.ventoy.net",
+      "domain": "ventoy.net",
+      "category": "free-utilities",
+      "tagline": "Boot several ISO files from one USB drive without flashing it again.",
+      "summary": "Ventoy turns a normal USB drive into a bootable menu. You copy ISO files onto it like any other file, and a small boot menu lets you pick which one to start. Adding a new Linux image or rescue tool never needs a reflash.",
+      "detailedGuide": [
+        "Install Ventoy to your USB drive once from Windows or Linux. This writes the boot loader and keeps the rest of the drive free for files.",
+        "Copy any ISO files you want, such as Linux installers, Windows setup or rescue tools, straight onto the drive. No special software is needed.",
+        "Boot the PC from the USB drive and pick the ISO from the menu. With secure boot on, enroll the Ventoy key the first time."
+      ],
+      "bestFor": "People who test Linux distros or keep a rescue USB and want several images on one stick.",
+      "keyFeatures": [
+        "One USB drive that boots many ISO files",
+        "Add or remove images by copying files",
+        "Windows, Linux and secure boot support",
+        "Open source under GPLv3"
+      ],
+      "proTip": "Use the \"Ventoy2Disk\" option to reserve space at the start for a small FAT partition that every machine can read.",
+      "pricing": "Open Source",
+      "alternatives": ["rufus"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "everything-search",
+      "name": "Everything",
+      "url": "https://www.voidtools.com",
+      "domain": "voidtools.com",
+      "category": "free-utilities",
+      "tagline": "Find any file on a Windows PC by name almost instantly.",
+      "summary": "Everything builds an index of every file and folder on your Windows drives and searches it as you type. Results appear in milliseconds, even on drives with millions of files. It is far faster than the built in Windows search.",
+      "detailedGuide": [
+        "Download the installer and let it index your drives on first start. The index usually finishes in under a minute on an SSD.",
+        "Type part of a file name in the search box and the list narrows while you type. Add a space to search for several words, or use path: to limit results to a folder.",
+        "Right click a result to open its folder, copy its full path or sort by size to hunt down big files. Set it to start with Windows so the index stays fresh."
+      ],
+      "bestFor": "Windows users who lose files in deep folder trees and want instant results.",
+      "keyFeatures": [
+        "Instant search from a live index of your drives",
+        "Filters for type, size and date modified",
+        "Copy full paths and reveal files in Explorer",
+        "Tiny download, free for personal and work use"
+      ],
+      "proTip": "Search with a wildcard such as *.mp4 size:>500mb to find large files in one go.",
+      "pricing": "Free",
+      "alternatives": ["ninite", "7-zip"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "thunderbird",
+      "name": "Thunderbird",
+      "url": "https://www.thunderbird.net",
+      "domain": "thunderbird.net",
+      "category": "productivity",
+      "tagline": "Free email, calendar and contacts app that keeps mail on your machine.",
+      "summary": "Thunderbird is the long running open source mail client from Mozilla. It handles several accounts in one window, with a calendar, address book and search that works offline. Your mail stays on your computer rather than in a web account.",
+      "detailedGuide": [
+        "Install it and add an account. Thunderbird detects most IMAP and SMTP settings from your email address and asks only for the password.",
+        "Use tabs to keep several folders open, and the quick filter bar to narrow a folder by sender, subject or attachment.",
+        "Open the calendar tab to keep events beside your inbox, and export a profile backup before moving to a new computer."
+      ],
+      "bestFor": "People with several email accounts who want a fast desktop client and offline mail.",
+      "keyFeatures": [
+        "Multiple accounts with unified inbox",
+        "Built in calendar and address book",
+        "Fast offline search and message filters",
+        "Open source under MPL 2.0"
+      ],
+      "proTip": "Set up message filters to sort newsletters into folders, so your inbox keeps only real mail.",
+      "pricing": "Open Source",
+      "alternatives": ["proton-mail"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "freecad",
+      "name": "FreeCAD",
+      "url": "https://www.freecad.org",
+      "domain": "freecad.org",
+      "category": "design-media",
+      "tagline": "Open source 3D CAD for designing real parts and preparing them for print.",
+      "summary": "FreeCAD is a parametric 3D modeler for mechanical design, architecture and product ideas. You sketch a shape, add dimensions, then edit any step later and the model rebuilds. Files can be exported for 3D printing, CNC or other CAD software.",
+      "detailedGuide": [
+        "Pick the Part Design workbench, create a body and draw a sketch on a plane. A rectangle with a length constraint is a good first test.",
+        "Pad the sketch to give it thickness, then add holes, fillets or a second sketch on a face. Change an earlier dimension and the whole model updates.",
+        "Export an STL or STEP file through File > Export for printing or sharing, and save the project so the history of steps stays editable."
+      ],
+      "bestFor": "Hobbyists and engineers who need free parametric CAD for 3D printing or workshop parts.",
+      "keyFeatures": [
+        "Parametric sketches that rebuild on edit",
+        "Workbenches for part design, drawings and meshes",
+        "STL, STEP and DXF export",
+        "Free and open source under LGPL 2.1"
+      ],
+      "proTip": "Fully constrain a sketch before you pad it, since unconstrained lines cause models that break when you edit them.",
+      "pricing": "Open Source",
+      "alternatives": ["inkscape", "krita"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "vscode",
+      "name": "Visual Studio Code",
+      "url": "https://github.com/microsoft/vscode",
+      "domain": "github.com",
+      "category": "productivity",
+      "tagline": "The open source code editor behind Visual Studio Code, free to build on.",
+      "summary": "This is the source repository for Visual Studio Code, a fast editor used by millions of developers. It supports many languages through extensions, built in Git, a terminal and debugging. The code is open source under MIT, so you can study it or build your own version.",
+      "detailedGuide": [
+        "Read the README to see how to build the editor from source, then install the released app if you only want to use it.",
+        "Install language extensions for the stack you write in, and open the integrated terminal with Ctrl and the backtick key.",
+        "Use the Source Control panel to stage and commit without leaving the editor, and the debug panel to run your code with breakpoints."
+      ],
+      "bestFor": "Developers who want one light editor for many languages with Git and debugging built in.",
+      "keyFeatures": [
+        "Open source under the MIT licence",
+        "Extensions for most languages and tools",
+        "Built in Git, terminal and debugger",
+        "Huge community and steady releases"
+      ],
+      "proTip": "Press Ctrl+P to jump to any file by name, and Ctrl+Shift+P to run any command without the menus.",
+      "pricing": "Open Source",
+      "alternatives": ["codesandbox", "stackblitz"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "scrcpy",
+      "name": "scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "domain": "github.com",
+      "category": "free-utilities",
+      "tagline": "Show and control your Android phone on a computer screen over USB.",
+      "summary": "scrcpy mirrors an Android screen to your desktop and lets you use the phone with a mouse and keyboard. It needs no app on the phone and no root access, only USB debugging turned on. Latency is low enough for typing and light games.",
+      "detailedGuide": [
+        "Enable developer options on the phone and turn on USB debugging. Connect the phone with a cable and accept the prompt on the device.",
+        "Run scrcpy from a terminal after installing it with your package manager or the release zip. The phone screen appears in a window within a second.",
+        "Type with your keyboard, drag files onto the window to copy them to the phone, and use the shortcut list to turn the screen off while you keep control."
+      ],
+      "bestFor": "Developers, testers and streamers who want their phone on a big screen without extra apps.",
+      "keyFeatures": [
+        "No app or root needed on the phone",
+        "Low latency screen mirroring over USB or Wi-Fi",
+        "Keyboard and mouse control with file drag and drop",
+        "Open source under Apache 2.0"
+      ],
+      "proTip": "Add --max-size=1024 to keep the stream light on an older laptop or a weak USB port.",
+      "pricing": "Open Source",
+      "alternatives": ["rustdesk", "localsend"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "slug": "immich",
+      "name": "Immich",
+      "url": "https://github.com/immich-app/immich",
+      "domain": "github.com",
+      "category": "productivity",
+      "tagline": "Self hosted photo and video backup that feels like Google Photos.",
+      "summary": "Immich backs up photos from your phone to your own server and gives you a web and mobile app to browse them. It has face grouping, albums, map view and sharing without a subscription. Everything stays on hardware you control.",
+      "detailedGuide": [
+        "Follow the Docker Compose guide on the repository, set the upload location and start the stack. The first start creates the database for you.",
+        "Install the mobile app, point it at your server address and let it auto upload the camera roll in the background.",
+        "Create albums from the web app, search by place or date, and set a backup of the server folder so your library survives a disk failure."
+      ],
+      "bestFor": "People with a home server who want phone photo backup without a monthly cloud plan.",
+      "keyFeatures": [
+        "Phone auto backup to your own storage",
+        "Face, place and date based search",
+        "Albums, sharing and map view",
+        "Active open source project under AGPL 3.0"
+      ],
+      "proTip": "Keep the immich upload folder on a separate disk from the database, so one disk failure never takes both.",
+      "pricing": "Open Source",
+      "alternatives": ["nextcloud", "syncthing"],
+      "featured": false,
+      "addedAt": "2026-12-30",
+      "updatedAt": "2026-12-30"
+    }
+  ]
+}
