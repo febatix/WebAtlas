@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:41:01.525Z",
+  "generatedAt": "2026-12-30T03:42:53.323Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1684,6 +1684,105 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-29T03:41:01.124Z"
+    },
+    "svgrepo": {
+      "file": "assets/logos/svgrepo.png",
+      "source": "https://www.svgrepo.com/apple-touch-icon.png",
+      "page": "https://www.svgrepo.com/",
+      "contentType": "image/png",
+      "bytes": 10029,
+      "sha256": "91b030a14438f169",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-30T03:42:45.617Z"
+    },
+    "devhints": {
+      "file": "assets/logos/devhints.png",
+      "source": "https://devhints.io/assets/favicon.png",
+      "page": "https://devhints.io/",
+      "contentType": "image/png",
+      "bytes": 26655,
+      "sha256": "572e3432c9378d30",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:46.170Z"
+    },
+    "surveillance-self-defense": {
+      "file": "assets/logos/surveillance-self-defense.ico",
+      "source": "https://ssd.eff.org/favicon.ico",
+      "page": "https://ssd.eff.org/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 1150,
+      "sha256": "1a33e1ba4f4c90c5",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:46.802Z"
+    },
+    "ventoy": {
+      "file": "assets/logos/ventoy.ico",
+      "source": "https://www.ventoy.net/favicon.ico",
+      "page": "https://www.ventoy.net/",
+      "contentType": "image/x-icon",
+      "bytes": 9662,
+      "sha256": "d061d137a58daefe",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:48.776Z"
+    },
+    "everything-search": {
+      "file": "assets/logos/everything-search.ico",
+      "source": "https://www.voidtools.com/favicon.ico",
+      "page": "https://www.voidtools.com/",
+      "contentType": "image/x-icon",
+      "bytes": 9622,
+      "sha256": "ca8be8b4161305be",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:49.415Z"
+    },
+    "thunderbird": {
+      "file": "assets/logos/thunderbird.png",
+      "source": "https://www.thunderbird.net/media/img/thunderbird/ios-icon-180.png",
+      "page": "https://www.thunderbird.net/en-US/",
+      "contentType": "image/png",
+      "bytes": 26959,
+      "sha256": "0946b0a40c643ae1",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-30T03:42:50.046Z"
+    },
+    "vscode": {
+      "file": "assets/logos/vscode.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/microsoft/vscode",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:51.790Z"
+    },
+    "scrcpy": {
+      "file": "assets/logos/scrcpy.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/Genymobile/scrcpy",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:52.497Z"
+    },
+    "immich": {
+      "file": "assets/logos/immich.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/immich-app/immich",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-30T03:42:52.922Z"
     }
   }
 }
