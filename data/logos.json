@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:42:53.323Z",
+  "generatedAt": "2026-12-31T03:42:48.546Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -606,6 +606,17 @@
       "rel": "apple-touch-icon",
       "sizes": "",
       "fetchedAt": "2026-12-15T04:09:11.949Z"
+    },
+    "whiteboard-fi": {
+      "file": "assets/logos/whiteboard-fi.png",
+      "source": "https://whiteboard.fi/apple-icon-180x180.png",
+      "page": "https://whiteboard.fi/",
+      "contentType": "image/png",
+      "bytes": 4071,
+      "sha256": "b223a1b064686d0a",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:36.746Z"
     },
     "wbo": {
       "file": "assets/logos/wbo.svg",
@@ -1783,6 +1794,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-30T03:42:52.922Z"
+    },
+    "godot-engine": {
+      "file": "assets/logos/godot-engine.svg",
+      "source": "https://godotengine.org/assets/favicon.svg",
+      "page": "https://godotengine.org/",
+      "contentType": "image/svg+xml",
+      "bytes": 1560,
+      "sha256": "fdb082f6624e0e74",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:39.244Z"
+    },
+    "kenney-game-assets": {
+      "file": "assets/logos/kenney-game-assets.ico",
+      "source": "https://kenney.nl/favicon.ico",
+      "page": "https://kenney.nl/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 15406,
+      "sha256": "8450dbf96dcc4b81",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:40.334Z"
+    },
+    "learn-x-in-y-minutes": {
+      "file": "assets/logos/learn-x-in-y-minutes.ico",
+      "source": "https://learnxinyminutes.com/favicon.ico",
+      "page": "https://learnxinyminutes.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 3638,
+      "sha256": "42e6a6e30409a3f3",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:40.841Z"
+    },
+    "full-stack-open": {
+      "file": "assets/logos/full-stack-open.png",
+      "source": "https://fullstackopen.com/icons/icon-512x512.png?v=6460c405ec32c913ef778f48c5ab192e",
+      "page": "https://fullstackopen.com/",
+      "contentType": "image/png",
+      "bytes": 73717,
+      "sha256": "561fe1486fd28be6",
+      "rel": "apple-touch-icon",
+      "sizes": "512x512",
+      "fetchedAt": "2026-12-31T03:42:41.433Z"
+    },
+    "missing-semester": {
+      "file": "assets/logos/missing-semester.png",
+      "source": "https://missing.csail.mit.edu/static/assets/apple-touch-icon.png",
+      "page": "https://missing.csail.mit.edu/",
+      "contentType": "image/png",
+      "bytes": 7119,
+      "sha256": "b5b4a8689cb02fa4",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-31T03:42:41.928Z"
+    },
+    "tryhackme": {
+      "file": "assets/logos/tryhackme.png",
+      "source": "https://tryhackme.com/apple-touch-icon.png",
+      "page": "https://tryhackme.com/",
+      "contentType": "image/png",
+      "bytes": 9594,
+      "sha256": "75f092a64276a85c",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2026-12-31T03:42:42.651Z"
+    },
+    "appflowy": {
+      "file": "assets/logos/appflowy.ico",
+      "source": "https://appflowy.com/_next/static/media/appflowy.929cfa16.ico",
+      "page": "https://appflowy.com/",
+      "contentType": "image/x-icon",
+      "bytes": 4286,
+      "sha256": "b11b9d4b27824ef4",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:46.107Z"
+    },
+    "onlyoffice": {
+      "file": "assets/logos/onlyoffice.png",
+      "source": "https://static-site.onlyoffice.com/public/images/favicons/favicon325.png",
+      "page": "https://www.onlyoffice.com/",
+      "contentType": "image/png",
+      "bytes": 5356,
+      "sha256": "22a6bdf8cfe30122",
+      "rel": "apple-touch-icon",
+      "sizes": "325x325",
+      "fetchedAt": "2026-12-31T03:42:46.904Z"
+    },
+    "calibre": {
+      "file": "assets/logos/calibre.png",
+      "source": "https://calibre-ebook.com/favicon.png",
+      "page": "https://calibre-ebook.com/",
+      "contentType": "image/png",
+      "bytes": 16895,
+      "sha256": "810653c1ff4083a4",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:47.379Z"
+    },
+    "ripgrep": {
+      "file": "assets/logos/ripgrep.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/BurntSushi/ripgrep",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2026-12-31T03:42:48.146Z"
     }
   }
 }

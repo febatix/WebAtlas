@@ -4931,5 +4931,305 @@
     "featured": false,
     "addedAt": "2026-12-30",
     "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "godot-engine",
+    "name": "Godot Engine",
+    "url": "https://godotengine.org",
+    "domain": "godotengine.org",
+    "category": "design-media",
+    "tagline": "Free open source game engine for 2D and 3D games.",
+    "summary": "Godot is a complete game engine for 2D and 3D projects, with a scene editor, animation tools, a physics engine and its own scripting language. It runs on Windows, macOS, Linux and the web, and exports games to desktop, mobile, web and consoles. No licence fee and no royalty on what you sell.",
+    "detailedGuide": [
+      "Download the editor from the site, open it and pick a 2D or 3D template. The project manager keeps every game you start in one place.",
+      "Build your first scene by adding nodes from the inspector, attach a script written in GDScript or C#, and press F5 to run the game in a window.",
+      "Use the export menu to package the game for web or desktop, and keep an export preset per platform so one click rebuilds all of them."
+    ],
+    "bestFor": "Hobbyists and small studios that want a full game engine with no fees or royalties.",
+    "keyFeatures": [
+      "One editor for 2D and 3D games",
+      "GDScript, a Python-like scripting language built for games",
+      "Exports to Windows, macOS, Linux, Android, iOS and web",
+      "MIT licence, so you keep all your earnings"
+    ],
+    "proTip": "Start from the official demo projects in the asset library instead of an empty scene: they show the node structure for each game type.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "krita",
+      "freecad"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "kenney-game-assets",
+    "name": "Kenney",
+    "url": "https://kenney.nl",
+    "domain": "kenney.nl",
+    "category": "design-media",
+    "tagline": "Thousands of free game art assets, ready to drop into any project.",
+    "summary": "Kenney publishes large packs of 2D sprites, 3D models, sound effects, music and fonts for game makers. Every pack uses the same flat, readable style, so assets from different packs fit together. All of it is free to use, including in commercial games.",
+    "detailedGuide": [
+      "Open the assets page and filter by 2D, 3D, audio or fonts. Each pack page shows a preview image and the file formats inside.",
+      "Download a pack as a zip, then drop the sprites or models into your game engine. Most 2D packs include a sprite sheet and a matching tilemap.",
+      "Check the licence line on the pack page before publishing, and credit Kenney if you want to support the work."
+    ],
+    "bestFor": "Game jams, prototypes and small games that need good looking art without a budget.",
+    "keyFeatures": [
+      "Hundreds of asset packs for 2D and 3D games",
+      "Sound effects and music packs as well as art",
+      "Consistent style across packs",
+      "Free for personal and commercial use"
+    ],
+    "proTip": "Grab a full starter kit instead of single packs when you begin a jam: the kits are built to cover a whole game style at once.",
+    "pricing": "Free",
+    "alternatives": [
+      "svgrepo",
+      "google-fonts"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "learn-x-in-y-minutes",
+    "name": "Learn X in Y minutes",
+    "url": "https://learnxinyminutes.com",
+    "domain": "learnxinyminutes.com",
+    "category": "learning-docs",
+    "tagline": "One dense page of commented code to skim a new language fast.",
+    "summary": "Each page on this site teaches one programming language or tool in a single annotated code file. You read comments and real syntax together, so the basics land in a few minutes. It covers over a hundred languages plus tools like Docker and Git.",
+    "detailedGuide": [
+      "Pick your language from the index page, or use the search box at the top to filter the list.",
+      "Read the page top to bottom. Every line is real code with a comment that explains what it does.",
+      "Keep the page open next to your editor while you write your first file in that language, and come back to the same page for syntax you forget."
+    ],
+    "bestFor": "Developers who already code in one language and want a quick map of another.",
+    "keyFeatures": [
+      "Over 100 languages covered",
+      "Short single-page lessons with runnable code",
+      "Also covers tools such as Docker, Git and Make",
+      "Community maintained and open source"
+    ],
+    "proTip": "Use the search box on the index page to find a language by name instead of scrolling the whole list.",
+    "pricing": "Free",
+    "alternatives": [
+      "devhints",
+      "tldr-pages"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "full-stack-open",
+    "name": "Full Stack Open",
+    "url": "https://fullstackopen.com",
+    "domain": "fullstackopen.com",
+    "category": "learning-docs",
+    "tagline": "Free university course on modern web development with React and Node.",
+    "summary": "Full Stack Open is a free course from the University of Helsinki that teaches web development with React, Node.js, Express, MongoDB and TypeScript. It has 13 parts of hands on exercises, from a first React app to testing, GraphQL and CI pipelines. You can take it at your own pace and get a certificate for free.",
+    "detailedGuide": [
+      "Start with part 0 to set up the tools, then work through the parts in order and push each exercise to a GitHub repository.",
+      "Follow the exercise instructions closely. Each part ends with a project that builds on the last one, so a small app grows into a full stack application.",
+      "Submit the completed parts through the course submission system to earn credits and a certificate, and keep the repository public as a portfolio piece."
+    ],
+    "bestFor": "Self taught developers who want a structured, free path into full stack JavaScript.",
+    "keyFeatures": [
+      "13 parts covering React, Node, testing, GraphQL and TypeScript",
+      "Hands on exercises for every topic",
+      "Free certificate from the University of Helsinki",
+      "No signup needed to read the material"
+    ],
+    "proTip": "Do the parts in order even if you know some React: each part reuses the same app, so skipping one breaks the next.",
+    "pricing": "Free",
+    "alternatives": [
+      "freecodecamp",
+      "the-odin-project"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "missing-semester",
+    "name": "The Missing Semester",
+    "url": "https://missing.csail.mit.edu",
+    "domain": "missing.csail.mit.edu",
+    "category": "learning-docs",
+    "tagline": "MIT course on the command line and tools every programmer should know.",
+    "summary": "The Missing Semester is a free MIT course about the practical tools that normal computer science classes skip: the shell, editors, version control, debugging and scripting. Each lecture comes with notes, slides and recorded video. It is short, practical and aimed at people who can already write some code.",
+    "detailedGuide": [
+      "Watch the first lecture on the shell, then open a terminal and type every command the notes show. The course only works if you follow along.",
+      "Move through the lectures in order: shell tools, editors, data wrangling, version control and debugging. Each has exercises at the end of the notes.",
+      "Bookmark the lecture notes for later. The git and debugging lectures are worth rereading the first time a project breaks."
+    ],
+    "bestFor": "Students and self taught coders who feel slow or lost in the terminal.",
+    "keyFeatures": [
+      "Free lecture notes, slides and videos",
+      "Covers shell, git, debugging, profiling and scripting",
+      "Taught at MIT and open to everyone",
+      "Short course you can finish in a couple of weekends"
+    ],
+    "proTip": "Do the exercises in a scratch folder, not your real project: you will delete and overwrite files on purpose while learning.",
+    "pricing": "Free",
+    "alternatives": [
+      "cs50",
+      "the-odin-project"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "tryhackme",
+    "name": "TryHackMe",
+    "url": "https://tryhackme.com",
+    "domain": "tryhackme.com",
+    "category": "privacy-security",
+    "tagline": "Learn cyber security through guided hands on labs in your browser.",
+    "summary": "TryHackMe teaches security with small browser based labs called rooms. Each room gives you a target machine, a task list and hints, so you practise real attacks in a safe environment. Learning paths take you from the basics to penetration testing and blue team work.",
+    "detailedGuide": [
+      "Create a free account and open the beginner path. The first rooms explain how to start the attack machine from the browser, so you need no local setup.",
+      "Work room by room: read the task, try the commands yourself, and only open the hint when you are stuck. Each room has questions that confirm you solved it.",
+      "Track your streak and completed rooms on the profile page, and move to the paid subscription only when you want the full paths."
+    ],
+    "bestFor": "Beginners who want to learn hacking and defence without setting up their own lab.",
+    "keyFeatures": [
+      "Hundreds of guided security rooms in the browser",
+      "Learning paths for offensive and defensive security",
+      "Free rooms available without a subscription",
+      "Progress and streak tracking"
+    ],
+    "proTip": "Use the built in attack box in the browser instead of your own machine, so you never mix lab traffic with your home network.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "surveillance-self-defense",
+      "have-i-been-pwned"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "appflowy",
+    "name": "AppFlowy",
+    "url": "https://appflowy.io",
+    "domain": "appflowy.io",
+    "category": "productivity",
+    "tagline": "Open source workspace for notes, tasks and databases you host yourself.",
+    "summary": "AppFlowy is a notes and project workspace built as an open source alternative to Notion. It has pages, boards, calendars, grids and a kanban view, and it stores your data on your own device or server. Desktop and mobile apps sync through the backend you choose.",
+    "detailedGuide": [
+      "Download the desktop app for Windows, macOS or Linux and create a local workspace. Nothing leaves your machine unless you enable sync.",
+      "Build a page, then add blocks for headings, to do lists or a database. Switch a page to board or calendar view from the view menu at the top.",
+      "Set up AppFlowy Cloud or your own server if you want phone and desktop sync, and export the workspace to Markdown as a backup."
+    ],
+    "bestFor": "People who want Notion style pages and databases but keep their notes on their own storage.",
+    "keyFeatures": [
+      "Pages, boards, calendars and grid databases",
+      "Local first storage with optional self hosted sync",
+      "Desktop and mobile apps",
+      "Open source under AGPL 3.0"
+    ],
+    "proTip": "Turn on automatic Markdown export to a folder you already back up, so your notes survive even if the app does not.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "notion",
+      "obsidian"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "onlyoffice",
+    "name": "ONLYOFFICE",
+    "url": "https://www.onlyoffice.com",
+    "domain": "onlyoffice.com",
+    "category": "productivity",
+    "tagline": "Office suite that edits Word, Excel and PowerPoint files in the browser.",
+    "summary": "ONLYOFFICE is an office suite for documents, spreadsheets and presentations with strong support for Microsoft formats. You can use the desktop editors free, or run the document server on your own machine and edit files in the browser. It keeps the layout of docx, xlsx and pptx files closer than most free suites.",
+    "detailedGuide": [
+      "Install the desktop editors for Windows, macOS or Linux, or sign up for the cloud version if you do not want to install anything.",
+      "Open an existing docx, xlsx or pptx file. The ribbon mirrors Microsoft Office, so most tools are where you already expect them.",
+      "For team work, run the Document Server with Docker, connect it to your file storage, and share editing links with real time collaboration."
+    ],
+    "bestFor": "Teams and students who need better Microsoft file compatibility than free suites give.",
+    "keyFeatures": [
+      "Docs, sheets and slides in one suite",
+      "Desktop apps plus a self hosted document server",
+      "Real time co-editing and comments",
+      "Free desktop version, open source server edition"
+    ],
+    "proTip": "Use the desktop app for offline work and the server for sharing: the same file opens in both without conversion.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "libreoffice",
+      "nextcloud"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "calibre",
+    "name": "Calibre",
+    "url": "https://calibre-ebook.com",
+    "domain": "calibre-ebook.com",
+    "category": "free-utilities",
+    "tagline": "Free ebook manager that converts, edits and sends books to your reader.",
+    "summary": "Calibre organises your ebook library, converts between EPUB, MOBI, PDF and other formats, and sends books to a Kindle or other reader over email or USB. It can fetch metadata and covers, clean up messy collections, and run a small built in server so you can read from any device. It is free and open source.",
+    "detailedGuide": [
+      "Install Calibre and add your books folder. The library view stores metadata in the app, so your original files stay where they are.",
+      "Select a book and use Edit metadata to fix the title, author, cover and series. The download metadata button fills these from online sources.",
+      "Pick a book, press Convert books, choose the output format your reader needs, and set the email or device in the send to device menu."
+    ],
+    "bestFor": "Anyone with a large ebook collection or a Kindle who wants one place to manage it.",
+    "keyFeatures": [
+      "Library management with tags, series and covers",
+      "Format conversion between EPUB, MOBI, PDF and more",
+      "Metadata and cover download",
+      "Built in content server for reading on any device"
+    ],
+    "proTip": "Set the conversion output format to EPUB for everything except old Kindles, then convert to MOBI only for the device that needs it.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "standard-ebooks",
+      "open-library"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "ripgrep",
+    "name": "ripgrep",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "domain": "github.com",
+    "category": "free-utilities",
+    "tagline": "Command line search tool that is faster than grep on big codebases.",
+    "summary": "ripgrep searches files for text at speed, skipping binary files and anything listed in your ignore files by default. It respects .gitignore, so results in a repository show only real source files. Syntax is close to grep, so it drops into existing scripts and habits.",
+    "detailedGuide": [
+      "Install it from your package manager or the releases page, then run rg pattern in a project folder. It searches the current folder recursively with no extra arguments.",
+      "Add file type filters such as rg -tpy pattern to search only Python files, and use rg -l to list matching file names instead of the lines.",
+      "Pipe results into other tools or use the context flags -A and -B to see lines around each match while debugging."
+    ],
+    "bestFor": "Developers who search large repositories from the terminal every day.",
+    "keyFeatures": [
+      "Searches respect .gitignore by default",
+      "Faster than grep on large repositories",
+      "Regex support and file type filters",
+      "Unlicense, free for any use"
+    ],
+    "proTip": "Use rg with no pattern to list the files in a project quickly: it prints every file it would search.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "tldr-pages",
+      "ohmyzsh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "_comment": "AGENT-ONLY FILE. Excluded from dist/ public builds and robots.txt. Use this file to track research queues, candidate URLs, and rejected domains for your scheduled automation.",
-  "lastRun": "2026-12-30T03:37:50.748Z",
+  "lastRun": "2026-12-31T03:37:42.997Z",
   "targetAdditionsPerRun": 10,
   "runFrequency": "daily",
   "skipQuotaWhenNoGoodCandidate": true,
