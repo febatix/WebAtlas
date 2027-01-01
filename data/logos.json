@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:42:48.546Z",
+  "generatedAt": "2027-01-01T03:42:09.641Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -1904,6 +1904,116 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-31T03:42:48.146Z"
+    },
+    "w3schools": {
+      "file": "assets/logos/w3schools.png",
+      "source": "https://www.w3schools.com/apple-touch-icon.png",
+      "page": "https://www.w3schools.com/",
+      "contentType": "image/png",
+      "bytes": 3065,
+      "sha256": "9a6548d03e358eec",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-01T03:42:02.119Z"
+    },
+    "google-ai-studio": {
+      "file": "assets/logos/google-ai-studio.png",
+      "source": "https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/web-512dp/logo_ai_studio_color_1x_web_512dp.png",
+      "page": "https://aistudio.google.com/welcome",
+      "contentType": "image/png",
+      "bytes": 58700,
+      "sha256": "fce776642fe35184",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "512x512",
+      "fetchedAt": "2027-01-01T03:42:02.897Z"
+    },
+    "notebooklm": {
+      "file": "assets/logos/notebooklm.png",
+      "source": "https://www.gstatic.com/tailwind/_/static/branding/v6/light_mode/favicon/apple-touch-icon.png",
+      "page": "https://notebook.google.com/",
+      "contentType": "image/png",
+      "bytes": 4513,
+      "sha256": "104fc04acd259b3e",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-01T03:42:04.039Z"
+    },
+    "neovim": {
+      "file": "assets/logos/neovim.ico",
+      "source": "https://neovim.io/favicon.ico",
+      "page": "https://neovim.io/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 6518,
+      "sha256": "87713427630734a7",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:04.696Z"
+    },
+    "nvm-node-version-manager": {
+      "file": "assets/logos/nvm-node-version-manager.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/nvm-sh/nvm",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:06.036Z"
+    },
+    "first-contributions": {
+      "file": "assets/logos/first-contributions.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/firstcontributions/first-contributions",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:06.557Z"
+    },
+    "kubernetes-the-hard-way": {
+      "file": "assets/logos/kubernetes-the-hard-way.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/kelseyhightower/kubernetes-the-hard-way",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:07.072Z"
+    },
+    "open-culture": {
+      "file": "assets/logos/open-culture.png",
+      "source": "https://www.openculture.com/wp-content/themes/openculture_v4a/images/apple_icon_new.png",
+      "page": "https://www.openculture.com/",
+      "contentType": "image/png",
+      "bytes": 15828,
+      "sha256": "4c25757d2c34d98d",
+      "rel": "apple-touch-icon",
+      "sizes": "144x144",
+      "fetchedAt": "2027-01-01T03:42:07.867Z"
+    },
+    "connected-papers": {
+      "file": "assets/logos/connected-papers.ico",
+      "source": "https://www.connectedpapers.com/favicon.ico",
+      "page": "https://www.connectedpapers.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 67646,
+      "sha256": "d60d9f71a195f736",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:08.688Z"
+    },
+    "shotcut": {
+      "file": "assets/logos/shotcut.svg",
+      "source": "https://www.shotcut.org/assets/img/favicon.svg",
+      "page": "https://www.shotcut.org/",
+      "contentType": "image/svg+xml",
+      "bytes": 1417,
+      "sha256": "1ff6ac9d080fcf0e",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-01T03:42:09.240Z"
     }
   }
 }

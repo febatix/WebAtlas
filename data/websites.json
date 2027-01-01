@@ -5231,5 +5231,305 @@
     "featured": false,
     "addedAt": "2026-12-31",
     "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "w3schools",
+    "name": "W3Schools",
+    "url": "https://www.w3schools.com",
+    "domain": "w3schools.com",
+    "category": "learning-docs",
+    "tagline": "Short web development lessons with a live editor for every example.",
+    "summary": "W3Schools teaches HTML, CSS, JavaScript, SQL, Python and more in short lessons you can read in minutes. Every example has a Try It Yourself editor that runs the code in the browser. Quizzes and references make it a quick lookup while you build a page.",
+    "detailedGuide": [
+      "Pick a topic from the menu and work through the lessons in order. Each page ends with an example you can edit and run without installing anything.",
+      "Use the References section when you need the exact syntax of a tag, property or function. The search box jumps straight to it.",
+      "Finish a track and take its quiz to find gaps, then copy the tested snippets into your own project."
+    ],
+    "bestFor": "Beginners learning web development and anyone who needs a fast HTML, CSS or SQL reference.",
+    "keyFeatures": [
+      "Runnable code editor in every lesson",
+      "References for HTML, CSS, JavaScript, SQL and Python",
+      "Quizzes and certificates for each track",
+      "Free to use, paid plan removes ads"
+    ],
+    "proTip": "Open the Try It Yourself editor, change one value and reload: changing the example is faster than reading three lessons.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "freecodecamp",
+      "javascript-info"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio",
+    "url": "https://aistudio.google.com",
+    "domain": "aistudio.google.com",
+    "category": "ai-tools",
+    "tagline": "Test Gemini models in the browser and get working API code for your app.",
+    "summary": "Google AI Studio is a browser workbench for the Gemini models. You write prompts, attach images or files and compare answers, then export the same prompt as code in Python, JavaScript or curl. It gives a free tier with rate limits, so you can prototype an AI feature before paying for tokens.",
+    "detailedGuide": [
+      "Sign in with a Google account and start a chat or a structured prompt. Choose a model from the picker and set temperature for steadier or more varied answers.",
+      "Add files such as images or PDFs to test document reading, and use the system instruction box to fix the tone and rules of the assistant.",
+      "When the prompt works, press Get code to copy a ready API call, then paste it into your app with your own API key from the same panel."
+    ],
+    "bestFor": "Developers testing Gemini prompts and building a first AI feature without extra setup.",
+    "keyFeatures": [
+      "Prompt testing with model comparison",
+      "Image and document input",
+      "One click export to Python, JavaScript or curl",
+      "Free tier with generous rate limits"
+    ],
+    "proTip": "Save a good prompt as a structured prompt and reuse it from the library instead of rewriting it each time.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "openrouter",
+      "google-colab"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "url": "https://notebooklm.google.com",
+    "domain": "notebooklm.google.com",
+    "category": "ai-tools",
+    "tagline": "Ask questions about your own PDFs and notes and get answers with citations.",
+    "summary": "NotebookLM is a research assistant that reads only the sources you upload. Add PDFs, web pages, text files or a YouTube link, then ask questions and get answers that cite the exact passage. It also builds study guides, timelines and an audio overview you can listen to.",
+    "detailedGuide": [
+      "Create a notebook and add your sources: upload a PDF, paste text, add a website or a YouTube URL. Each file becomes a source card.",
+      "Ask a question in the chat. The answer links back to the source passages, so you can check every claim before you trust it.",
+      "Use the studio panel to generate a study guide, FAQ or audio overview, then export the notes you want to keep."
+    ],
+    "bestFor": "Students and researchers working through a pile of PDFs, papers or lecture notes.",
+    "keyFeatures": [
+      "Answers cite your uploaded sources",
+      "PDF, web page and YouTube input",
+      "Auto generated study guides and FAQs",
+      "Audio overview for listening on the go"
+    ],
+    "proTip": "Add one contradictory source on purpose: the chat shows where your documents disagree, which is hard to spot by hand.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "perplexity",
+      "hugging-face"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "neovim",
+    "name": "Neovim",
+    "url": "https://neovim.io",
+    "domain": "neovim.io",
+    "category": "free-utilities",
+    "tagline": "A modern rebuild of Vim that edits fast inside any terminal.",
+    "summary": "Neovim keeps Vim's keyboard editing model and adds a built in language server client, Lua configuration and async plugins. It runs in a terminal, over SSH and inside most editors. The same config works on Linux, macOS and Windows.",
+    "detailedGuide": [
+      "Install it from your package manager, then run nvim --version to confirm the build. Start with nvim file.txt and use :Tutor to learn the keys in twenty minutes.",
+      "Write your settings in ~/.config/nvim/init.lua. The :help lua-guide page documents the built in options and the plugin manager setup.",
+      "Add a language server with the built in LSP client to get completions and diagnostics, and run :checkhealth when a feature does not work."
+    ],
+    "bestFor": "Developers who work over SSH or want a fast, keyboard-driven editor they can configure in Lua.",
+    "keyFeatures": [
+      "Built in language server client and treesitter parsing",
+      "Lua configuration instead of Vimscript",
+      "Async plugins without freezing the editor",
+      "Apache 2.0 licence, free and open source"
+    ],
+    "proTip": "Run :Tutor on day one. The muscle memory from it saves more time than any plugin.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "ohmyzsh",
+      "cheat-sh"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "nvm-node-version-manager",
+    "name": "nvm (Node Version Manager)",
+    "url": "https://github.com/nvm-sh/nvm",
+    "domain": "github.com",
+    "category": "free-utilities",
+    "tagline": "Switch between Node.js versions in one command on the same machine.",
+    "summary": "nvm is a small shell script that installs and switches Node.js versions per terminal. Old projects that need Node 14 and new ones on Node 22 can live side by side. It has 96k stars, active maintenance and an MIT licence.",
+    "detailedGuide": [
+      "Install it with the one line curl script from the README, then restart your shell. Run nvm --version to confirm the install.",
+      "Use nvm install 22 to add a version and nvm use 22 to switch. Add an .nvmrc file with the version number to each project so nvm use picks it up with no arguments.",
+      "Run nvm alias default 22 to set the version new shells start with, and nvm ls to see what is installed."
+    ],
+    "bestFor": "JavaScript developers who keep several projects on different Node.js versions.",
+    "keyFeatures": [
+      "Install and switch Node.js versions per shell",
+      "Reads .nvmrc files for per project versions",
+      "No admin rights needed on Linux and macOS",
+      "MIT licence, 96k stars on GitHub"
+    ],
+    "proTip": "Put .nvmrc in every repo and add nvm use to your shell startup: you stop hitting version errors when you cd into old projects.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "ohmyzsh",
+      "ripgrep"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "first-contributions",
+    "name": "First Contributions",
+    "url": "https://github.com/firstcontributions/first-contributions",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Walk through your first GitHub pull request with step by step screenshots.",
+    "summary": "First Contributions is a practice repository that teaches the whole fork, branch, commit and pull request flow. You add your name to a list and open a real pull request that gets merged. It has 57k stars and an MIT licence.",
+    "detailedGuide": [
+      "Open the README and follow the steps for your tool: command line, VS Code, GitHub Desktop or the browser. Each path has screenshots for every click.",
+      "Fork the repository, edit Contributors.md to add your name, commit on a new branch and open a pull request against the original repository.",
+      "Wait for the automated merge, then repeat with a real project. The same steps apply to any open source contribution."
+    ],
+    "bestFor": "Anyone making their first open source contribution and unsure how a pull request works.",
+    "keyFeatures": [
+      "Beginner walkthroughs for four different tools",
+      "Real pull requests get merged",
+      "Translated guides in many languages",
+      "MIT licence, 57k stars on GitHub"
+    ],
+    "proTip": "Copy the exact branch and commit commands from the README on your first try. Typing them yourself teaches the flow faster than the browser route.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-odin-project",
+      "project-based-learning"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "kubernetes-the-hard-way",
+    "name": "Kubernetes the Hard Way",
+    "url": "https://github.com/kelseyhightower/kubernetes-the-hard-way",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Build a Kubernetes cluster by hand to learn what every component does.",
+    "summary": "Kelsey Hightower's guide sets up a Kubernetes cluster step by step with no installer scripts. You create certificates, configure etcd, the control plane and workers yourself. It is the fastest way to understand what managed clusters hide. Apache 2.0 licence, 51k stars.",
+    "detailedGuide": [
+      "Read the introduction and pick a path: the docs cover running the labs on cloud VMs or on your own machines.",
+      "Work through the labs in order, from provisioning machines and certificates to bootstrapping etcd, the API server and the worker nodes.",
+      "Finish with the smoke tests and the cleanup lab, then compare what you built with a managed cluster to see what is automated for you."
+    ],
+    "bestFor": "Developers and sysadmins who already use Kubernetes and want to understand its internals.",
+    "keyFeatures": [
+      "No installer scripts, every component configured by hand",
+      "Certificate and networking labs included",
+      "End to end smoke tests",
+      "Apache 2.0 licence, 51k stars on GitHub"
+    ],
+    "proTip": "Keep a notes file per lab with the command and the error you hit. The errors teach more than the working commands.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "system-design-primer",
+      "missing-semester"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "open-culture",
+    "name": "Open Culture",
+    "url": "https://www.openculture.com",
+    "domain": "openculture.com",
+    "category": "learning-docs",
+    "tagline": "A free index of courses, audiobooks, films and language lessons online.",
+    "summary": "Open Culture collects free cultural and educational media in one place: 1,700 online courses, 1,000 audiobooks, free films, language lessons and ebooks. Every item links to the original source. It is useful when you want something good to learn from without a subscription.",
+    "detailedGuide": [
+      "Use the top menu to pick a collection: Online Courses, Audiobooks, Movies, Language Lessons or eBooks. Each page lists items by subject with a direct link.",
+      "Filter by subject such as Physics, Philosophy or Computer Science, and check the source before you start: most items sit on university or archive sites.",
+      "Bookmark the collections you use and check the Intelligence Squared and podcast sections for new free audio each week."
+    ],
+    "bestFor": "Self learners looking for free courses, audiobooks and classic films in one list.",
+    "keyFeatures": [
+      "1,700 free online courses indexed",
+      "1,000 free audiobooks",
+      "Free films and language lessons",
+      "Updated with new free media regularly"
+    ],
+    "proTip": "Start at the Audiobooks page and sort by narrator: the same public domain title can differ a lot in quality between recordings.",
+    "pricing": "Free",
+    "alternatives": [
+      "project-gutenberg",
+      "libretexts"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "connected-papers",
+    "name": "Connected Papers",
+    "url": "https://www.connectedpapers.com",
+    "domain": "connectedpapers.com",
+    "category": "search-research",
+    "tagline": "See a graph of papers related to one paper you already trust.",
+    "summary": "Connected Papers builds a visual graph of papers similar to a starting paper, based on citations and references. You see the prior work and the later work around a topic in one view. Each node opens the paper's details and a link to the source.",
+    "detailedGuide": [
+      "Paste a paper title, DOI or URL into the search box and press Build a graph. The tool finds the closest related papers and lays them out by similarity.",
+      "Use the prior works and derivative works tabs to separate older background from newer papers. Node size shows citation count and colour shows publication year.",
+      "Click any node to read its abstract, then open the paper from the panel or export the graph list to keep for your literature review."
+    ],
+    "bestFor": "Students and researchers mapping the literature around a topic before they start reading.",
+    "keyFeatures": [
+      "Similarity graph from one seed paper",
+      "Prior and derivative work views",
+      "Node colour by publication year",
+      "Free graphs each month, paid plan for more"
+    ],
+    "proTip": "Start from a survey paper rather than a narrow result: the graph then covers the whole topic in one view.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "semantic-scholar",
+      "arxiv"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "shotcut",
+    "name": "Shotcut",
+    "url": "https://www.shotcut.org",
+    "domain": "shotcut.org",
+    "category": "design-media",
+    "tagline": "Free video editor for Windows, macOS and Linux with no watermark.",
+    "summary": "Shotcut is an open source video editor with a wide format list and no export watermark or time limit. It handles 4K clips, multiple tracks, filters and keyframes. The portable build runs from a USB drive when you cannot install software.",
+    "detailedGuide": [
+      "Download the installer or the portable zip for your system, then start a project and drag your clips onto the timeline. Use the Source player to mark in and out points before you add a clip.",
+      "Split clips with S, add filters from the Filters panel and set keyframes on any parameter for simple animation or audio fades.",
+      "Export with the YouTube or H.264 preset. Check the advanced tab to set the bitrate and resolution before you render."
+    ],
+    "bestFor": "Creators editing YouTube videos or short clips who do not want a paid subscription.",
+    "keyFeatures": [
+      "No watermark and no export time limit",
+      "Multi track timeline with keyframe filters",
+      "Wide input and output format support",
+      "GPLv3 licence, portable build included"
+    ],
+    "proTip": "Use the proxy workflow for 4K footage: edit on small proxy files and switch back to the originals only for the final export.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "kdenlive",
+      "handbrake"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
   }
 ]
