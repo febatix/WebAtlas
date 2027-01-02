@@ -23,7 +23,10 @@
       ],
       "proTip": "Give one example of the exact output you want. One pasted sample beats three paragraphs of instructions.",
       "pricing": "Freemium",
-      "alternatives": ["perplexity", "google-ai-studio"],
+      "alternatives": [
+        "perplexity",
+        "google-ai-studio"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -50,7 +53,10 @@
       ],
       "proTip": "Ask 'what is missing from this plan?' after a first answer. The second pass finds the gaps the first one left.",
       "pricing": "Freemium",
-      "alternatives": ["chatgpt", "google-ai-studio"],
+      "alternatives": [
+        "chatgpt",
+        "google-ai-studio"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -77,7 +83,10 @@
       ],
       "proTip": "Read the dig-deeper links before the video if you already know the basics. Skipping ahead keeps the lesson from feeling slow.",
       "pricing": "Free",
-      "alternatives": ["khan-academy", "open-culture"],
+      "alternatives": [
+        "khan-academy",
+        "open-culture"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -104,7 +113,10 @@
       ],
       "proTip": "Follow the weekly assignment schedule even without the exam. Doing them is what makes the lectures stick.",
       "pricing": "Free",
-      "alternatives": ["mit-opencourseware", "edx"],
+      "alternatives": [
+        "mit-opencourseware",
+        "edx"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -131,7 +143,10 @@
       ],
       "proTip": "Do the pre-lecture quiz before reading the lesson. A wrong answer tells you what to watch for.",
       "pricing": "Open Source",
-      "alternatives": ["the-odin-project", "full-stack-open"],
+      "alternatives": [
+        "the-odin-project",
+        "full-stack-open"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -158,7 +173,10 @@
       ],
       "proTip": "Save with a tag for the action, such as 'read-later' or 'for-work'. Tags bring the link back up when you have time.",
       "pricing": "Freemium",
-      "alternatives": ["notion", "obsidian"],
+      "alternatives": [
+        "notion",
+        "obsidian"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -185,7 +203,10 @@
       ],
       "proTip": "Learn C to create, E to edit and Cmd or Ctrl plus K to search. Those three keys cover most of the work.",
       "pricing": "Freemium",
-      "alternatives": ["trello", "todoist"],
+      "alternatives": [
+        "trello",
+        "todoist"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -212,7 +233,9 @@
       ],
       "proTip": "Test the font at small sizes as well as big. Many display faces look great in a headline and break in body text.",
       "pricing": "Free",
-      "alternatives": ["google-fonts"],
+      "alternatives": [
+        "google-fonts"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -239,7 +262,10 @@
       ],
       "proTip": "Store the account number in a password manager before you close the signup page. There is no email to recover it from.",
       "pricing": "Paid",
-      "alternatives": ["tor-browser", "proton-mail"],
+      "alternatives": [
+        "tor-browser",
+        "proton-mail"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"
@@ -266,7 +292,10 @@
       ],
       "proTip": "Send to yourself as well as the recipient. If their download fails, you can resend the link from your own inbox.",
       "pricing": "Freemium",
-      "alternatives": ["localsend", "syncthing"],
+      "alternatives": [
+        "localsend",
+        "syncthing"
+      ],
       "featured": false,
       "addedAt": "2027-01-02",
       "updatedAt": "2027-01-02"

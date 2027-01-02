@@ -5531,5 +5531,304 @@
     "featured": false,
     "addedAt": "2027-01-01",
     "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "domain": "chatgpt.com",
+    "category": "ai-tools",
+    "tagline": "Ask questions, write drafts and analyse files with an AI assistant.",
+    "summary": "ChatGPT is OpenAI's chat assistant that answers questions, writes and fixes text and code, and works with files and images you upload. A free account covers everyday use, and the paid plans add stronger models and more usage.",
+    "detailedGuide": [
+      "Open chatgpt.com and sign in with a free account. Type a question the way you would ask a person, and add the context you already have: the audience, the length and the format you want.",
+      "Use the attachment button to upload a PDF, spreadsheet or image, then ask for a summary, a table or a translation of it. Voice mode lets you speak instead of typing.",
+      "For repeat work, save your instruction in a custom instruction or a project so every new chat follows the same style. Log out on shared computers, since chats stay in your history."
+    ],
+    "bestFor": "Anyone who wants quick answers, writing help or code review without installing anything.",
+    "keyFeatures": [
+      "Free tier with text, image and file input",
+      "Voice conversation mode on mobile and desktop",
+      "Saved custom instructions and persistent projects",
+      "Data analysis that runs Python on your uploaded files"
+    ],
+    "proTip": "Give one example of the exact output you want. One pasted sample beats three paragraphs of instructions.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "perplexity",
+      "google-ai-studio"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "url": "https://gemini.google.com",
+    "domain": "gemini.google.com",
+    "category": "ai-tools",
+    "tagline": "Google's AI assistant that reads your Gmail, Docs and Drive when you allow it.",
+    "summary": "Gemini is Google's chat assistant. Besides normal answers and writing help, it can work with your own Google data, such as summarising a long email thread or finding a file in Drive. It also handles image and document uploads.",
+    "detailedGuide": [
+      "Go to gemini.google.com and sign in with your Google account. The free plan is enough to try text, image and file prompts.",
+      "Turn on the Google Workspace access if you want it to search your Gmail, Drive and Docs. It asks before each connection, and you can remove access later in your Google account settings.",
+      "Ask for a table, a checklist or a step plan when you need something you will act on. Paste the source text instead of retyping it, and ask it to say when it is unsure."
+    ],
+    "bestFor": "People already living in Gmail, Docs and Drive who want help inside that workflow.",
+    "keyFeatures": [
+      "Free chat, writing and coding help with a Google account",
+      "Optional access to Gmail, Docs and Drive for summaries",
+      "Image, PDF and document uploads",
+      "Works on web and in the Gemini mobile app"
+    ],
+    "proTip": "Ask 'what is missing from this plan?' after a first answer. The second pass finds the gaps the first one left.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "chatgpt",
+      "google-ai-studio"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "ted-ed",
+    "name": "TED-Ed",
+    "url": "https://ed.ted.com",
+    "domain": "ed.ted.com",
+    "category": "learning-docs",
+    "tagline": "Short animated lessons that explain one big idea in about five minutes.",
+    "summary": "TED-Ed turns talks and expert scripts into short animated lessons on science, history, maths and language. Every lesson comes with questions, discussion prompts and extra reading, so it works for self-study or a classroom.",
+    "detailedGuide": [
+      "Browse lessons by subject or search a topic. Each lesson page has the video, a think section, a dig-deeper section and a discussion tab.",
+      "Watch with subtitles, then answer the think questions. They turn passive watching into something you remember.",
+      "Teachers can build a lesson from any TED-Ed or YouTube video with the lesson editor, then share a link that tracks student answers."
+    ],
+    "bestFor": "Students and teachers who want a clear five-minute explanation of a single topic.",
+    "keyFeatures": [
+      "Hundreds of animated lessons across school subjects",
+      "Built in questions and discussion prompts per lesson",
+      "Free lesson builder for teachers using any video",
+      "Subtitles and transcripts for most lessons"
+    ],
+    "proTip": "Read the dig-deeper links before the video if you already know the basics. Skipping ahead keeps the lesson from feeling slow.",
+    "pricing": "Free",
+    "alternatives": [
+      "khan-academy",
+      "open-culture"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "nptel",
+    "name": "NPTEL",
+    "url": "https://nptel.ac.in",
+    "domain": "nptel.ac.in",
+    "category": "learning-docs",
+    "tagline": "Free engineering and science courses from Indian institutes, with optional certificates.",
+    "summary": "NPTEL publishes full semester-length courses recorded by professors from the IITs and IISc. Lectures, assignments and transcripts are free, and you can pay a small fee to sit a proctored exam for a certificate.",
+    "detailedGuide": [
+      "Open the course list and pick a subject: computer science, electronics, mechanical, management and more. Each course page lists the syllabus, the professor and the week by week video plan.",
+      "Watch the lectures on the site or the YouTube playlist, and attempt the weekly assignment. Assignments are what the final exam marks are based on.",
+      "To get a certificate, register for the exam during the announced window and pay the fee. Check the score criteria on the course page first, since they vary by course."
+    ],
+    "bestFor": "Engineering and science students in India who want a full course structure for free.",
+    "keyFeatures": [
+      "Semester-length video courses from IIT and IISc faculty",
+      "Weekly assignments and full transcripts",
+      "Optional proctored exam for a certificate",
+      "No login needed to watch lectures"
+    ],
+    "proTip": "Follow the weekly assignment schedule even without the exam. Doing them is what makes the lectures stick.",
+    "pricing": "Free",
+    "alternatives": [
+      "mit-opencourseware",
+      "edx"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "web-dev-for-beginners",
+    "name": "Web Development for Beginners (Microsoft)",
+    "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A free 12-week web development course maintained by Microsoft.",
+    "summary": "This repository holds a full beginner course: 24 lessons that take you from HTML and CSS to JavaScript, APIs and deployment. Each lesson has a written guide, a quiz, a coding task and a solution, and the whole thing is free under the MIT licence.",
+    "detailedGuide": [
+      "Open the repository and read the README for the lesson table. Clone the repo or download it as a zip, then work through the folders in order.",
+      "Each lesson folder has a README with the goal, a pre-lecture quiz, a hands-on project and a post-lecture quiz. Run the small projects locally with a simple live server.",
+      "Finish with the capstone lessons, where you build a browser extension and a space game. Fork the repo to keep your own answers and notes."
+    ],
+    "bestFor": "Complete beginners who want a structured course instead of random tutorials.",
+    "keyFeatures": [
+      "24 lessons over 12 weeks with quizzes and projects",
+      "Covers HTML, CSS, JavaScript, APIs and deployment",
+      "MIT licence, free to use and remix",
+      "Actively maintained by Microsoft, over 90k stars"
+    ],
+    "proTip": "Do the pre-lecture quiz before reading the lesson. A wrong answer tells you what to watch for.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-odin-project",
+      "full-stack-open"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "raindrop-io",
+    "name": "Raindrop.io",
+    "url": "https://raindrop.io",
+    "domain": "raindrop.io",
+    "category": "productivity",
+    "tagline": "Save links, articles and files in one searchable place across all devices.",
+    "summary": "Raindrop.io is a bookmark manager that saves pages with a thumbnail, a title and tags instead of a flat browser list. It has browser extensions, mobile apps and a full text search, plus a reader view for saved articles.",
+    "detailedGuide": [
+      "Create a free account, then install the browser extension and pin it. The extension has a shortcut to save the current page with tags in one step.",
+      "Group saves into collections, for example by project or by topic. Nested collections and tags both work, and the same item can sit in more than one collection.",
+      "Use search to find a saved page by a word you remember from it, not just by title. Export the whole library to HTML or CSV if you want a backup."
+    ],
+    "bestFor": "Anyone who saves articles and links faster than they can read them.",
+    "keyFeatures": [
+      "Browser extensions, mobile apps and a web app",
+      "Collections, tags and full text search",
+      "Reader view and full page snapshots of saved pages",
+      "Free plan with unlimited bookmarks"
+    ],
+    "proTip": "Save with a tag for the action, such as 'read-later' or 'for-work'. Tags bring the link back up when you have time.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "notion",
+      "obsidian"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "url": "https://linear.app",
+    "domain": "linear.app",
+    "category": "productivity",
+    "tagline": "A fast issue tracker built for software teams that hate slow tools.",
+    "summary": "Linear tracks issues, projects and sprints with a keyboard-first interface that opens instantly. It links to GitHub and GitLab so pull requests update issues by themselves, and the free plan is enough for a small team or a solo developer.",
+    "detailedGuide": [
+      "Sign in and create a team. The first screen is the issue list: press C to create an issue, and type the title, the assignee and the label without touching the mouse.",
+      "Add the GitHub integration so a commit message with the issue ID closes or moves the issue. Cycles give you a simple one or two week sprint view.",
+      "Use views to filter what you see, for example your own open issues or everything blocked. Save a view and pin it to the sidebar."
+    ],
+    "bestFor": "Small software teams and solo developers who want a quick issue tracker with no setup work.",
+    "keyFeatures": [
+      "Keyboard-first issue creation and navigation",
+      "GitHub and GitLab pull request links",
+      "Cycles, projects and roadmaps",
+      "Free plan for small teams"
+    ],
+    "proTip": "Learn C to create, E to edit and Cmd or Ctrl plus K to search. Those three keys cover most of the work.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "trello",
+      "todoist"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "fontshare",
+    "name": "Fontshare",
+    "url": "https://www.fontshare.com",
+    "domain": "fontshare.com",
+    "category": "design-media",
+    "tagline": "Free commercial-use fonts from a real type foundry.",
+    "summary": "Fontshare is a library of free fonts made by the Indian Type Foundry and its partners. Every family is free for personal and commercial use, and the site gives you the web font CSS along with the download.",
+    "detailedGuide": [
+      "Browse by style or open a family page. Each page shows the weights, a sample text box and the full character set before you download anything.",
+      "Type your own headline in the preview to check how the font looks with your words. Then download the desktop files, or copy the CDN link for web use.",
+      "Read the licence page for each family once, since the terms are free but not identical. Keep the licence file with the font in your project folder."
+    ],
+    "bestFor": "Designers who need free fonts they can legally use in client projects.",
+    "keyFeatures": [
+      "Free for personal and commercial use",
+      "CDN web font links, no account needed",
+      "Many weights and full character sets per family",
+      "Made by type designers, not scraped from other sites"
+    ],
+    "proTip": "Test the font at small sizes as well as big. Many display faces look great in a headline and break in body text.",
+    "pricing": "Free",
+    "alternatives": [
+      "google-fonts"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "mullvad-vpn",
+    "name": "Mullvad VPN",
+    "url": "https://mullvad.net",
+    "domain": "mullvad.net",
+    "category": "privacy-security",
+    "tagline": "A paid VPN that asks for no email and keeps no logs.",
+    "summary": "Mullvad is a VPN service with a flat monthly price and no marketing about streaming. You sign up with a random account number instead of an email, pay in cash or crypto if you want, and use open source apps on every platform.",
+    "detailedGuide": [
+      "Create an account on the site. You get a 16 digit account number instead of a login, so store it in a password manager straight away.",
+      "Install the app for your system, paste the account number and pick a server. The server list shows load and distance, and you can set a kill switch in settings.",
+      "Check the connection page in the site to confirm the visible IP and DNS match your chosen server. If you travel a lot, save two nearby servers."
+    ],
+    "bestFor": "People who want a no-logs VPN and are willing to pay a small monthly fee instead of seeing ads.",
+    "keyFeatures": [
+      "No email required, account number only",
+      "Audited no-logs policy",
+      "Open source apps for desktop and mobile",
+      "Flat price, no tiers, cash and crypto accepted"
+    ],
+    "proTip": "Store the account number in a password manager before you close the signup page. There is no email to recover it from.",
+    "pricing": "Paid",
+    "alternatives": [
+      "tor-browser",
+      "proton-mail"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
+  },
+  {
+    "slug": "wetransfer",
+    "name": "WeTransfer",
+    "url": "https://www.wetransfer.com",
+    "domain": "wetransfer.com",
+    "category": "free-utilities",
+    "tagline": "Send large files by email link without making an account.",
+    "summary": "WeTransfer sends files up to a few gigabytes through a download link, with no signup for the free tier. The link expires in a few days, which keeps big transfers off permanent servers.",
+    "detailedGuide": [
+      "Open wetransfer.com, add your files and type the recipient's email and yours. The free tier needs no account.",
+      "Add a short message so the person knows what the files are and how long the link lasts. Send, then keep the copy on your disk until they confirm download.",
+      "For repeat transfers or larger files, a paid plan lifts the size limit and stores the transfer longer. The board feature works like a shared mood board for design work."
+    ],
+    "bestFor": "Sending photos, videos or design files that are too big for email.",
+    "keyFeatures": [
+      "No account needed for the free tier",
+      "Links expire automatically, but you can set the date",
+      "Mobile apps and a desktop sending tool",
+      "Transfers work on slow connections with resume"
+    ],
+    "proTip": "Send to yourself as well as the recipient. If their download fails, you can resend the link from your own inbox.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "localsend",
+      "syncthing"
+    ],
+    "featured": false,
+    "addedAt": "2027-01-02",
+    "updatedAt": "2027-01-02"
   }
 ]

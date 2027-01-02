@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:42:09.641Z",
+  "generatedAt": "2027-01-02T03:42:51.735Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -2014,6 +2014,94 @@
       "rel": "shortcut icon",
       "sizes": "",
       "fetchedAt": "2027-01-01T03:42:09.240Z"
+    },
+    "ted-ed": {
+      "file": "assets/logos/ted-ed.png",
+      "source": "https://teded.tedcdn.com/assets/favicons/favicon-180x180-b40f54b7.png",
+      "page": "https://ed.ted.com/",
+      "contentType": "image/png",
+      "bytes": 2134,
+      "sha256": "71eb41541b9c509c",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-02T03:42:42.176Z"
+    },
+    "nptel": {
+      "file": "assets/logos/nptel.ico",
+      "source": "https://nptel.ac.in/favicon.ico",
+      "page": "https://nptel.ac.in/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 1150,
+      "sha256": "e939acdc5b9f40ba",
+      "rel": "icon",
+      "sizes": "any",
+      "fetchedAt": "2027-01-02T03:42:44.692Z"
+    },
+    "web-dev-for-beginners": {
+      "file": "assets/logos/web-dev-for-beginners.svg",
+      "source": "https://github.githubassets.com/favicons/favicon.svg",
+      "page": "https://github.com/microsoft/Web-Dev-For-Beginners",
+      "contentType": "image/svg+xml",
+      "bytes": 959,
+      "sha256": "6a9577cd4f7fa6b7",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-02T03:42:45.216Z"
+    },
+    "raindrop-io": {
+      "file": "assets/logos/raindrop-io.png",
+      "source": "https://raindrop.io/_next/static/media/icon_128.6bddf89e.png",
+      "page": "https://raindrop.io/",
+      "contentType": "image/png",
+      "bytes": 2422,
+      "sha256": "cf8afba1134fd984",
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-02T03:42:46.062Z"
+    },
+    "linear": {
+      "file": "assets/logos/linear.png",
+      "source": "https://linear.app/static/apple-touch-icon.png?v=2",
+      "page": "https://linear.app/",
+      "contentType": "image/png",
+      "bytes": 25274,
+      "sha256": "3d22d53907820245",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-02T03:42:47.024Z"
+    },
+    "fontshare": {
+      "file": "assets/logos/fontshare.png",
+      "source": "https://www.fontshare.com/static/favicon.png",
+      "page": "https://www.fontshare.com/",
+      "contentType": "image/png",
+      "bytes": 2317,
+      "sha256": "0b98b8da3e876fea",
+      "rel": "icon",
+      "sizes": "",
+      "fetchedAt": "2027-01-02T03:42:47.901Z"
+    },
+    "mullvad-vpn": {
+      "file": "assets/logos/mullvad-vpn.png",
+      "source": "https://mullvad.net/apple-touch-icon.png",
+      "page": "https://mullvad.net/en",
+      "contentType": "image/png",
+      "bytes": 10769,
+      "sha256": "6844666cf3367fa1",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-02T03:42:49.818Z"
+    },
+    "wetransfer": {
+      "file": "assets/logos/wetransfer.png",
+      "source": "https://wetransfer.com/apple-touch-icon-180x180.png",
+      "page": "https://wetransfer.com/",
+      "contentType": "image/png",
+      "bytes": 16208,
+      "sha256": "b8c5bf2f80790d4a",
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "180x180",
+      "fetchedAt": "2027-01-02T03:42:51.333Z"
     }
   }
 }
